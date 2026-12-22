@@ -3869,5 +3869,245 @@
         ]
       }
     ]
+  },
+  {
+    "name": "Scarecrow Locations",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "scarecrow.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": [
+          {
+            "coords": [
+              -736.2,
+              1338.6
+            ],
+            "id": "ScarecrowLocation001",
+            "name": "Scarecrow #1: Sacred Grove",
+            "link": "Ocarina of Time Scarecrow Song Locations#Sacred_Grove",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/5b/OoT-Scarecrow-01.jpg/640px-OoT-Scarecrow-01.jpg",
+            "description": "Location: When Link arrives at the Sacred Grove, he can play the Scarecrow Song and summon Pierre on the higher platform.\nPurpose: This allows Link to reach the higher ledge, where he can jump across, completely avoiding the maze of Moblins.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3547.7,
+              3596.7
+            ],
+            "id": "ScarecrowLocation002",
+            "name": "Scarecrow #2: Forest Temple",
+            "link": "Ocarina of Time Scarecrow Song Locations#Forest_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/30/OoT-Scarecrow-02.jpg/640px-OoT-Scarecrow-02.jpg",
+            "description": "Location: Found late in the temple after Link has cleared two of the Ghost Sisters. When Link drops down the hole, arriving in a checkerboard room, he can take the alternative path to find himself back in the northeast courtyard. From here, look up and play the Scarecrow Song to summon Pierre.\nPurpose: Link can Hookshot up to the top of the area to find a Gold Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3133.8,
+              985.7
+            ],
+            "id": "ScarecrowLocation003",
+            "name": "Scarecrow #3: Dodongo Cavern",
+            "link": "Ocarina of Time Scarecrow Song Locations#Dodongo_Cavern",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/bc/OoT-Scarecrow-03.jpg/640px-OoT-Scarecrow-03.jpg",
+            "description": "Location: Return to Dodongo Cavern as an adult. From the dungeon's entrance, head through the corridor at the southeast part of the main room. Along the north wall, there is a higher ledge where Link can play the Scarecrow Song to summon Pierre.\nPurpose: Up in the cubby hole, there is a Gold Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              2204.2,
+              1076.4
+            ],
+            "id": "ScarecrowLocation004",
+            "name": "Scarecrow #4: Death Mountain Crater",
+            "link": "Ocarina of Time Scarecrow Song Locations#Death_Mountain_Crater",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/aa/OoT-Scarecrow-04.jpg/640px-OoT-Scarecrow-04.jpg",
+            "description": "Location: From the pedestal where Link warps after playing the Bolero of Fire, Hookshot to the target to the east. From there, Link can play the Scarecrow Song and summon Pierre.\nPurpose: This leads past a number of Red Bubbles to a second spot where Pierre can be summoned.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              2101.6,
+              1026.9
+            ],
+            "id": "ScarecrowLocation005",
+            "name": "Scarecrow #5: Death Mountain Crater",
+            "link": "Ocarina of Time Scarecrow Song Locations#Death_Mountain_Crater",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/95/OoT-Scarecrow-05.jpg/640px-OoT-Scarecrow-05.jpg",
+            "description": "Location: After using the first Scarecrow location in the crater and encountering a number of Red Bubbles, Link can play the Scarecrow Song again to summon Pierre.\nPurpose: This eventually leads to a collection of six Green Rupees and a Purple Rupee, totaling 56 Rupees.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3343.6,
+              3151.3
+            ],
+            "id": "ScarecrowLocation006",
+            "name": "Scarecrow #6: Fire Temple",
+            "link": "Ocarina of Time Scarecrow Song Locations#Fire_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1a/OoT-Scarecrow-06.jpg/640px-OoT-Scarecrow-06.jpg",
+            "description": "Location: Found on the 3F of the Fire Temple. When standing on the higher elevation at the northeast part of the room, Link can look up and play the Scarecrow Song to summon Pierre.\nPurpose: From there, Link can target an elevator that takes him up to some higher floors. This eventually leads to two Gold Skulltulas and three Red Rupees.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -430.2,
+              2703.4
+            ],
+            "id": "ScarecrowLocation007",
+            "name": "Scarecrow #7: Zora Fountain",
+            "link": "Ocarina of Time Scarecrow Song Locations#Zora_Fountain",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e1/OoT-Scarecrow-07.jpg/640px-OoT-Scarecrow-07.jpg",
+            "description": "Location: Pierre can be summoned on top of the platform that sits on two pillars, just ahead and to the right when entering Zora Fountain.\nPurpose: This leads to a treasure chest that contains a Red Rupee.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1805.4,
+              -1057.5
+            ],
+            "id": "ScarecrowLocation008",
+            "name": "Scarecrow #8: Lake Hylia (Island)",
+            "link": "Ocarina of Time Scarecrow Song Locations#Lake_Hylia_(Island)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/73/OoT-Scarecrow-08.jpg/640px-OoT-Scarecrow-08.jpg",
+            "description": "Location: After warping to Lake Hylia with the Serenade of Water, there is a small island just to the southwest. Before Lake Hylia is filled back up with water, Link can play the Scarecrow Song to summon Pierre.\nPurpose: The island has a Red Rupee on it and some grass that can be chopped down.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1505.7,
+              -510.6
+            ],
+            "id": "ScarecrowLocation009",
+            "name": "Scarecrow #9: Lake Hylia (Fishing Pond)",
+            "link": "Ocarina of Time Scarecrow Song Locations#Lake_Hylia_(Fishing_Pond)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/20/OoT-Scarecrow-09.jpg/640px-OoT-Scarecrow-09.jpg",
+            "description": "Location: Pierre can be summoned just in front of the Fishing Pond.\nPurpose: Before completing the Water Temple, Link cannot swim over to the Fishing Pond. He can only reach it by either using Pierre, or by planting a Magic Bean and riding the leaf.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2101.7,
+              -3689.8
+            ],
+            "id": "ScarecrowLocation010",
+            "name": "Scarecrow #10: Water Temple",
+            "link": "Ocarina of Time Scarecrow Song Locations#Water_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d8/OoT-Scarecrow-10.jpg/640px-OoT-Scarecrow-10.jpg",
+            "description": "Location: After raising the water level to the highest level within the Water Temple, Link can play the Scarecrow Song and summon Pierre.\nPurpose: This allows Link to quickly reach Pierre if he needs to raise the water level again. It has minimal actual usage unless players get completely lost and forget to collect important keys.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1250.8,
+              -860.7
+            ],
+            "id": "ScarecrowLocation011",
+            "name": "Scarecrow #11: Lake Hylia (Lakeside Laboratory)",
+            "link": "Ocarina of Time Scarecrow Song Locations#Lake_Hylia_(Lakeside_Laboratory)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/6d/OoT-Scarecrow-11.jpg/640px-OoT-Scarecrow-11.jpg",
+            "description": "Location: When standing on the higher level just northwest of the Lakeside Laboratory, play the Scarecrow Song to summon Pierre.\nPurpose: Link can use the Longshot to get on top of the building, and then climb up the ladder to reach the Piece of Heart. Alternatively, if Link planted a Magic Bean as a child, he can ride the bean leaf to get on top of the building.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1460.9,
+              3717.9
+            ],
+            "id": "ScarecrowLocation012",
+            "name": "Scarecrow #12: Shadow Temple (Ferry Boat)",
+            "link": "Ocarina of Time Scarecrow Song Locations#Shadow_Temple_(Ferry_Boat)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/93/OoT-Scarecrow-12.jpg/640px-OoT-Scarecrow-12.jpg",
+            "description": "Location: Just before getting on the giant ferry boat, Link is able to play the Scarecrow Song and summon Pierre on the higher platform to the southwest of the boat.\nPurpose: This allows Link to get a Gold Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1430.0,
+              3228.3
+            ],
+            "id": "ScarecrowLocation013",
+            "name": "Scarecrow #13: Shadow Temple (Fairy)",
+            "link": "Ocarina of Time Scarecrow Song Locations#Shadow_Temple_(Fairy)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/af/OoT-Scarecrow-13.jpg/640px-OoT-Scarecrow-13.jpg",
+            "description": "Location: After riding the giant ferry boat and smashing the large pillar, creating a bridge over the gap, Link can stand on the other bridge, to the west. From here, look up at the higher ledge to the west and play the Scarecrow Song to summon Pierre.\nPurpose: There is a series of pots here, one of which has a Fairy that Link can capture in a Bottle.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              768.0,
+              -1822.7
+            ],
+            "id": "ScarecrowLocation014",
+            "name": "Scarecrow #14: Gerudo Fortress",
+            "link": "Ocarina of Time Scarecrow Song Locations#Gerudo_Fortress",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d6/OoT-Scarecrow-14.jpg/640px-OoT-Scarecrow-14.jpg",
+            "description": "Location: At the very top of Gerudo Fortress, there is a location where Link can play the Scarecrow Song to summon Pierre.\nPurpose: Link can Hookshot across and reach the chest here to find a Piece of Heart. Alternatively, he can climb the large ladder found by the door outside the prison cell and use the Longshot to target the treasure chest.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3752.2,
+              -3327.2
+            ],
+            "id": "ScarecrowLocation015",
+            "name": "Scarecrow #15: Spirit Temple",
+            "link": "Ocarina of Time Scarecrow Song Locations#Spirit_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c4/OoT-Scarecrow-15.jpg/640px-OoT-Scarecrow-15.jpg",
+            "description": "Location: In the large central chamber of the Spirit Temple, Link can play the Scarecrow Song to summon Pierre on the corner platform.\nPurpose: Link can use the Longshot to reach Pierre, where a Gold Skulltula can be found.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -506.8,
+              -3691.1
+            ],
+            "id": "ScarecrowLocation016",
+            "name": "Scarecrow #16: Gerudo Proving Grounds",
+            "link": "Ocarina of Time Scarecrow Song Locations#Gerudo_Proving_Grounds",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/63/OoT-Scarecrow-16.jpg/640px-OoT-Scarecrow-16.jpg",
+            "description": "Location: In the circular room that has lava, shoot all of the eye targets on the lower floor to unlock the door on the higher level. Link is then able to play the Scarecrow Song and summon Pierre.\nPurpose: Link can Hookshot to Pierre and reach the opened door. Alternatively, Link would have to move clockwise around almost the entire dungeon to get back to this room on the higher ledge.",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
