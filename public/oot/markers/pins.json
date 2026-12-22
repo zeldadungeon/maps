@@ -1368,11 +1368,1397 @@
       {
         "minZoom": 1,
         "icon": {
-          "url": "skulltula.png",
+          "url": "goldskulltula.png",
           "width": 28,
           "height": 28
         },
-        "markers": []
+        "markers": [
+          {
+            "coords": [
+              -3605.8,
+              -214.0
+            ],
+            "id": "GoldSkulltula001",
+            "name": "Gold Skulltula #1",
+            "link": "Ocarina of Time Gold Skulltulas#Great_Deku_Tree_(Gold_Skulltulas_1-4)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/99/Gold-Skulltula-OOTNS2-001-Screen.jpg/640px-Gold-Skulltula-OOTNS2-001-Screen.jpg",
+            "description": "Location: Great Deku Tree (3F)\nFound in the same room as the Compass. Raise the platforms and jump over to the area to the left.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -3536.3,
+              912.1
+            ],
+            "id": "GoldSkulltula002",
+            "name": "Gold Skulltula #2",
+            "link": "Ocarina of Time Gold Skulltulas#Great_Deku_Tree_(Gold_Skulltulas_1-4)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/Gold-Skulltula-OOTNS2-002-Screen.jpg/640px-Gold-Skulltula-OOTNS2-002-Screen.jpg",
+            "description": "Location: Great Deku Tree (B1)\nOnce you break the spider web and reach the basement, turn around and look at the vines. Shoot the Skulltula with the Fairy Slingshot.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -3453.6,
+              782.9
+            ],
+            "id": "GoldSkulltula003",
+            "name": "Gold Skulltula #3",
+            "link": "Ocarina of Time Gold Skulltulas#Great_Deku_Tree_(Gold_Skulltulas_1-4)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b6/Gold-Skulltula-OOTNS2-003-Screen.jpg/640px-Gold-Skulltula-OOTNS2-003-Screen.jpg",
+            "description": "Location: Great Deku Tree (B1)\nAfter breaking the web and reaching the basement, the Skulltula can be found along the north wall.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -3479.2,
+              380.9
+            ],
+            "id": "GoldSkulltula004",
+            "name": "Gold Skulltula #4",
+            "link": "Ocarina of Time Gold Skulltulas#Great_Deku_Tree_(Gold_Skulltulas_1-4)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/88/Gold-Skulltula-OOTNS2-004-Screen.jpg/640px-Gold-Skulltula-OOTNS2-004-Screen.jpg",
+            "description": "Location: Great Deku Tree (B1)\nIn the room with the Gohma Larva, burn the web to the northwest and shoot the Skulltula on the vines.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              356.5,
+              -48.2
+            ],
+            "id": "GoldSkulltula005",
+            "name": "Gold Skulltula #5",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Castle_(Gold_Skulltulas_5-6)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a1/Gold-Skulltula-OOTNS2-005-Screen.jpg/640px-Gold-Skulltula-OOTNS2-005-Screen.jpg",
+            "description": "Location: Hyrule Castle Town (Guard House)\nFound in the Guard House, which is the first building on the right when entering Hyrule Castle Town. Roll into the crate to find the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1168.3,
+              -213.6
+            ],
+            "id": "GoldSkulltula006",
+            "name": "Gold Skulltula #6",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Castle_(Gold_Skulltulas_5-6)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/56/Gold-Skulltula-OOTNS2-006-Screen.jpg/640px-Gold-Skulltula-OOTNS2-006-Screen.jpg",
+            "description": "Location: Hyrule Castle\nWhen sneaking into Hyrule Castle, there is a tree along the west side of the castle. Roll into the tree to get a Skulltula to fall out.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              407.8,
+              1387.5
+            ],
+            "id": "GoldSkulltula007",
+            "name": "Gold Skulltula #7",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2e/Gold-Skulltula-OOTNS2-007-Screen.jpg/640px-Gold-Skulltula-OOTNS2-007-Screen.jpg",
+            "description": "Location: Graveyard\nDrop a Bug into the Fresh Soil. There is a bug underneath the rock, just to the right when you enter the Graveyard. Alternatively, you can find bugs in Hyrule Field.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              417.8,
+              844.9
+            ],
+            "id": "GoldSkulltula008",
+            "name": "Gold Skulltula #8",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2b/Gold-Skulltula-OOTNS2-008-Screen.jpg/640px-Gold-Skulltula-OOTNS2-008-Screen.jpg",
+            "description": "Location: Kakariko Village\nRoll into the tree found near the entrance of Kakariko Village.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              364.8,
+              987.6
+            ],
+            "id": "GoldSkulltula009",
+            "name": "Gold Skulltula #9",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/93/Gold-Skulltula-OOTNS2-009-Screen.jpg/640px-Gold-Skulltula-OOTNS2-009-Screen.jpg",
+            "description": "Location: Kakariko Village (Night)\nFound at nighttime next to the House of Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              363.3,
+              887.2
+            ],
+            "id": "GoldSkulltula010",
+            "name": "Gold Skulltula #10",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f8/Gold-Skulltula-OOTNS2-010-Screen.jpg/640px-Gold-Skulltula-OOTNS2-010-Screen.jpg",
+            "description": "Location: Kakariko Village\nLocated on the higher ledge of the construction site at the south part of town.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              494.7,
+              924.0
+            ],
+            "id": "GoldSkulltula011",
+            "name": "Gold Skulltula #11",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/01/Gold-Skulltula-OOTNS2-011-Screen.jpg/640px-Gold-Skulltula-OOTNS2-011-Screen.jpg",
+            "description": "Location: Kakariko Village\nOn the ladder leading up to the massive watchtower in the center of town.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              548.3,
+              837.3
+            ],
+            "id": "GoldSkulltula012",
+            "name": "Gold Skulltula #12",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1b/Gold-Skulltula-OOTNS2-012-Screen.jpg/640px-Gold-Skulltula-OOTNS2-012-Screen.jpg",
+            "description": "Location: Kakariko Village\nBehind the house located at the northwest part of town.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -422.3,
+              -238.7
+            ],
+            "id": "GoldSkulltula013",
+            "name": "Gold Skulltula #13",
+            "link": "Ocarina of Time Gold Skulltulas#Lon_Lon_Ranch_(Gold_Skulltula_13)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/79/Gold-Skulltula-OOTNS2-013-Screen.jpg/640px-Gold-Skulltula-OOTNS2-013-Screen.jpg",
+            "description": "Location: Lon Lon Ranch\nWhen you first enter the ranch, turn left immediately and walk around the building. Roll into the tree to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -80.9,
+              -1670.2
+            ],
+            "id": "GoldSkulltula014",
+            "name": "Gold Skulltula #14",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Valley_(Gold_Skulltula_14)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/11/Gold-Skulltula-OOTNS2-014-Screen.jpg/640px-Gold-Skulltula-OOTNS2-014-Screen.jpg",
+            "description": "Location: Gerudo Valley\nUse a Cucco to glide down to the bottom of the area, on the west side of the river. There is some Fresh Soil. Drop a Bug into the soil to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1194.6,
+              -813.2
+            ],
+            "id": "GoldSkulltula015",
+            "name": "Gold Skulltula #15",
+            "link": "Ocarina of Time Gold Skulltulas#Lake_Hylia_(Gold_Skulltulas_15-16)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/95/Gold-Skulltula-OOTNS2-015-Screen.jpg/640px-Gold-Skulltula-OOTNS2-015-Screen.jpg",
+            "description": "Location: Lake Hylia\nNext to the Lakeside Laboratory there is some Fresh Soil. Drop a Bug into the soil to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -2123.6,
+              -1436.8
+            ],
+            "id": "GoldSkulltula016",
+            "name": "Gold Skulltula #16",
+            "link": "Ocarina of Time Gold Skulltulas#Lake_Hylia_(Gold_Skulltulas_15-16)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/bb/Gold-Skulltula-OOTNS2-016-Screen.jpg/640px-Gold-Skulltula-OOTNS2-016-Screen.jpg",
+            "description": "Location: Lake Hylia\nAt the far southwest corner of the lake, crawl through the small hole to find the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -633.4,
+              132.6
+            ],
+            "id": "GoldSkulltula017",
+            "name": "Gold Skulltula #17",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Field_(Gold_Skulltula_17)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/14/Gold-Skulltula-OOTNS2-017-Screen.jpg/640px-Gold-Skulltula-OOTNS2-017-Screen.jpg",
+            "description": "Location: Hyrule Field\nThere is a tree almost directly in the middle between Lon Lon Ranch and the entrance to Kokiri Forest. Roll into this tree and a Gold Skulltula will drop out."
+          },
+          {
+            "coords": [
+              -1904.8,
+              1088.2
+            ],
+            "id": "GoldSkulltula018",
+            "name": "Gold Skulltula #18",
+            "link": "Ocarina of Time Gold Skulltulas#Kokiri_Forest_(Gold_Skulltulas_18-19)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/60/Gold-Skulltula-OOTNS2-018-Screen.jpg/640px-Gold-Skulltula-OOTNS2-018-Screen.jpg",
+            "description": "Location: Kokiri Forest (Night)\nBehind the Know-It-All Brothers' house, at the west side of the map.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1879.8,
+              1468.6
+            ],
+            "id": "GoldSkulltula019",
+            "name": "Gold Skulltula #19",
+            "link": "Ocarina of Time Gold Skulltulas#Kokiri_Forest_(Gold_Skulltulas_18-19)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7f/Gold-Skulltula-OOTNS2-019-Screen.jpg/640px-Gold-Skulltula-OOTNS2-019-Screen.jpg",
+            "description": "Location: Kokiri Forest\nDrop a Bug in the Fresh Soil, just east of the Kokiri Shop.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1348.1,
+              1198.4
+            ],
+            "id": "GoldSkulltula020",
+            "name": "Gold Skulltula #20",
+            "link": "Ocarina of Time Gold Skulltulas#Lost_Woods_(Gold_Skulltulas_20-21)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/04/Gold-Skulltula-OOTNS2-020-Screen.jpg/640px-Gold-Skulltula-OOTNS2-020-Screen.jpg",
+            "description": "Location: Lost Woods\nFrom the Kokiri Forest entrance, take a left and then another left. Drop a Bug in the Fresh Soil.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1121.7,
+              1338.5
+            ],
+            "id": "GoldSkulltula021",
+            "name": "Gold Skulltula #21",
+            "link": "Ocarina of Time Gold Skulltulas#Lost_Woods_(Gold_Skulltulas_20-21)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/14/Gold-Skulltula-OOTNS2-021-Screen.jpg/640px-Gold-Skulltula-OOTNS2-021-Screen.jpg",
+            "description": "Location: Lost Woods\nFrom the Kokiri Forest entrance, take a right, left, right, left, and then left. Behind the Business Scrub on the right, there is some Fresh Soil. Drop a Bug to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1136.1,
+              888.7
+            ],
+            "id": "GoldSkulltula022",
+            "name": "Gold Skulltula #22",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltulas_22-26)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a2/Gold-Skulltula-OOTNS2-022-Screen.jpg/640px-Gold-Skulltula-OOTNS2-022-Screen.jpg",
+            "description": "Location: Death Mountain Trail\nJust outside of Dodongo Cavern, there is some Fresh Soil. Drop a Bug into the soil to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3031.3,
+              1010.1
+            ],
+            "id": "GoldSkulltula023",
+            "name": "Gold Skulltula #23",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltulas_22-26)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0d/Gold-Skulltula-OOTNS2-023-Screen.jpg/640px-Gold-Skulltula-OOTNS2-023-Screen.jpg",
+            "description": "Location: Dodongo Cavern (1F)\nIn the main chamber, take the path to the southeast. In the hallway, there is a wall to the south that can be bombed. If one of the Baby Dodongos is defeated near the wall, its body will blow up the wall. The Skulltula is then found on the wall.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3681.2,
+              645.2
+            ],
+            "id": "GoldSkulltula024",
+            "name": "Gold Skulltula #24",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltulas_22-26)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/98/Gold-Skulltula-OOTNS2-024-Screen.jpg/640px-Gold-Skulltula-OOTNS2-024-Screen.jpg",
+            "description": "Location: Dodongo Cavern (2F)\nAt the west side of the dungeon, after using a Bomb Flower to blow up and create a massive staircase, climb up and walk around. At the south end of the room up on the fencing, there is a Gold Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3730.3,
+              866.2
+            ],
+            "id": "GoldSkulltula025",
+            "name": "Gold Skulltula #25",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltulas_22-26)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/31/Gold-Skulltula-OOTNS2-025-Screen.jpg/640px-Gold-Skulltula-OOTNS2-025-Screen.jpg",
+            "description": "Location: Dodongo Cavern (2F)\nOn the upper floor in the main chamber, there is a boulder at the northeast that can be blown up with bombs. Inside the room, there are two Dodongos that are guarding the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3404.0,
+              663.1
+            ],
+            "id": "GoldSkulltula026",
+            "name": "Gold Skulltula #26",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltulas_22-26)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b3/Gold-Skulltula-OOTNS2-026-Screen.jpg/640px-Gold-Skulltula-OOTNS2-026-Screen.jpg",
+            "description": "Location: Dodongo Cavern (1F)\nJust before the boss room, at the far northwest end of the dungeon, there is a wall that can be blown up with a bomb. Inside, the Skulltula is hiding behind the Armos statue.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              947.3,
+              849.9
+            ],
+            "id": "GoldSkulltula027",
+            "name": "Gold Skulltula #27",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_(Gold_Skulltulas_27-29)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Gold-Skulltula-OOTNS2-027-Screen.jpg/640px-Gold-Skulltula-OOTNS2-027-Screen.jpg",
+            "description": "Location: Death Mountain Trail\nJust south of Dodongo Cavern on the path heading back to Kakariko Village, there are some boulders on the east side. Use a Bomb to blast them and find the Skulltula behind."
+          },
+          {
+            "coords": [
+              1766.3,
+              205.6
+            ],
+            "id": "GoldSkulltula028",
+            "name": "Gold Skulltula #28",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_(Gold_Skulltulas_27-29)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1a/Gold-Skulltula-OOTNS2-028-Screen.jpg/640px-Gold-Skulltula-OOTNS2-028-Screen.jpg",
+            "description": "Location: Goron City\nIn Goron City on the top floor, either blast the rocks or walk across the narrow bridge to reach the northwest part of the area. Here there is a maze of blocks that can be blown up with bombs, beginning with the one on the right. In the back of this cave, there is a wooden crate. Roll into the crate to find the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1898.5,
+              892.1
+            ],
+            "id": "GoldSkulltula029",
+            "name": "Gold Skulltula #29",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_(Gold_Skulltulas_27-29)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/24/Gold-Skulltula-OOTNS2-029-Screen.jpg/640px-Gold-Skulltula-OOTNS2-029-Screen.jpg",
+            "description": "Location: Death Mountain Crater\nOnce you enter the Death Mountain Crater, walk forward, and to the left there are two wooden crates. Roll into the further crate to find the Gold Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -80.0,
+              933.0
+            ],
+            "id": "GoldSkulltula030",
+            "name": "Gold Skulltula #30",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_River_and_Fountain_(Gold_Skulltulas_30-32)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/52/Gold-Skulltula-OOTNS2-030-Screen.jpg/640px-Gold-Skulltula-OOTNS2-030-Screen.jpg",
+            "description": "Location: Zora River\nNear the entrance of the Zora River, drop a Bug in the Fresh Soil near the Bean Seller.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              72.3,
+              1632.9
+            ],
+            "id": "GoldSkulltula031",
+            "name": "Gold Skulltula #31",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_River_and_Fountain_(Gold_Skulltulas_30-32)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8d/Gold-Skulltula-OOTNS2-031-Screen.jpg/640px-Gold-Skulltula-OOTNS2-031-Screen.jpg",
+            "description": "Location: Zora River (Night)\nRight near the waterfall that leads to Zora Domain. Drop down below and at nighttime a Skulltula is against the wall.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -588.2,
+              2798.7
+            ],
+            "id": "GoldSkulltula032",
+            "name": "Gold Skulltula #32",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_River_and_Fountain_(Gold_Skulltulas_30-32)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f4/Gold-Skulltula-OOTNS2-032-Screen.jpg/640px-Gold-Skulltula-OOTNS2-032-Screen.jpg",
+            "description": "Location: Zora Fountain\nRoll into the tree located at the south end of the Zora Fountain.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -652.4,
+              3469.1
+            ],
+            "id": "GoldSkulltula033",
+            "name": "Gold Skulltula #33",
+            "link": "Ocarina of Time Gold Skulltulas#Lord_Jabu-Jabu's_Belly_(Gold_Skulltulas_33-36)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/ad/Gold-Skulltula-OOTNS2-033-Screen.jpg/640px-Gold-Skulltula-OOTNS2-033-Screen.jpg",
+            "description": "Location: Lord Jabu-Jabu's Belly (B1)\nStep on the floor switch to raise the water. Climb the vines to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -574.0,
+              3420.0
+            ],
+            "id": "GoldSkulltula034",
+            "name": "Gold Skulltula #34",
+            "link": "Ocarina of Time Gold Skulltulas#Lord_Jabu-Jabu's_Belly_(Gold_Skulltulas_33-36)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0e/Gold-Skulltula-OOTNS2-034-Screen.jpg/640px-Gold-Skulltula-OOTNS2-034-Screen.jpg",
+            "description": "Location: Lord Jabu-Jabu's Belly (B1)\nAfter falling down the hole after removing the green tentacle, the Skulltula is on the wall. Use the Boomerang to defeat it.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -595.8,
+              3387.4
+            ],
+            "id": "GoldSkulltula035",
+            "name": "Gold Skulltula #35",
+            "link": "Ocarina of Time Gold Skulltulas#Lord_Jabu-Jabu's_Belly_(Gold_Skulltulas_33-36)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/dc/Gold-Skulltula-OOTNS2-035-Screen.jpg/640px-Gold-Skulltula-OOTNS2-035-Screen.jpg",
+            "description": "Location: Lord Jabu-Jabu's Belly (B1)\nRight next to the previous Skulltula. It is located up above in the room just before battling the Big Octo.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -395.0,
+              3501.6
+            ],
+            "id": "GoldSkulltula036",
+            "name": "Gold Skulltula #36",
+            "link": "Ocarina of Time Gold Skulltulas#Lord_Jabu-Jabu's_Belly_(Gold_Skulltulas_33-36)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/79/Gold-Skulltula-OOTNS2-036-Screen.jpg/640px-Gold-Skulltula-OOTNS2-036-Screen.jpg",
+            "description": "Location: Lord Jabu-Jabu's Belly (2F)\nTwo rooms before the battle with Barinade, the Skulltula is on the vines and it's impossible to miss.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -545.0,
+              2628.4
+            ],
+            "id": "GoldSkulltula037",
+            "name": "Gold Skulltula #37",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_Fountain_(Gold_Skulltula_37)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b5/Gold-Skulltula-OOTNS2-037-Screen.jpg/640px-Gold-Skulltula-OOTNS2-037-Screen.jpg",
+            "description": "Location: Zora Fountain (Night)\nImmediately after completing Jabu-Jabu's Belly and back at Zora Fountain, the Gold Skulltula can be found against the southwest wall at nighttime. Use the Boomerang to reach it.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -460.0,
+              -313.4
+            ],
+            "id": "GoldSkulltula038",
+            "name": "Gold Skulltula #38",
+            "link": "Ocarina of Time Gold Skulltulas#Lon_Lon_Ranch_(Gold_Skulltulas_38-39)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/9c/Gold-Skulltula-OOTNS2-038-Screen.jpg/640px-Gold-Skulltula-OOTNS2-038-Screen.jpg",
+            "description": "Location: Lon Lon Ranch (Night)\nUpon entering the ranch, head forward and look up on the left. On the outside of the window at night a Skulltula can be heard crawling around.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -651.8,
+              -581.4
+            ],
+            "id": "GoldSkulltula039",
+            "name": "Gold Skulltula #39",
+            "link": "Ocarina of Time Gold Skulltulas#Lon_Lon_Ranch_(Gold_Skulltulas_38-39)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/82/Gold-Skulltula-OOTNS2-039-Screen.jpg/640px-Gold-Skulltula-OOTNS2-039-Screen.jpg",
+            "description": "Location: Lon Lon Ranch (Night)\nIn the storage shed at the southwest part of the ranch. At nighttime a Skulltula can be seen crawling on the vines. Use the Boomerang to defeat the Skulltula."
+          },
+          {
+            "coords": [
+              -92.1,
+              -1381.8
+            ],
+            "id": "GoldSkulltula040",
+            "name": "Gold Skulltula #40",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Valley_(Gold_Skulltula_40)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1e/Gold-Skulltula-OOTNS2-040-Screen.jpg/640px-Gold-Skulltula-OOTNS2-040-Screen.jpg",
+            "description": "Location: Gerudo Valley (Night)\nOnce you enter Gerudo Valley, there is a wooden ramp above the water. The Skulltula can be found underneath the ramp at night. Use the Boomerang to reach the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1292.6,
+              -878.5
+            ],
+            "id": "GoldSkulltula041",
+            "name": "Gold Skulltula #41",
+            "link": "Ocarina of Time Gold Skulltulas#Lake_Hylia_(Gold_Skulltula_41)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/dd/Gold-Skulltula-OOTNS2-041-Screen.jpg/640px-Gold-Skulltula-OOTNS2-041-Screen.jpg",
+            "description": "Location: Lake Hylia (Night)\nFound on the backside of the Lakeside Laboratory at night. The Boomerang can be used to reach the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              283.7,
+              1357.4
+            ],
+            "id": "GoldSkulltula042",
+            "name": "Gold Skulltula #42",
+            "link": "Ocarina of Time Gold Skulltulas#Graveyard_(Gold_Skulltula_42)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/28/Gold-Skulltula-OOTNS2-042-Screen.jpg/640px-Gold-Skulltula-OOTNS2-042-Screen.jpg",
+            "description": "Location: Graveyard (Night)\nFound just on the side of Dampé's house. Use the Boomerang at nighttime to defeat the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -863.3,
+              -625.6
+            ],
+            "id": "GoldSkulltula043",
+            "name": "Gold Skulltula #43",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Field_(Gold_Skulltula_43)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e7/Gold-Skulltula-OOTNS2-043-Screen.jpg/640px-Gold-Skulltula-OOTNS2-043-Screen.jpg",
+            "description": "Location: Hyrule Field (Night)\nFound at the southwest part of Hyrule Field, in the bushes. There is a Secret Grotto next to a large Peahat. Use Bombs to open the grotto and inside, use the Boomerang to get the Skulltula."
+          },
+          {
+            "coords": [
+              199.2,
+              951.4
+            ],
+            "id": "GoldSkulltula044",
+            "name": "Gold Skulltula #44",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltula_44)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d6/Gold-Skulltula-OOTNS2-044-Screen.jpg/640px-Gold-Skulltula-OOTNS2-044-Screen.jpg",
+            "description": "Location: Kakariko Village (Night)\nAfter acquiring the Hookshot, use it on the vines at the south end of town, next to the building with the blue roof. From there, you'll find a Skulltula on the wall at nighttime.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              933.3,
+              -761.5
+            ],
+            "id": "GoldSkulltula045",
+            "name": "Gold Skulltula #45",
+            "link": "Ocarina of Time Gold Skulltulas#Ganondorf's_Castle_(Gold_Skulltula_45)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3d/Gold-Skulltula-OOTNS2-045-Screen.jpg/640px-Gold-Skulltula-OOTNS2-045-Screen.jpg",
+            "description": "Location: Ganondorf's Castle\nMake your way to Ganondorf's Castle and once you walk back by the broken arch on the right, turn around and look up to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2074.2,
+              1514.5
+            ],
+            "id": "GoldSkulltula046",
+            "name": "Gold Skulltula #46",
+            "link": "Ocarina of Time Gold Skulltulas#Kokiri_Forest_(Gold_Skulltula_46)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fa/Gold-Skulltula-OOTNS2-046-Screen.jpg/640px-Gold-Skulltula-OOTNS2-046-Screen.jpg",
+            "description": "Location: Kokiri Forest (Night)\nLocated behind the house at the far southeast end of town. Aim up with the Hookshot at nighttime to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -653.7,
+              1389.1
+            ],
+            "id": "GoldSkulltula047",
+            "name": "Gold Skulltula #47",
+            "link": "Ocarina of Time Gold Skulltulas#Sacred_Grove_(Gold_Skulltula_47)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/04/Gold-Skulltula-OOTNS2-047-Screen.jpg/640px-Gold-Skulltula-OOTNS2-047-Screen.jpg",
+            "description": "Location: Sacred Grove\nAfter going through the maze and defeating the Moblins, just before reaching the Great Moblin, turn back around and climb the ladder. There is a Skulltula along the wall to the east.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3893.2,
+              3501.7
+            ],
+            "id": "GoldSkulltula048",
+            "name": "Gold Skulltula #48",
+            "link": "Ocarina of Time Gold Skulltulas#Forest_Temple_(Gold_Skulltulas_48-52)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/70/Gold-Skulltula-OOTNS2-048-Screen.jpg/640px-Gold-Skulltula-OOTNS2-048-Screen.jpg",
+            "description": "Location: Forest Temple (1F)\nIn the entrance room, climb up the vines on the right and then shoot the Skulltula that is also on the vines.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3589.9,
+              3488.3
+            ],
+            "id": "GoldSkulltula049",
+            "name": "Gold Skulltula #49",
+            "link": "Ocarina of Time Gold Skulltulas#Forest_Temple_(Gold_Skulltulas_48-52)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a9/Gold-Skulltula-OOTNS2-049-Screen.jpg/640px-Gold-Skulltula-OOTNS2-049-Screen.jpg",
+            "description": "Location: Forest Temple (1F)\nIn the central chamber of the temple, there is a door at the north end of the room. Turn around and look to the east to see the Skulltula on the wall.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3647.6,
+              3342.0
+            ],
+            "id": "GoldSkulltula050",
+            "name": "Gold Skulltula #50",
+            "link": "Ocarina of Time Gold Skulltulas#Forest_Temple_(Gold_Skulltulas_48-52)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2b/Gold-Skulltula-OOTNS2-050-Screen.jpg/640px-Gold-Skulltula-OOTNS2-050-Screen.jpg",
+            "description": "Location: Forest Temple (1F)\nAfter getting the Boss Key and dropping down to the floor below, you'll exit and be back in the west courtyard. The Skulltula is found higher up against the south wall.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3543.5,
+              3607.4
+            ],
+            "id": "GoldSkulltula051",
+            "name": "Gold Skulltula #51",
+            "link": "Ocarina of Time Gold Skulltulas#Forest_Temple_(Gold_Skulltulas_48-52)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/eb/Gold-Skulltula-OOTNS2-051-Screen.jpg/640px-Gold-Skulltula-OOTNS2-051-Screen.jpg",
+            "description": "Location: Forest Temple (1F)\nAfter falling down, you'll be in a black and white checkerboard room. Exit to the west to be back in the east courtyard. Here you can play the Scarecrow Song and Pierre will appear. Hookshot to Pierre to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3921.6,
+              3839.7
+            ],
+            "id": "GoldSkulltula052",
+            "name": "Gold Skulltula #52",
+            "link": "Ocarina of Time Gold Skulltulas#Forest_Temple_(Gold_Skulltulas_48-52)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d2/Gold-Skulltula-OOTNS2-052-Screen.jpg/640px-Gold-Skulltula-OOTNS2-052-Screen.jpg",
+            "description": "Location: Forest Temple (B2)\nAfter reaching the lowest basement, take the south path and defeat the Skulltula. The Gold Skulltula is up on the wall to the side.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1221.2,
+              13.1
+            ],
+            "id": "GoldSkulltula053",
+            "name": "Gold Skulltula #53",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Castle_(Gold_Skulltula_53)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/9a/Gold-Skulltula-OOTNS2-053-Screen.jpg/640px-Gold-Skulltula-OOTNS2-053-Screen.jpg",
+            "description": "Location: Hyrule Castle\nThere is a Secret Grotto near where Link first met Talon outside Hyrule Castle. At the southeast of this area, play the Song of Storms to unlock the grotto. Inside, blow up the boulders and one of the alcoves has a Skulltula up top.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1125.1,
+              1345.3
+            ],
+            "id": "GoldSkulltula054",
+            "name": "Gold Skulltula #54",
+            "link": "Ocarina of Time Gold Skulltulas#Lost_Woods_(Gold_Skulltula_54)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/98/Gold-Skulltula-OOTNS2-054-Screen.jpg/640px-Gold-Skulltula-OOTNS2-054-Screen.jpg",
+            "description": "Location: Lost Woods\nFrom the Kokiri Forest entrance of the Lost Woods, head right, left, right, left, and left. Use the leaf from the Magic Bean to reach the higher ledge with the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -901.2,
+              31.8
+            ],
+            "id": "GoldSkulltula055",
+            "name": "Gold Skulltula #55",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Field_(Gold_Skulltula_55)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/10/Gold-Skulltula-OOTNS2-055-Screen.jpg/640px-Gold-Skulltula-OOTNS2-055-Screen.jpg",
+            "description": "Location: Hyrule Field\nThere is a Secret Grotto found almost right in the middle between Kokiri Forest and Lake Hylia. Use a bomb to enter it as a child. Inside, read the Fairy Thought and defeat the regular Skulltula. Then return here as an adult and the Fairy Thought message has changed. Roll into the crate to get the Gold Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3126.3,
+              984.5
+            ],
+            "id": "GoldSkulltula056",
+            "name": "Gold Skulltula #56",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltula_56)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2f/Gold-Skulltula-OOTNS2-056-Screen.jpg/640px-Gold-Skulltula-OOTNS2-056-Screen.jpg",
+            "description": "Location: Dodongo Cavern\nEnter Dodongo Cavern as an adult. In the main chamber, take the path to the southeast. In this first room, look up to the higher ledge and play the Scarecrow Song. Hookshot up to Pierre and collect the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1707.0,
+              504.5
+            ],
+            "id": "GoldSkulltula057",
+            "name": "Gold Skulltula #57",
+            "link": "Ocarina of Time Gold Skulltulas#Goron_City_(Gold_Skulltula_57)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fb/Gold-Skulltula-OOTNS2-057-Screen.jpg/640px-Gold-Skulltula-OOTNS2-057-Screen.jpg",
+            "description": "Location: Goron City\nDrop down to the second highest level of the city and make your way to the northeast part of the map. From there, look towards the center of the room and the Skulltula is underneath the middle platform.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              2177.3,
+              936.6
+            ],
+            "id": "GoldSkulltula058",
+            "name": "Gold Skulltula #58",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_Crater_(Gold_Skulltula_58)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/75/Gold-Skulltula-OOTNS2-058-Screen.jpg/640px-Gold-Skulltula-OOTNS2-058-Screen.jpg",
+            "description": "Location: Death Mountain Crater\nAfter learning the Bolero of Fire, return to the Death Mountain Crater as a child. Drop a Bug into the Fresh Soil to get the Gold Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3016.2,
+              3432.4
+            ],
+            "id": "GoldSkulltula059",
+            "name": "Gold Skulltula #59",
+            "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/62/Gold-Skulltula-OOTNS2-059-Screen.jpg/640px-Gold-Skulltula-OOTNS2-059-Screen.jpg",
+            "description": "Location: Fire Temple (1F)\nFrom the entrance, head right a screen to the large open room. At the northeast corner, ride the platform up to the time block. Play the Song of Time and head through the door. Avoid the Flying Tiles and Like Like to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3404.5,
+              3218.0
+            ],
+            "id": "GoldSkulltula060",
+            "name": "Gold Skulltula #60",
+            "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8c/Gold-Skulltula-OOTNS2-060-Screen.jpg/640px-Gold-Skulltula-OOTNS2-060-Screen.jpg",
+            "description": "Location: Fire Temple (3F)\nOnce you reach the large room with the rolling boulders on the 3F, head to the north part of the room. Use a bomb on the debris to find the Skulltula behind it.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3712.7,
+              3798.4
+            ],
+            "id": "GoldSkulltula061",
+            "name": "Gold Skulltula #61",
+            "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/99/Gold-Skulltula-OOTNS2-061-Screen.jpg/640px-Gold-Skulltula-OOTNS2-061-Screen.jpg",
+            "description": "Location: Fire Temple (4F)\nIn the room with the rolling boulders on the 3F, head to the north side of the room on the higher ledges. Play the Scarecrow Song and hookshot to Pierre. Then hookshot to the target next to Pierre and ride it up. Go through the door and climb the grating here. The Skulltula can be found on the wall here.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3718.5,
+              3208.9
+            ],
+            "id": "GoldSkulltula062",
+            "name": "Gold Skulltula #62",
+            "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ef/Gold-Skulltula-OOTNS2-062-Screen.jpg/640px-Gold-Skulltula-OOTNS2-062-Screen.jpg",
+            "description": "Location: Fire Temple (5F)\nImmediately after getting the previous Skulltula, head through the door to be in a giant open room on the 5F. The Skulltula can be found against the wall just to the right when entering.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              2994.3,
+              3227.9
+            ],
+            "id": "GoldSkulltula063",
+            "name": "Gold Skulltula #63",
+            "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3a/Gold-Skulltula-OOTNS2-063-Screen.jpg/640px-Gold-Skulltula-OOTNS2-063-Screen.jpg",
+            "description": "Location: Fire Temple (1F)\nLate in the temple, return to the entrance of the temple and use the Megaton Hammer to clear the blocks on the right. Progress two rooms until you reach a room with a Like Like and more Flying Tiles. Break the boulder here to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1482.1,
+              1077.6
+            ],
+            "id": "GoldSkulltula064",
+            "name": "Gold Skulltula #64",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_Trail_(Gold_Skulltulas_64-65)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ef/Gold-Skulltula-OOTNS2-064-Screen.jpg/640px-Gold-Skulltula-OOTNS2-064-Screen.jpg",
+            "description": "Location: Death Mountain Trail\nNear the top of the Death Mountain Trail, just down the wall from the Death Mountain Crater, there is a large rock on the east side of the path. Smash it with the Megaton Hammer to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1121.2,
+              952.3
+            ],
+            "id": "GoldSkulltula065",
+            "name": "Gold Skulltula #65",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_Trail_(Gold_Skulltulas_64-65)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/64/Gold-Skulltula-OOTNS2-065-Screen.jpg/640px-Gold-Skulltula-OOTNS2-065-Screen.jpg",
+            "description": "Location: Death Mountain Trail\nOutside of Goron City, there is another large rock that can be smashed with the hammer. Another Skulltula is found just beyond the wall.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -173.6,
+              1022.9
+            ],
+            "id": "GoldSkulltula066",
+            "name": "Gold Skulltula #66",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_River_(Gold_Skulltulas_66-67)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/19/Gold-Skulltula-OOTNS2-066-Screen.jpg/640px-Gold-Skulltula-OOTNS2-066-Screen.jpg",
+            "description": "Location: Zora River (Night)\nAt the center part of the river, make your way up to the higher plateau to the south. You can reach this by riding a bean plant, or by climbing up from the water on the south end. Against the southern wall, a Skulltula can be seen at nighttime and it can be defeated with the Hookshot.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              68.0,
+              1476.3
+            ],
+            "id": "GoldSkulltula067",
+            "name": "Gold Skulltula #67",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_River_(Gold_Skulltulas_66-67)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4f/Gold-Skulltula-OOTNS2-067-Screen.jpg/640px-Gold-Skulltula-OOTNS2-067-Screen.jpg",
+            "description": "Location: Zora River (Night)\nTowards the back end of the river, closer to the Zora Domain entrance. When the path crosses a bridge and turns east, a Skulltula can be seen along the north wall, way up there. Standing on the very edge, Link is barely able to reach the Skulltula with the Hookshot.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -251.9,
+              1955.9
+            ],
+            "id": "GoldSkulltula068",
+            "name": "Gold Skulltula #68",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_Domain_(Gold_Skulltula_68)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4c/Gold-Skulltula-OOTNS2-068-Screen.jpg/640px-Gold-Skulltula-OOTNS2-068-Screen.jpg",
+            "description": "Location: Zora Domain\nMake your way to the top of the waterfall. Look against the wall to the left and you'll barely see the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1618.9,
+              3671.8
+            ],
+            "id": "GoldSkulltula069",
+            "name": "Gold Skulltula #69",
+            "link": "Ocarina of Time Gold Skulltulas#Ice_Cavern_(Gold_Skulltulas_69-71)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b8/Gold-Skulltula-OOTNS2-069-Screen.jpg/640px-Gold-Skulltula-OOTNS2-069-Screen.jpg",
+            "description": "Location: Ice Cavern\nOnce you reach the central room that requires Link to collect five diamonds, look up to the wall on the left, just above the red ice. Use the Hookshot to defeat the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1638.2,
+              3908.3
+            ],
+            "id": "GoldSkulltula070",
+            "name": "Gold Skulltula #70",
+            "link": "Ocarina of Time Gold Skulltulas#Ice_Cavern_(Gold_Skulltulas_69-71)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/54/Gold-Skulltula-OOTNS2-070-Screen.jpg/640px-Gold-Skulltula-OOTNS2-070-Screen.jpg",
+            "description": "Location: Ice Cavern\nAt the east end of the dungeon, right after you get the Compass from the chest, turn around and the Skulltula is on the right.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1598.1,
+              3622.2
+            ],
+            "id": "GoldSkulltula071",
+            "name": "Gold Skulltula #71",
+            "link": "Ocarina of Time Gold Skulltulas#Ice_Cavern_(Gold_Skulltulas_69-71)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fe/Gold-Skulltula-OOTNS2-071-Screen.jpg/640px-Gold-Skulltula-OOTNS2-071-Screen.jpg",
+            "description": "Location: Ice Cavern\nAt the west side of the dungeon, in the large block-pushing room, look at the wall to the southeast to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1243.2,
+              -861.5
+            ],
+            "id": "GoldSkulltula072",
+            "name": "Gold Skulltula #72",
+            "link": "Ocarina of Time Gold Skulltulas#Lake_Hylia_(Gold_Skulltula_72)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/df/Gold-Skulltula-OOTNS2-072-Screen.jpg/640px-Gold-Skulltula-OOTNS2-072-Screen.jpg",
+            "description": "Location: Lake Hylia Lakeside Laboratory\nEnter the Lakeside Laboratory and jump in the water. Use the Iron Boots to sink to the bottom and then roll into the wooden crate to get the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2472.9,
+              -3091.3
+            ],
+            "id": "GoldSkulltula073",
+            "name": "Gold Skulltula #73",
+            "link": "Ocarina of Time Gold Skulltulas#Water_Temple_(Gold_Skulltulas_73-77)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d3/Gold-Skulltula-OOTNS2-073-Screen.jpg/640px-Gold-Skulltula-OOTNS2-073-Screen.jpg",
+            "description": "Location: Water Temple (B1)\nAfter raising the water level to the middle level, a platform rises in the central pillar. Use the Iron Boots and sink below. Hit the switch, clear the enemies, and float back up. There is a chest here with a Red Rupee, but also a Gold Skulltula on the opposite wall.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2030.1,
+              -3010.6
+            ],
+            "id": "GoldSkulltula074",
+            "name": "Gold Skulltula #74",
+            "link": "Ocarina of Time Gold Skulltulas#Water_Temple_(Gold_Skulltulas_73-77)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/42/Gold-Skulltula-OOTNS2-074-Screen.jpg/640px-Gold-Skulltula-OOTNS2-074-Screen.jpg",
+            "description": "Location: Water Temple (2F)\nAfter raising the water to the middle level, take the east path on the 1F. Float up to the 2nd floor and there is a cracked wall here. Break it with a bomb or hammer and you'll find a Gold Skulltula in the next room.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1882.8,
+              -3287.7
+            ],
+            "id": "GoldSkulltula075",
+            "name": "Gold Skulltula #75",
+            "link": "Ocarina of Time Gold Skulltulas#Water_Temple_(Gold_Skulltulas_73-77)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/06/Gold-Skulltula-OOTNS2-075-Screen.jpg/640px-Gold-Skulltula-OOTNS2-075-Screen.jpg",
+            "description": "Location: Water Temple (2F)\nAfter defeating Dark Link and getting the Longshot, you'll drop down into some waterways. At the second turn near the end of the waterway, a Skulltula can be found along the north wall. Link can use Iron Boots and shoot the Skulltula down with the Longshot from underwater.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2045.6,
+              -3636.4
+            ],
+            "id": "GoldSkulltula076",
+            "name": "Gold Skulltula #76",
+            "link": "Ocarina of Time Gold Skulltulas#Water_Temple_(Gold_Skulltulas_73-77)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ec/Gold-Skulltula-OOTNS2-076-Screen.jpg/640px-Gold-Skulltula-OOTNS2-076-Screen.jpg",
+            "description": "Location: Water Temple (3F)\nAfter getting the Longshot, return to the middle room where you can raise the water to the middle level. Aim the Longshot at the ceiling to find a Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2520.9,
+              -3637.5
+            ],
+            "id": "GoldSkulltula077",
+            "name": "Gold Skulltula #77",
+            "link": "Ocarina of Time Gold Skulltulas#Water_Temple_(Gold_Skulltulas_73-77)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/38/Gold-Skulltula-OOTNS2-077-Screen.jpg/640px-Gold-Skulltula-OOTNS2-077-Screen.jpg",
+            "description": "Location: Water Temple (1F)\nAfter getting the Boss Key, exit the room and there is a small waterfall. Look up beyond the waterfall to find a Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1737.2,
+              -963.8
+            ],
+            "id": "GoldSkulltula078",
+            "name": "Gold Skulltula #78",
+            "link": "Ocarina of Time Gold Skulltulas#Lake_Hylia_(Gold_Skulltula_78)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/bb/Gold-Skulltula-OOTNS2-078-Screen.jpg/640px-Gold-Skulltula-OOTNS2-078-Screen.jpg",
+            "description": "Location: Lake Hylia (Night)\nOn the island where Link warps to after playing the Serenade of Water, there is a tree with some vines at the top. Use the Longshot to grapple and you'll find a Skulltula here.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              541.2,
+              3378.5
+            ],
+            "id": "GoldSkulltula079",
+            "name": "Gold Skulltula #79",
+            "link": "Ocarina of Time Gold Skulltulas#Bottom_of_the_Well_(Gold_Skulltulas_79-81)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/00/Gold-Skulltula-OOTNS2-079-Screen.jpg/640px-Gold-Skulltula-OOTNS2-079-Screen.jpg",
+            "description": "Location: Bottom of the Well\nThere are two locked doors in the center room of the dungeon, both leading to Skulltulas. One of the small keys is at the west end of the dungeon. Use the Silver Scale to dive under the fence. In the room, defeat the Gibdo and burn the casket straight ahead to find a small key. Use it on the locked door to the west and get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              540.1,
+              3421.7
+            ],
+            "id": "GoldSkulltula080",
+            "name": "Gold Skulltula #80",
+            "link": "Ocarina of Time Gold Skulltulas#Bottom_of_the_Well_(Gold_Skulltulas_79-81)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0f/Gold-Skulltula-OOTNS2-080-Screen.jpg/640px-Gold-Skulltula-OOTNS2-080-Screen.jpg",
+            "description": "Location: Bottom of the Well\nAt the southeast part of the dungeon, wear the Lenses of Truth to see through a fake wall that leads to a chest containing a small key. Use the key on the door to the east. Inside, wear the lenses to see where the path is and reach the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              490.5,
+              3509.8
+            ],
+            "id": "GoldSkulltula081",
+            "name": "Gold Skulltula #81",
+            "link": "Ocarina of Time Gold Skulltulas#Bottom_of_the_Well_(Gold_Skulltulas_79-81)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/75/Gold-Skulltula-OOTNS2-081-Screen.jpg/640px-Gold-Skulltula-OOTNS2-081-Screen.jpg",
+            "description": "Location: Bottom of the Well\nEnter the room at the northeast part of the dungeon. Wear the Lenses of Truth to avoid falling in holes. In the next room, defeat the Like Like and use the Boomerang to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1739.2,
+              3935.0
+            ],
+            "id": "GoldSkulltula082",
+            "name": "Gold Skulltula #82",
+            "link": "Ocarina of Time Gold Skulltulas#Shadow_Temple_(Gold_Skulltulas_82-86)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/22/Gold-Skulltula-OOTNS2-082-Screen.jpg/640px-Gold-Skulltula-OOTNS2-082-Screen.jpg",
+            "description": "Location: Shadow Temple (B3)\nFound at the east end of the B3 Floor. Defeat all of the Fire Keese and the Like Like in the room. The Skulltula, along with two chests, can be found in the subsequent room.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1761.1,
+              3664.3
+            ],
+            "id": "GoldSkulltula083",
+            "name": "Gold Skulltula #83",
+            "link": "Ocarina of Time Gold Skulltulas#Shadow_Temple_(Gold_Skulltulas_82-86)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3a/Gold-Skulltula-OOTNS2-083-Screen.jpg/640px-Gold-Skulltula-OOTNS2-083-Screen.jpg",
+            "description": "Location: Shadow Temple (B3)\nAt the west end of the B3 Floor, in the room where spikes are falling from the ceiling. Climb up on top of the spikes and make your way to the northeast part of the room. Use the Hookshot to get the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1908.4,
+              3755.1
+            ],
+            "id": "GoldSkulltula084",
+            "name": "Gold Skulltula #84",
+            "link": "Ocarina of Time Gold Skulltulas#Shadow_Temple_(Gold_Skulltulas_82-86)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3b/Gold-Skulltula-OOTNS2-084-Screen.jpg/640px-Gold-Skulltula-OOTNS2-084-Screen.jpg",
+            "description": "Location: Shadow Temple (B3)\nWhile making your way through the narrow corridors with large fans, use the Iron Boots when you are at the 3rd fan and turn around. The Skulltula is down below.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1447.6,
+              3713.6
+            ],
+            "id": "GoldSkulltula085",
+            "name": "Gold Skulltula #85",
+            "link": "Ocarina of Time Gold Skulltulas#Shadow_Temple_(Gold_Skulltulas_82-86)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/31/Gold-Skulltula-OOTNS2-085-Screen.jpg/640px-Gold-Skulltula-OOTNS2-085-Screen.jpg",
+            "description": "Location: Shadow Temple (B4)\nWhen you reach the room with the giant ferry boat, look to the west before climbing on the boat. Up above, you can play the Scarecrow Song to summon Pierre. Use the Hookshot to reach the platform and find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1450.8,
+              3124.8
+            ],
+            "id": "GoldSkulltula086",
+            "name": "Gold Skulltula #86",
+            "link": "Ocarina of Time Gold Skulltulas#Shadow_Temple_(Gold_Skulltulas_82-86)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0a/Gold-Skulltula-OOTNS2-086-Screen.jpg/640px-Gold-Skulltula-OOTNS2-086-Screen.jpg",
+            "description": "Location: Shadow Temple (B4)\nAt the far west end of the B4 Floor, there is an optional room that has three large spinning skulls. Toss bombs into the skulls to break them, with one of them holding a Gold Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -110.0,
+              -1790.2
+            ],
+            "id": "GoldSkulltula087",
+            "name": "Gold Skulltula #87",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Valley_(Gold_Skulltulas_87-88)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/76/Gold-Skulltula-OOTNS2-087-Screen.jpg/640px-Gold-Skulltula-OOTNS2-087-Screen.jpg",
+            "description": "Location: Gerudo Valley (Night)\nAfter crossing the broken bridge to the west side of the valley, look at the large pillar to the south. A Skulltula can be seen here at nighttime.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              93.4,
+              -1834.9
+            ],
+            "id": "GoldSkulltula088",
+            "name": "Gold Skulltula #88",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Valley_(Gold_Skulltulas_87-88)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2c/Gold-Skulltula-OOTNS2-088-Screen.jpg/640px-Gold-Skulltula-OOTNS2-088-Screen.jpg",
+            "description": "Location: Gerudo Valley (Night)\nA Skulltula can be found on the wall behind the tent at nighttime.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              737.6,
+              -1814.3
+            ],
+            "id": "GoldSkulltula089",
+            "name": "Gold Skulltula #89",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Fortress_(Gold_Skulltulas_89-90)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d9/Gold-Skulltula-OOTNS2-089-Screen.jpg/640px-Gold-Skulltula-OOTNS2-089-Screen.jpg",
+            "description": "Location: Gerudo Fortress (Night)\nFrom the jail cell, jump and land on the higher ledge. Enter the first door and wrap around to the left. Climb the large ladder here and hookshot over to the treasure chest. Walk forward and the Skulltula can be found at the wall to the south during the nighttime.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              784.3,
+              -1500.6
+            ],
+            "id": "GoldSkulltula090",
+            "name": "Gold Skulltula #90",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Fortress_(Gold_Skulltulas_89-90)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ee/Gold-Skulltula-OOTNS2-090-Screen.jpg/640px-Gold-Skulltula-OOTNS2-090-Screen.jpg",
+            "description": "Location: Gerudo Fortress (Night)\nAt the Horseback Archery game, head over to the far bullseye post. The Skulltula can be found on the backside.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1266.7,
+              -2488.9
+            ],
+            "id": "GoldSkulltula091",
+            "name": "Gold Skulltula #91",
+            "link": "Ocarina of Time Gold Skulltulas#Mirage_Desert_(Gold_Skulltula_91)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/6c/Gold-Skulltula-OOTNS2-091-Screen.jpg/640px-Gold-Skulltula-OOTNS2-091-Screen.jpg",
+            "description": "Location: Mirage Desert\nAfter following the flags in the Mirage Desert, you'll come to a structure in the desert. Drop down to the basement area to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1398.9,
+              -3678.8
+            ],
+            "id": "GoldSkulltula092",
+            "name": "Gold Skulltula #92",
+            "link": "Ocarina of Time Gold Skulltulas#Evil_Desert_Colossus_(Gold_Skulltulas_92-94)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/91/Gold-Skulltula-OOTNS2-092-Screen.jpg/640px-Gold-Skulltula-OOTNS2-092-Screen.jpg",
+            "description": "Location: Evil Desert Colossus (Night)\nAt the far northwest part of the desert, there are a bunch of enemy Guay flying around. Against the wall to the west at nighttime, there is a Skulltula."
+          },
+          {
+            "coords": [
+              1132.0,
+              -3634.4
+            ],
+            "id": "GoldSkulltula093",
+            "name": "Gold Skulltula #93",
+            "link": "Ocarina of Time Gold Skulltulas#Evil_Desert_Colossus_(Gold_Skulltulas_92-94)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d0/Gold-Skulltula-OOTNS2-093-Screen.jpg/640px-Gold-Skulltula-OOTNS2-093-Screen.jpg",
+            "description": "Location: Evil Desert Colossus\nReturn as a child and drop a Bug in the Fresh Soil that is right next to the entrance to the Spirit Temple.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1223.2,
+              -3291.4
+            ],
+            "id": "GoldSkulltula094",
+            "name": "Gold Skulltula #94",
+            "link": "Ocarina of Time Gold Skulltulas#Evil_Desert_Colossus_(Gold_Skulltulas_92-94)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/eb/Gold-Skulltula-OOTNS2-094-Screen.jpg/640px-Gold-Skulltula-OOTNS2-094-Screen.jpg",
+            "description": "Location: Evil Desert Colossus (Night)\nAs an adult, ride the Magic Bean plant and it will take you to the higher platform at the northeast part of the desert. At nighttime, there is a Skulltula found here.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3034.5,
+              -3297.9
+            ],
+            "id": "GoldSkulltula095",
+            "name": "Gold Skulltula #95",
+            "link": "Ocarina of Time Gold Skulltulas#Spirit_Temple_(Gold_Skulltulas_95-99)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/6d/Gold-Skulltula-OOTNS2-095-Screen.jpg/640px-Gold-Skulltula-OOTNS2-095-Screen.jpg",
+            "description": "Location: Spirit Temple\nThe Skulltula is in the room on the west side of the dungeon where child Link acquires a small key. Use the Boomerang to defeat the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3177.6,
+              -3721.8
+            ],
+            "id": "GoldSkulltula096",
+            "name": "Gold Skulltula #96",
+            "link": "Ocarina of Time Gold Skulltulas#Spirit_Temple_(Gold_Skulltulas_95-99)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/09/Gold-Skulltula-OOTNS2-096-Screen.jpg/640px-Gold-Skulltula-OOTNS2-096-Screen.jpg",
+            "description": "Location: Spirit Temple\nFound in the large central chamber of the temple with the giant statue. The Skulltula is on the lowest level at the top-right corner of the map.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3503.4,
+              -3475.6
+            ],
+            "id": "GoldSkulltula097",
+            "name": "Gold Skulltula #97",
+            "link": "Ocarina of Time Gold Skulltulas#Spirit_Temple_(Gold_Skulltulas_95-99)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4c/Gold-Skulltula-OOTNS2-097-Screen.jpg/640px-Gold-Skulltula-OOTNS2-097-Screen.jpg",
+            "description": "Location: Spirit Temple\nFound in the room after collecting the five diamonds and a small key. As soon as you enter the small hallway, turn around to find the Skulltula above the door.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3076.2,
+              -3094.5
+            ],
+            "id": "GoldSkulltula098",
+            "name": "Gold Skulltula #98",
+            "link": "Ocarina of Time Gold Skulltulas#Spirit_Temple_(Gold_Skulltulas_95-99)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/97/Gold-Skulltula-OOTNS2-098-Screen.jpg/640px-Gold-Skulltula-OOTNS2-098-Screen.jpg",
+            "description": "Location: Spirit Temple\nFound at the east side of the temple, in one of the first rooms as an adult. Located in the room with the rolling boulders, it is in one of the small openings on the side.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3749.0,
+              -3339.5
+            ],
+            "id": "GoldSkulltula099",
+            "name": "Gold Skulltula #99",
+            "link": "Ocarina of Time Gold Skulltulas#Spirit_Temple_(Gold_Skulltulas_95-99)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0c/Gold-Skulltula-OOTNS2-099-Screen.jpg/640px-Gold-Skulltula-OOTNS2-099-Screen.jpg",
+            "description": "Location: Spirit Temple\nFound in the large central chamber of the temple with the giant statue. At the northwest corner of the room, play the Scarecrow Song to summon Pierre. Use the Longshot to reach him and find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -477.5,
+              2911.5
+            ],
+            "id": "GoldSkulltula100",
+            "name": "Gold Skulltula #100",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_Fountain_(Gold_Skulltula_100)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a9/Gold-Skulltula-OOTNS2-100-Screen.jpg/640px-Gold-Skulltula-OOTNS2-100-Screen.jpg",
+            "description": "Location: Zora Fountain (Night)\nAfter acquiring the Silver Gauntlets, return to Zora Fountain and head to the southeast part of the map. Lift the large rocks to find a passageway. Wear the Lenses of Truth to see the Skulltulas here. Climb further up until you are overlooking Zora Fountain. Turn around and at nighttime, a Skulltula can be seen up above.",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
       }
     ]
   },

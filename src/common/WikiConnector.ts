@@ -111,7 +111,7 @@ export class WikiConnector {
   public getPageUrl(pageTitle: string): string {
     return `${
       LOCAL ? "https://www.zeldadungeon.net" : ""
-    }/wiki/${encodeURIComponent(pageTitle)}`;
+    }/wiki/${encodeURIComponent(pageTitle).replace("%23", "#")}`; // keep section anchors
   }
 
   public getEditLink(pageTitle: string): string {
