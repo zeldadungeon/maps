@@ -17,8 +17,8 @@
           },
           {
             "coords": [
-              -1899,
-              -1147
+              -2022,
+              -1196
             ],
             "id": "Location003",
             "name": "Lake Hylia",
@@ -1063,8 +1063,8 @@
           },
           {
             "coords": [
-              -1580.1,
-              -514.4
+              -1703.4,
+              -563.2
             ],
             "id": "GossipQuest078",
             "name": "Ferryboat",
@@ -1073,8 +1073,8 @@
           },
           {
             "coords": [
-              -1582.3,
-              -504.0
+              -1705.6,
+              -552.8
             ],
             "id": "GossipQuest079",
             "name": "A Big Bite!",
@@ -1083,8 +1083,8 @@
           },
           {
             "coords": [
-              -1586.8,
-              -322.8
+              -1710.1,
+              -371.6
             ],
             "id": "GossipQuest080",
             "name": "The Fish Guardians",
@@ -1093,8 +1093,8 @@
           },
           {
             "coords": [
-              -1277.9,
-              -849.5
+              -1401.2,
+              -898.3
             ],
             "id": "GossipQuest081",
             "name": "The Thing in the Tank",
@@ -1103,8 +1103,8 @@
           },
           {
             "coords": [
-              -1251.0,
-              -881.8
+              -1374.3,
+              -930.6
             ],
             "id": "GossipQuest082",
             "name": "Beware of Wild Creatures!",
@@ -1116,8 +1116,8 @@
           },
           {
             "coords": [
-              -1265.5,
-              -881.8
+              -1388.8,
+              -930.6
             ],
             "id": "GossipQuest083",
             "name": "Weather Vane atop the Tower",
@@ -1129,8 +1129,8 @@
           },
           {
             "coords": [
-              -1768.8,
-              -945.8
+              -1892.1,
+              -994.6
             ],
             "id": "GossipQuest084",
             "name": "The Ripple Watcher",
@@ -1139,8 +1139,8 @@
           },
           {
             "coords": [
-              -2054.2,
-              -1167.9
+              -2177.5,
+              -1216.7
             ],
             "id": "GossipQuest085",
             "name": "The Aloof Watcher",
@@ -1149,8 +1149,8 @@
           },
           {
             "coords": [
-              -1659.0,
-              -1648.9
+              -1782.3,
+              -1697.7
             ],
             "id": "GossipQuest086",
             "name": "The Lake Watcher",
@@ -1414,8 +1414,8 @@
           },
           {
             "coords": [
-              -1632.1,
-              -468.0
+              -1755.4,
+              -516.8
             ],
             "id": "PieceofHeart007",
             "name": "Heart Piece #7: Fishing Pond",
@@ -1693,8 +1693,8 @@
           },
           {
             "coords": [
-              -1267.3,
-              -874.4
+              -1390.6,
+              -923.2
             ],
             "id": "PieceofHeart028",
             "name": "Heart Piece #28: Magic Bean Leaf",
@@ -1707,8 +1707,8 @@
           },
           {
             "coords": [
-              -1230.4,
-              -854.4
+              -1353.7,
+              -903.2
             ],
             "id": "PieceofHeart029",
             "name": "Heart Piece #29: Gold Scale Dive",
@@ -2031,8 +2031,8 @@
           },
           {
             "coords": [
-              -1194.6,
-              -813.2
+              -1317.9,
+              -862.0
             ],
             "id": "GoldSkulltula015",
             "name": "Gold Skulltula #15",
@@ -2045,8 +2045,8 @@
           },
           {
             "coords": [
-              -2123.6,
-              -1436.8
+              -2246.9,
+              -1485.6
             ],
             "id": "GoldSkulltula016",
             "name": "Gold Skulltula #16",
@@ -2386,8 +2386,8 @@
           },
           {
             "coords": [
-              -1292.6,
-              -878.5
+              -1415.9,
+              -927.3
             ],
             "id": "GoldSkulltula041",
             "name": "Gold Skulltula #41",
@@ -2817,8 +2817,8 @@
           },
           {
             "coords": [
-              -1243.2,
-              -861.5
+              -1366.5,
+              -910.3
             ],
             "id": "GoldSkulltula072",
             "name": "Gold Skulltula #72",
@@ -2901,8 +2901,8 @@
           },
           {
             "coords": [
-              -1737.2,
-              -963.8
+              -1860.5,
+              -1012.6
             ],
             "id": "GoldSkulltula078",
             "name": "Gold Skulltula #78",
@@ -3577,8 +3577,8 @@
           },
           {
             "coords": [
-              -1954.6,
-              -1463.8
+              -2077.9,
+              -1512.6
             ],
             "id": "FairyThought013",
             "name": "Fairy Thought #13: Lake Hylia",
@@ -3824,8 +3824,8 @@
           },
           {
             "coords": [
-              -1226.6,
-              -809.6
+              -1349.9,
+              -858.4
             ],
             "id": "FreshSoil007",
             "name": "Fresh Soil #7: Lake Hylia",
@@ -3982,8 +3982,8 @@
           },
           {
             "coords": [
-              -1805.4,
-              -1057.5
+              -1928.7,
+              -1106.3
             ],
             "id": "ScarecrowLocation008",
             "name": "Scarecrow #8: Lake Hylia (Island)",
@@ -3996,8 +3996,8 @@
           },
           {
             "coords": [
-              -1505.7,
-              -510.6
+              -1629.0,
+              -559.4
             ],
             "id": "ScarecrowLocation009",
             "name": "Scarecrow #9: Lake Hylia (Fishing Pond)",
@@ -4024,8 +4024,8 @@
           },
           {
             "coords": [
-              -1250.8,
-              -860.7
+              -1374.1,
+              -909.5
             ],
             "id": "ScarecrowLocation011",
             "name": "Scarecrow #11: Lake Hylia (Lakeside Laboratory)",
