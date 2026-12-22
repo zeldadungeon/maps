@@ -1,0 +1,12 @@
+import{Z as y,L as f}from"./ZDMap-9bcde02c.js";const j="1";window.onload=async()=>{function e(n,a,o,s){return a.slice(-3)!=="svg"&&(a+=".png"),{name:n,iconUrl:`/maps/eow/icons/${a}`,iconWidth:o,iconHeight:s}}const S={directory:"eow",gameTitle:"Echoes of Wisdom",mapSizePixels:7200,mapSizeCoords:1272,tileSizePixels:450,center:[0,0]},t=y.create(S),i=t.addMapLayer();t.addControls([],[],[]),t.addLegend([e("Waypoint","waypoint",28,28),e("Lueburry's House","lueburry",32,32),e("Dampé Studio","dampe",32,32),e("Great Fairy Shrine","gf",32,32),e("Smoothie Shop","smoothie",32,32),e("Shop","shop",32,32),e("House","house",32,32),e("Cave","cave",32,32),e("Minigame","minigame",32,32),e("Piece of Heart","poh",32,32),e("Might Crystal","might",32,32),e("Stamp","stamp",32,32),e("Echo","echo",25,25),e("Main Quest","mainquest",25,25),e("Side Quest","sidequest",25,25),e("Main Quest Objective","mainobjective",32,32),e("Side Quest Objective","sideobjective",32,32)]);function d(n,a){return fetch(`/maps/eow/markers/${a}?v=${j}`).then(o=>o.json()).then(o=>{for(const s of o)n.addCategory(s.name,s.layers.map(m=>f.fromJSON(m,s.name,s.link,s.source,"eow",t.wiki)))}).catch(o=>console.log(o))}function r(n,a,o,s,m,v,w,$){const u={};return t.wiki.query(`action=parse&page=${encodeURIComponent(`Zelda Dungeon:Echoes of Wisdom Map/${o}`)}`).then(p=>{let l=p.parse.text["*"];const h=/<p>([\s\S]*),\n?<\/p>/g.exec(l);l=h?h[1]:"";const g=JSON.parse(`{
+  "minZoom": ${$},
+  "icon": {
+      "url": "${m}.png",
+      "width": ${v},
+      "height": ${w}
+  },
+  "markers": [
+    ${l}
+  ]
+}`);g.markers.forEach(c=>{u[c.id]==null?u[c.id]=1:c.id=`${c.id}_${u[c.id]++}`}),n.addCategory(a,[f.fromJSON(g,a,void 0,s,"eow",t.wiki)])}).catch(p=>{t.showNotification(`User-contributed markers from ${o} were unable to load due to a formatting error.`),console.log(`Error parsing JSON from page: ${o}
+${p}`)})}await Promise.allSettled([d(i,"labels.json"),d(i,"items.json"),d(i,"landmarks.json"),r(i,"Minigame","Minigames","summary","minigame",32,32,2),r(i,"Echo","Echoes","mapns","echo",25,25,2),r(i,"Main Quest","Main Quests","mapns","mainquest",25,25,2),r(i,"Side Quest","Side Quests","mapns","sidequest",25,25,2),r(i,"Main Quest Objective","Main Quest Objectives","mapns","mainobjective",32,32,2),r(i,"Side Quest Objective","Side Quest Objectives","mapns","sideobjective",32,32,2)]),await t.initializeWikiConnector().catch(n=>console.log(n))};
