@@ -108,7 +108,7 @@
           {
             "coords": [
               1356,
-              -727
+              -893
             ],
             "id": "Location022",
             "name": "Ganondorf's Castle (Adult)",
@@ -134,7 +134,7 @@
               -1789
             ],
             "id": "Location005",
-            "name": "Gerudo's Fortress",
+            "name": "Gerudo Fortress",
             "link": "Gerudo's Fortress"
           },
           {
@@ -203,7 +203,7 @@
           {
             "coords": [
               442,
-              -663
+              -828
             ],
             "id": "Location021",
             "name": "Hyrule Castle Town (Adult)",
@@ -293,7 +293,10 @@
             "id": "GossipQuest007",
             "name": "A Cute, Unusual Visitor",
             "link": "A Cute, Unusual Visitor",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/20/Rumor-007-A-Cute-Unusual-Visitor.png/640px-Rumor-007-A-Cute-Unusual-Visitor.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/20/Rumor-007-A-Cute-Unusual-Visitor.png/640px-Rumor-007-A-Cute-Unusual-Visitor.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -453,7 +456,10 @@
             "id": "GossipQuest023",
             "name": "Fancy Sign",
             "link": "Fancy Sign",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/81/Rumor-023-Fancy-Sign.png/640px-Rumor-023-Fancy-Sign.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/81/Rumor-023-Fancy-Sign.png/640px-Rumor-023-Fancy-Sign.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -463,7 +469,10 @@
             "id": "GossipQuest024",
             "name": "Mask Shop Information Board",
             "link": "Mask Shop Information Board",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b9/Rumor-024-MaskShop-Information-Board.png/640px-Rumor-024-MaskShop-Information-Board.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b9/Rumor-024-MaskShop-Information-Board.png/640px-Rumor-024-MaskShop-Information-Board.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -473,7 +482,10 @@
             "id": "GossipQuest025",
             "name": "Rules for Target Practice",
             "link": "Rules for Target Practice",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/58/Rumor-025-Rules-for-Target-Practice.png/640px-Rumor-025-Rules-for-Target-Practice.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/58/Rumor-025-Rules-for-Target-Practice.png/640px-Rumor-025-Rules-for-Target-Practice.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -483,7 +495,10 @@
             "id": "GossipQuest026",
             "name": "Overindulgent Guy",
             "link": "Overindulgent Guy",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/90/Rumor-026-Overindulgent-Guy.png/640px-Rumor-026-Overindulgent-Guy.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/90/Rumor-026-Overindulgent-Guy.png/640px-Rumor-026-Overindulgent-Guy.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -493,7 +508,10 @@
             "id": "GossipQuest027",
             "name": "A Mother's House",
             "link": "A Mother's House",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8c/Rumor-027-A-Mothers-House.png/640px-Rumor-027-A-Mothers-House.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8c/Rumor-027-A-Mothers-House.png/640px-Rumor-027-A-Mothers-House.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -543,7 +561,10 @@
             "id": "GossipQuest032",
             "name": "The Evaluating Watcher",
             "link": "The Evaluating Watcher",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/94/Rumor-032-The-Evaluating-Watcher.png/640px-Rumor-032-The-Evaluating-Watcher.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/94/Rumor-032-The-Evaluating-Watcher.png/640px-Rumor-032-The-Evaluating-Watcher.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -553,7 +574,10 @@
             "id": "GossipQuest033",
             "name": "A Bird's Song",
             "link": "A Bird's Song",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0e/Rumor-033-A-Birds-Song.png/640px-Rumor-033-A-Birds-Song.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0e/Rumor-033-A-Birds-Song.png/640px-Rumor-033-A-Birds-Song.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -563,7 +587,10 @@
             "id": "GossipQuest034",
             "name": "The Royal Garden Fountain",
             "link": "The Royal Garden Fountain",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/ce/Rumor-034-The-Royal-Garden-Fountain.png/640px-Rumor-034-The-Royal-Garden-Fountain.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/ce/Rumor-034-The-Royal-Garden-Fountain.png/640px-Rumor-034-The-Royal-Garden-Fountain.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -573,7 +600,10 @@
             "id": "GossipQuest035",
             "name": "The Wisteria-Trellis Watcher",
             "link": "The Wisteria-Trellis Watcher",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7b/Rumor-035-The-Wisteria-Trellis-Watcher.png/640px-Rumor-035-The-Wisteria-Trellis-Watcher.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7b/Rumor-035-The-Wisteria-Trellis-Watcher.png/640px-Rumor-035-The-Wisteria-Trellis-Watcher.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -583,7 +613,10 @@
             "id": "GossipQuest036",
             "name": "The Hidden-Stone Watcher",
             "link": "The Hidden-Stone Watcher",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c3/Rumor-036-The-Hidden-Stone-Watcher.png/640px-Rumor-036-The-Hidden-Stone-Watcher.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c3/Rumor-036-The-Hidden-Stone-Watcher.png/640px-Rumor-036-The-Hidden-Stone-Watcher.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -613,7 +646,10 @@
             "id": "GossipQuest039",
             "name": "Malanya",
             "link": "Malanya (Gossip Quest)",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/93/Rumor-039-Malanya.png/640px-Rumor-039-Malanya.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/93/Rumor-039-Malanya.png/640px-Rumor-039-Malanya.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -623,7 +659,10 @@
             "id": "GossipQuest040",
             "name": "A Girl's Memories",
             "link": "A Girl's Memories",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/96/Rumor-040-A-Girls-Memories.png/640px-Rumor-040-A-Girls-Memories.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/96/Rumor-040-A-Girls-Memories.png/640px-Rumor-040-A-Girls-Memories.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -643,7 +682,10 @@
             "id": "GossipQuest042",
             "name": "The Carpenter's Best Friend",
             "link": "The Carpenter's Best Friend",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Rumor-042-The-Carpenters-Best-Friend.png/640px-Rumor-042-The-Carpenters-Best-Friend.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Rumor-042-The-Carpenters-Best-Friend.png/640px-Rumor-042-The-Carpenters-Best-Friend.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -653,7 +695,10 @@
             "id": "GossipQuest043",
             "name": "An Unnamed Master",
             "link": "An Unnamed Master",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e6/Rumor-043-An-Unnamed-Master.png/640px-Rumor-043-An-Unnamed-Master.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e6/Rumor-043-An-Unnamed-Master.png/640px-Rumor-043-An-Unnamed-Master.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -713,7 +758,10 @@
             "id": "GossipQuest049",
             "name": "Gravekeeper's Diary",
             "link": "Gravekeeper's Diary (Gossip Quest)",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/df/Rumor-049-Gravekeepers-Diary.png/640px-Rumor-049-Gravekeepers-Diary.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/df/Rumor-049-Gravekeepers-Diary.png/640px-Rumor-049-Gravekeepers-Diary.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -743,7 +791,10 @@
             "id": "GossipQuest052",
             "name": "Gravekeeper's Resting Place",
             "link": "Gravekeeper's Resting Place",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/66/Rumor-052-Gravekeepers-Resting-Place.png/640px-Rumor-052-Gravekeepers-Resting-Place.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/66/Rumor-052-Gravekeepers-Resting-Place.png/640px-Rumor-052-Gravekeepers-Resting-Place.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -753,7 +804,10 @@
             "id": "GossipQuest053",
             "name": "Former Gravekeeper's Diary",
             "link": "Former Gravekeeper's Diary",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a7/Rumor-053-Former-Gravekeepers-Diary.png/640px-Rumor-053-Former-Gravekeepers-Diary.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a7/Rumor-053-Former-Gravekeepers-Diary.png/640px-Rumor-053-Former-Gravekeepers-Diary.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -793,7 +847,10 @@
             "id": "GossipQuest057",
             "name": "Dancing Vessel",
             "link": "Dancing Vessel",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b8/Rumor-057-Dancing-Vessel.png/640px-Rumor-057-Dancing-Vessel.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b8/Rumor-057-Dancing-Vessel.png/640px-Rumor-057-Dancing-Vessel.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -873,7 +930,10 @@
             "id": "GossipQuest065",
             "name": "Frog Stage",
             "link": "Frog Stage",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/47/Rumor-065-Frog-Stage.png/640px-Rumor-065-Frog-Stage.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/47/Rumor-065-Frog-Stage.png/640px-Rumor-065-Frog-Stage.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -943,7 +1003,10 @@
             "id": "GossipQuest072",
             "name": "Mocking Fishy Shadows",
             "link": "Mocking Fishy Shadows",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fb/Rumor-072-Mocking-Fishy-Shadows.png/640px-Rumor-072-Mocking-Fishy-Shadows.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fb/Rumor-072-Mocking-Fishy-Shadows.png/640px-Rumor-072-Mocking-Fishy-Shadows.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -993,7 +1056,10 @@
             "id": "GossipQuest077",
             "name": "The Gate of Silence",
             "link": "The Gate of Silence",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1f/Rumor-077-The-Gate-of-Silence.png/640px-Rumor-077-The-Gate-of-Silence.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1f/Rumor-077-The-Gate-of-Silence.png/640px-Rumor-077-The-Gate-of-Silence.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1043,7 +1109,10 @@
             "id": "GossipQuest082",
             "name": "Beware of Wild Creatures!",
             "link": "Beware of Wild Creatures!",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a8/Rumor-082-Beware-of-Wild-Creatures.png/640px-Rumor-082-Beware-of-Wild-Creatures.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a8/Rumor-082-Beware-of-Wild-Creatures.png/640px-Rumor-082-Beware-of-Wild-Creatures.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1053,7 +1122,10 @@
             "id": "GossipQuest083",
             "name": "Weather Vane atop the Tower",
             "link": "Weather Vane atop the Tower",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/Rumor-083-Weather-Vane-atop-the-Tower.png/640px-Rumor-083-Weather-Vane-atop-the-Tower.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/Rumor-083-Weather-Vane-atop-the-Tower.png/640px-Rumor-083-Weather-Vane-atop-the-Tower.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1093,7 +1165,10 @@
             "id": "GossipQuest087",
             "name": "Li'l Miss Moo in the Valley",
             "link": "Li'l Miss Moo in the Valley",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f3/Rumor-087-Lil-Miss-Moo-in-the-Valley.png/640px-Rumor-087-Lil-Miss-Moo-in-the-Valley.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f3/Rumor-087-Lil-Miss-Moo-in-the-Valley.png/640px-Rumor-087-Lil-Miss-Moo-in-the-Valley.png",
+            "tags": [
+              "Child Only"
+            ]
           },
           {
             "coords": [
@@ -1113,7 +1188,10 @@
             "id": "GossipQuest089",
             "name": "A Meal for Carpenters",
             "link": "A Meal for Carpenters",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1e/Rumor-089-A-Meal-for-Carpenters.png/640px-Rumor-089-A-Meal-for-Carpenters.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1e/Rumor-089-A-Meal-for-Carpenters.png/640px-Rumor-089-A-Meal-for-Carpenters.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1123,7 +1201,10 @@
             "id": "GossipQuest090",
             "name": "Today's Cooking Duty",
             "link": "Today's Cooking Duty",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d3/Rumor-090-Todays-Cooking-Duty.png/640px-Rumor-090-Todays-Cooking-Duty.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d3/Rumor-090-Todays-Cooking-Duty.png/640px-Rumor-090-Todays-Cooking-Duty.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1133,7 +1214,10 @@
             "id": "GossipQuest091",
             "name": "Throne of Schemes",
             "link": "Throne of Schemes",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/15/Rumor-091-Throne-of-Schemes.png/640px-Rumor-091-Throne-of-Schemes.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/15/Rumor-091-Throne-of-Schemes.png/640px-Rumor-091-Throne-of-Schemes.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1143,7 +1227,10 @@
             "id": "GossipQuest092",
             "name": "Merciless Iron Door",
             "link": "Merciless Iron Door",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/11/Rumor-092-Merciless-Iron-Door.png/640px-Rumor-092-Merciless-Iron-Door.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/11/Rumor-092-Merciless-Iron-Door.png/640px-Rumor-092-Merciless-Iron-Door.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1153,7 +1240,10 @@
             "id": "GossipQuest093",
             "name": "Veterans' Allies",
             "link": "Veterans' Allies",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8f/Rumor-093-Veterans-Allies.png/640px-Rumor-093-Veterans-Allies.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8f/Rumor-093-Veterans-Allies.png/640px-Rumor-093-Veterans-Allies.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1163,7 +1253,10 @@
             "id": "GossipQuest094",
             "name": "Li'l Miss Moo at the Fortress",
             "link": "Li'l Miss Moo at the Fortress",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/5f/Rumor-094-Lil-Miss-Moo-at-the-Fortress.png/640px-Rumor-094-Lil-Miss-Moo-at-the-Fortress.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/5f/Rumor-094-Lil-Miss-Moo-at-the-Fortress.png/640px-Rumor-094-Lil-Miss-Moo-at-the-Fortress.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1173,7 +1266,10 @@
             "id": "GossipQuest095",
             "name": "A Gauging Gaze",
             "link": "A Gauging Gaze",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8b/Rumor-095-A-Gauging-Gaze.png/640px-Rumor-095-A-Gauging-Gaze.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8b/Rumor-095-A-Gauging-Gaze.png/640px-Rumor-095-A-Gauging-Gaze.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1193,7 +1289,10 @@
             "id": "GossipQuest097",
             "name": "A Shop Not on the Map",
             "link": "A Shop Not on the Map",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Rumor-097-A-Shop-Not-on-the-Map.png/640px-Rumor-097-A-Shop-Not-on-the-Map.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Rumor-097-A-Shop-Not-on-the-Map.png/640px-Rumor-097-A-Shop-Not-on-the-Map.png",
+            "tags": [
+              "Adult Only"
+            ]
           },
           {
             "coords": [
@@ -1218,12 +1317,15 @@
           {
             "coords": [
               826.8,
-              -703.2
+              -868.9
             ],
             "id": "GossipQuest100",
             "name": "Witness to War",
             "link": "Witness to War",
-            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/86/Rumor-100-Witness-to-War.png/640px-Rumor-100-Witness-to-War.png"
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/86/Rumor-100-Witness-to-War.png/640px-Rumor-100-Witness-to-War.png",
+            "tags": [
+              "Adult Only"
+            ]
           }
         ]
       }

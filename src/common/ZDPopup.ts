@@ -32,6 +32,7 @@ export interface Options extends L.PopupOptions {
   infoSource: string;
   imageUrl?: string;
   description?: string;
+  restriction?: string;
   coords?: number[];
   wiki: WikiConnector;
   linkClicked(target: string): void;
@@ -61,6 +62,11 @@ export class ZDPopup extends Popup {
       link.innerText = options.name;
     } else {
       title.innerText = options.name;
+    }
+
+    if (options.restriction) {
+      DomUtil.create("p", "zd-popup__restriction", this.container).innerText =
+        options.restriction;
     }
 
     if (options.imageUrl) {

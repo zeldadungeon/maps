@@ -9,6 +9,10 @@ import { ZDMap } from "./common/ZDMap";
 // a sharper version of the same image can be dropped in without moving markers.
 const MAP_SIZE_COORDS = 8192;
 
+// Markers with one of these tags only exist in that era; players can show or
+// hide each in Settings. Markers with neither are in both.
+const ERAS = ["Child Only", "Adult Only"];
+
 window.onload = async () => {
   const map = ZDMap.create({
     directory: "oot",
@@ -26,8 +30,8 @@ window.onload = async () => {
   const editor =
     import.meta.env.MODE === "production"
       ? undefined
-      : new MarkerEditorHandler(map, "oot");
-  map.addControls([], [], editor ? [editor] : []);
+      : new MarkerEditorHandler(map, "oot", ERAS);
+  map.addControls([...ERAS], [], editor ? [editor] : []);
 
   try {
     const response = await fetch(

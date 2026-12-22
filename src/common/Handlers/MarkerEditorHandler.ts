@@ -34,7 +34,15 @@ export class MarkerEditorHandler extends ZDHandler {
   private labelHandles = new LayerGroup();
   private pin?: Marker;
 
-  constructor(private map: ZDMap, directory: string) {
+  /**
+   * @param eras Tags for markers that only exist in one version of the map.
+   * A marker can have at most one. Markers without one are in every version.
+   */
+  constructor(
+    private map: ZDMap,
+    directory: string,
+    private eras: string[] = []
+  ) {
     super();
     this.store = LocalStorage.getStore(directory, "editor");
     this.panel.onAdd = () => this.createPanel();
@@ -181,6 +189,21 @@ export class MarkerEditorHandler extends ZDHandler {
     const name = this.addField(form, "Name", "input");
     name.required = true;
     name.value = existing?.marker.name ?? "";
+    const era = this.eras.length
+      ? this.addField(form, "Era", "select")
+      : undefined;
+    if (era) {
+      for (const [value, text] of [
+        ["", "Both"],
+        ...this.eras.map((e) => [e, e]),
+      ]) {
+        const option = DomUtil.create("option", "", era);
+        option.value = value;
+        option.innerText = text;
+      }
+      era.value =
+        existing?.marker.tags?.find((t) => this.eras.includes(t)) ?? "";
+    }
     const link = this.addField(form, "Wiki article title", "input");
     link.value = existing?.marker.link ?? "";
     const image = this.addField(form, "Picture (file name or URL)", "input");
@@ -229,6 +252,12 @@ export class MarkerEditorHandler extends ZDHandler {
         return;
       }
       const latlng = pin.getLatLng();
+      const tags = (existing?.marker.tags ?? []).filter(
+        (t) => !this.eras.includes(t)
+      );
+      if (era?.value) {
+        tags.push(era.value);
+      }
       const marker: Schema.Marker = {
         ...existing?.marker, // keep fields this form doesn't edit
         coords: [Math.round(latlng.lat), Math.round(latlng.lng)],
@@ -237,6 +266,7 @@ export class MarkerEditorHandler extends ZDHandler {
         link: link.value.trim(),
         image: image.value.trim() || undefined,
         description: description.value.trim() || undefined,
+        tags: tags.length ? tags : undefined,
       };
       if (existing && existing.category === target) {
         const { markers } = existing.layer;

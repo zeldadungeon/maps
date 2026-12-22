@@ -33,7 +33,7 @@ export class ZDMarker extends Marker {
     });
     this.id = json.id;
     this.name = json.name ?? layer.name;
-    this.tags = json.tags ?? [];
+    this.tags = [...(json.tags ?? [])]; // copy, since "Completed" gets added to it
     this.layer = layer;
     this.zoomAdjustedCoords = json.zoomAdjustedCoords;
     if (layer.showLabelForZoomLevel != undefined) {
@@ -62,6 +62,8 @@ export class ZDMarker extends Marker {
           ? ZDMarker.getImageUrl(json.image, directory)
           : undefined,
         description: json.description,
+        // e.g. "Child Only"
+        restriction: json.tags?.find((t) => t.endsWith(" Only")),
         coords: json.elv
           ? [json.coords[1], json.coords[0], json.elv]
           : undefined,
