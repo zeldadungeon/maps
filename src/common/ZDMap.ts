@@ -29,6 +29,8 @@ export interface ZDMapOptions extends L.MapOptions {
   mapSizePixels: number;
   mapSizeCoords?: number;
   tileSizePixels: number;
+  /** Changes whenever the tiles do, so that caches don't serve old ones */
+  tileVersion?: string;
 }
 
 /**
@@ -37,6 +39,7 @@ export interface ZDMapOptions extends L.MapOptions {
 export class ZDMap extends Map {
   // BUGBUG refactor to avoid having to suppress null checking
   public wiki!: WikiConnector;
+  public tileVersion?: string;
   private layers = <MapLayer[]>[];
   private filterControl?: FilterControl;
   private settingsControl?: SettingsControl;
@@ -102,6 +105,7 @@ export class ZDMap extends Map {
       bounds,
       options
     );
+    map.tileVersion = options.tileVersion;
     map.getContainer().classList.add(`zd-map-${options.directory}`);
 
     const dialog = new Dialog(map);

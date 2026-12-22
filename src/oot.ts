@@ -16,6 +16,7 @@ window.onload = async () => {
     mapSizePixels: tileInfo.mapSizePixels, // written by tools/make-tiles.mjs
     mapSizeCoords: MAP_SIZE_COORDS,
     tileSizePixels: tileInfo.tileSizePixels,
+    tileVersion: tileInfo.version,
     center: [0, -340], // middle of Hyrule; the dungeon panels make the image wider on the right
     zoom: 2,
   });
@@ -30,7 +31,9 @@ window.onload = async () => {
 
   try {
     const response = await fetch(
-      `${import.meta.env.BASE_URL}oot/markers/pins.json`,
+      `${import.meta.env.BASE_URL}oot/markers/pins.json?v=${
+        import.meta.env.BUILD_VERSION
+      }`,
       { cache: "no-cache" }
     );
     let categories: Schema.Category[] = await response.json();

@@ -66,7 +66,11 @@ for (let z = 0; z <= maxZoom; ++z) {
 writeFileSync(
   infoFile,
   JSON.stringify(
-    { mapSizePixels: TILE_SIZE * 2 ** maxZoom, tileSizePixels: TILE_SIZE },
+    {
+      mapSizePixels: TILE_SIZE * 2 ** maxZoom,
+      tileSizePixels: TILE_SIZE,
+      version: Date.now().toString(36),
+    },
     null,
     2
   ) + "\n"

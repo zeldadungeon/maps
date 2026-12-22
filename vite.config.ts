@@ -67,6 +67,10 @@ const pages = createPages([
 
 // tslint:disable-next-line:no-default-export vite convention
 export default defineConfig(({ command, mode, ssrBuild }) => ({
+  // used to stop caches from serving marker data from an older build
+  define: {
+    "import.meta.env.BUILD_VERSION": JSON.stringify(Date.now().toString(36)),
+  },
   base: mode === "production" ? "/maps/" : "/maps-beta/",
   plugins: [
     createMpaPlugin({
