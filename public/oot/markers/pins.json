@@ -8,8 +8,8 @@
         "markers": [
           {
             "coords": [
-              -416,
-              147
+              -393,
+              110
             ],
             "id": "Location001",
             "name": "Hyrule Field",
@@ -17,8 +17,8 @@
           },
           {
             "coords": [
-              -2012,
-              -1185
+              -1899,
+              -1147
             ],
             "id": "Location003",
             "name": "Lake Hylia",
@@ -26,8 +26,8 @@
           },
           {
             "coords": [
-              -117,
-              -1728
+              -46,
+              -1751
             ],
             "id": "Location004",
             "name": "Gerudo Valley",
@@ -35,17 +35,17 @@
           },
           {
             "coords": [
-              1079,
-              -3133
+              1156,
+              -3391
             ],
             "id": "Location007",
-            "name": "Desert Colossus",
+            "name": "Evil Desert Colossus",
             "link": "Desert Colossus"
           },
           {
             "coords": [
-              1077,
-              -92
+              1126,
+              -116
             ],
             "id": "Location009",
             "name": "Hyrule Castle (Child)",
@@ -53,8 +53,8 @@
           },
           {
             "coords": [
-              422,
-              1028
+              399,
+              941
             ],
             "id": "Location010",
             "name": "Kakariko Village",
@@ -62,8 +62,8 @@
           },
           {
             "coords": [
-              1598,
-              580
+              1674,
+              496
             ],
             "id": "Location013",
             "name": "Goron City",
@@ -71,8 +71,8 @@
           },
           {
             "coords": [
-              1962,
-              997
+              2086,
+              873
             ],
             "id": "Location014",
             "name": "Death Mountain Crater",
@@ -80,17 +80,17 @@
           },
           {
             "coords": [
-              -273,
-              1958
+              -249,
+              1968
             ],
             "id": "Location016",
-            "name": "Zora's Domain",
+            "name": "Zora Domain",
             "link": "Zora's Domain"
           },
           {
             "coords": [
-              -1220,
-              1408
+              -1370,
+              1300
             ],
             "id": "Location019",
             "name": "Lost Woods",
@@ -98,8 +98,8 @@
           },
           {
             "coords": [
-              -1672,
-              1406
+              -1962,
+              1299
             ],
             "id": "Location020",
             "name": "Kokiri Forest",
@@ -107,8 +107,8 @@
           },
           {
             "coords": [
-              1320,
-              -740
+              1356,
+              -727
             ],
             "id": "Location022",
             "name": "Ganondorf's Castle (Adult)",
@@ -121,8 +121,8 @@
         "markers": [
           {
             "coords": [
-              -631,
-              -360
+              -596,
+              -368
             ],
             "id": "Location002",
             "name": "Lon Lon Ranch",
@@ -130,8 +130,8 @@
           },
           {
             "coords": [
-              585,
-              -1768
+              616,
+              -1789
             ],
             "id": "Location005",
             "name": "Gerudo's Fortress",
@@ -139,26 +139,26 @@
           },
           {
             "coords": [
-              1397,
-              -2380
+              1457,
+              -2523
             ],
             "id": "Location006",
-            "name": "Haunted Wasteland",
+            "name": "Mirage Desert",
             "link": "Haunted Wasteland"
           },
           {
             "coords": [
-              565,
-              -158
+              533,
+              -178
             ],
             "id": "Location008",
-            "name": "Market (Child)",
+            "name": "Hyrule Castle Town (Child)",
             "link": "Market"
           },
           {
             "coords": [
-              370,
-              1453
+              349,
+              1467
             ],
             "id": "Location011",
             "name": "Graveyard",
@@ -166,8 +166,8 @@
           },
           {
             "coords": [
-              984,
-              1035
+              1044,
+              948
             ],
             "id": "Location012",
             "name": "Death Mountain Trail",
@@ -175,38 +175,38 @@
           },
           {
             "coords": [
-              -104,
-              1069
+              -89,
+              1129
             ],
             "id": "Location015",
-            "name": "Zora's River",
+            "name": "Zora River",
             "link": "Zora's River"
           },
           {
             "coords": [
-              -466,
-              2649
+              -431,
+              2744
             ],
             "id": "Location017",
-            "name": "Zora's Fountain",
+            "name": "Zora Fountain",
             "link": "Zora's Fountain"
           },
           {
             "coords": [
-              -532,
-              1467
+              -502,
+              1356
             ],
             "id": "Location018",
-            "name": "Sacred Forest Meadow",
+            "name": "Sacred Grove",
             "link": "Sacred Forest Meadow"
           },
           {
             "coords": [
-              469,
-              -672
+              442,
+              -663
             ],
             "id": "Location021",
-            "name": "Market (Adult)",
+            "name": "Hyrule Castle Town (Adult)",
             "link": "Market"
           }
         ]
