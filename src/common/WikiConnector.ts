@@ -108,6 +108,12 @@ export class WikiConnector {
       : `<p>${page.pageprops.description}</p>`;
   }
 
+  public getPageUrl(pageTitle: string): string {
+    return `${
+      LOCAL ? "https://www.zeldadungeon.net" : ""
+    }/wiki/${encodeURIComponent(pageTitle)}`;
+  }
+
   public getEditLink(pageTitle: string): string {
     return `/wiki/index.php?action=edit&title=${encodeURIComponent(pageTitle)}`;
   }
@@ -133,6 +139,7 @@ export class WikiConnector {
         botw: "Breath+of+the+Wild",
         totk: "Tears+of+the+Kingdom",
         eow: "Echoes+of+Wisdom",
+        oot: "Ocarina+of+Time",
       })[this.mapid]
     }+Map`;
   }

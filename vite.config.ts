@@ -44,6 +44,16 @@ const pages = createPages([
     },
   },
   {
+    name: "oot",
+    filename: "oot/index.html",
+    entry: "/src/oot.ts",
+    data: {
+      title: "Ocarina of Time Interactive Map",
+      description:
+        "Interactive, searchable map of Hyrule with locations, descriptions, guides, and more.",
+    },
+  },
+  {
     name: "ss",
     filename: "ss/index.html",
     entry: "/src/ss.ts",

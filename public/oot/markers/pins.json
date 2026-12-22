@@ -1,0 +1,381 @@
+[
+  {
+    "name": "Location",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 2,
+        "markers": [
+          {
+            "coords": [
+              -416,
+              147
+            ],
+            "id": "Location001",
+            "name": "Hyrule Field",
+            "link": "Hyrule Field"
+          },
+          {
+            "coords": [
+              -2012,
+              -1185
+            ],
+            "id": "Location003",
+            "name": "Lake Hylia",
+            "link": "Lake Hylia"
+          },
+          {
+            "coords": [
+              -117,
+              -1728
+            ],
+            "id": "Location004",
+            "name": "Gerudo Valley",
+            "link": "Gerudo Valley"
+          },
+          {
+            "coords": [
+              1079,
+              -3133
+            ],
+            "id": "Location007",
+            "name": "Desert Colossus",
+            "link": "Desert Colossus"
+          },
+          {
+            "coords": [
+              1077,
+              -92
+            ],
+            "id": "Location009",
+            "name": "Hyrule Castle (Child)",
+            "link": "Hyrule Castle"
+          },
+          {
+            "coords": [
+              422,
+              1028
+            ],
+            "id": "Location010",
+            "name": "Kakariko Village",
+            "link": "Kakariko Village"
+          },
+          {
+            "coords": [
+              1598,
+              580
+            ],
+            "id": "Location013",
+            "name": "Goron City",
+            "link": "Goron City"
+          },
+          {
+            "coords": [
+              1962,
+              997
+            ],
+            "id": "Location014",
+            "name": "Death Mountain Crater",
+            "link": "Death Mountain Crater"
+          },
+          {
+            "coords": [
+              -273,
+              1958
+            ],
+            "id": "Location016",
+            "name": "Zora's Domain",
+            "link": "Zora's Domain"
+          },
+          {
+            "coords": [
+              -1220,
+              1408
+            ],
+            "id": "Location019",
+            "name": "Lost Woods",
+            "link": "Lost Woods"
+          },
+          {
+            "coords": [
+              -1672,
+              1406
+            ],
+            "id": "Location020",
+            "name": "Kokiri Forest",
+            "link": "Kokiri Forest"
+          },
+          {
+            "coords": [
+              1320,
+              -740
+            ],
+            "id": "Location022",
+            "name": "Ganondorf's Castle (Adult)",
+            "link": "Ganon's Castle"
+          }
+        ]
+      },
+      {
+        "minZoom": 3,
+        "markers": [
+          {
+            "coords": [
+              -631,
+              -360
+            ],
+            "id": "Location002",
+            "name": "Lon Lon Ranch",
+            "link": "Lon Lon Ranch"
+          },
+          {
+            "coords": [
+              585,
+              -1768
+            ],
+            "id": "Location005",
+            "name": "Gerudo's Fortress",
+            "link": "Gerudo's Fortress"
+          },
+          {
+            "coords": [
+              1397,
+              -2380
+            ],
+            "id": "Location006",
+            "name": "Haunted Wasteland",
+            "link": "Haunted Wasteland"
+          },
+          {
+            "coords": [
+              565,
+              -158
+            ],
+            "id": "Location008",
+            "name": "Market (Child)",
+            "link": "Market"
+          },
+          {
+            "coords": [
+              370,
+              1453
+            ],
+            "id": "Location011",
+            "name": "Graveyard",
+            "link": "Graveyard"
+          },
+          {
+            "coords": [
+              984,
+              1035
+            ],
+            "id": "Location012",
+            "name": "Death Mountain Trail",
+            "link": "Death Mountain Trail"
+          },
+          {
+            "coords": [
+              -104,
+              1069
+            ],
+            "id": "Location015",
+            "name": "Zora's River",
+            "link": "Zora's River"
+          },
+          {
+            "coords": [
+              -466,
+              2649
+            ],
+            "id": "Location017",
+            "name": "Zora's Fountain",
+            "link": "Zora's Fountain"
+          },
+          {
+            "coords": [
+              -532,
+              1467
+            ],
+            "id": "Location018",
+            "name": "Sacred Forest Meadow",
+            "link": "Sacred Forest Meadow"
+          },
+          {
+            "coords": [
+              469,
+              -672
+            ],
+            "id": "Location021",
+            "name": "Market (Adult)",
+            "link": "Market"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dungeon",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "dungeon.png",
+          "width": 30,
+          "height": 21
+        },
+        "markers": []
+      }
+    ]
+  },
+  {
+    "name": "Piece of Heart",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "poh.png",
+          "width": 32,
+          "height": 32
+        },
+        "markers": []
+      }
+    ]
+  },
+  {
+    "name": "Gold Skulltula",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "skulltula.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": []
+      }
+    ]
+  },
+  {
+    "name": "Great Fairy Fountain",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "gf.png",
+          "width": 32,
+          "height": 32
+        },
+        "markers": []
+      }
+    ]
+  },
+  {
+    "name": "Treasure Chest",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "treasure.png",
+          "width": 20,
+          "height": 21
+        },
+        "markers": []
+      }
+    ]
+  },
+  {
+    "name": "Grotto",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "cave.png",
+          "width": 32,
+          "height": 32
+        },
+        "markers": []
+      }
+    ]
+  },
+  {
+    "name": "Shop",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "shop.png",
+          "width": 32,
+          "height": 32
+        },
+        "markers": []
+      }
+    ]
+  },
+  {
+    "name": "House",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "house.png",
+          "width": 32,
+          "height": 32
+        },
+        "markers": []
+      }
+    ]
+  },
+  {
+    "name": "Minigame",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "minigame.png",
+          "width": 32,
+          "height": 32
+        },
+        "markers": []
+      }
+    ]
+  },
+  {
+    "name": "Gossip Stone",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "gossip.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": []
+      }
+    ]
+  },
+  {
+    "name": "Soft Soil",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "softsoil.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": []
+      }
+    ]
+  }
+]
