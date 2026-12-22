@@ -662,9 +662,10 @@ body {
 
 .zd-popup__image {
   display: block;
-  max-width: 100%;
+  width: 300px;
   max-height: 220px;
   margin: 0 auto 0.5em;
+  object-fit: contain;
 }
 
 /* MARKER EDITOR (dev and staging only) */

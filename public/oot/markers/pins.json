@@ -214,6 +214,1022 @@
     ]
   },
   {
+    "name": "Gossip Quest",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "gossipquest.png",
+          "width": 24,
+          "height": 24
+        },
+        "markers": [
+          {
+            "coords": [
+              -2051.3,
+              1474.3
+            ],
+            "id": "GossipQuest001",
+            "name": "A Tribute to Rupees",
+            "link": "A Tribute to Rupees",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e7/Rumor-001-A-Tribute-to-Rupees.png/640px-Rumor-001-A-Tribute-to-Rupees.png"
+          },
+          {
+            "coords": [
+              -1883.5,
+              1440.1
+            ],
+            "id": "GossipQuest002",
+            "name": "Golden Warrior",
+            "link": "Golden Warrior",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/73/Rumor-002-Golden-Warrior.png/640px-Rumor-002-Golden-Warrior.png"
+          },
+          {
+            "coords": [
+              -1802.4,
+              1803.0
+            ],
+            "id": "GossipQuest003",
+            "name": "The Storyteller Watcher",
+            "link": "The Storyteller Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/28/Rumor-003-The-Storyteller-Watcher.png/640px-Rumor-003-The-Storyteller-Watcher.png"
+          },
+          {
+            "coords": [
+              -1756.6,
+              1810.5
+            ],
+            "id": "GossipQuest004",
+            "name": "The Shade Watcher",
+            "link": "The Shade Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fd/Rumor-004-The-Shade-Watcher.png/640px-Rumor-004-The-Shade-Watcher.png"
+          },
+          {
+            "coords": [
+              -1797.2,
+              1214.3
+            ],
+            "id": "GossipQuest005",
+            "name": "Moss Bench",
+            "link": "Moss Bench",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e2/Rumor-005-Moss-Bench.png/640px-Rumor-005-Moss-Bench.png"
+          },
+          {
+            "coords": [
+              -1731.2,
+              1225.1
+            ],
+            "id": "GossipQuest006",
+            "name": "The Timid Watcher",
+            "link": "The Timid Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/9f/Rumor-006-The-Timid-Watcher.png/640px-Rumor-006-The-Timid-Watcher.png"
+          },
+          {
+            "coords": [
+              -2047.3,
+              1246.7
+            ],
+            "id": "GossipQuest007",
+            "name": "A Cute, Unusual Visitor",
+            "link": "A Cute, Unusual Visitor",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/20/Rumor-007-A-Cute-Unusual-Visitor.png/640px-Rumor-007-A-Cute-Unusual-Visitor.png"
+          },
+          {
+            "coords": [
+              -1314.1,
+              1421.8
+            ],
+            "id": "GossipQuest008",
+            "name": "Kids' Favorite",
+            "link": "Kids' Favorite",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b5/Rumor-008-Kids-Favorite.png/640px-Rumor-008-Kids-Favorite.png"
+          },
+          {
+            "coords": [
+              -1259.3,
+              1192.8
+            ],
+            "id": "GossipQuest009",
+            "name": "A Kid's Favorite",
+            "link": "A Kid's Favorite",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c6/Rumor-009-A-Kids-Favorite.png/640px-Rumor-009-A-Kids-Favorite.png"
+          },
+          {
+            "coords": [
+              -1466.2,
+              1189.5
+            ],
+            "id": "GossipQuest010",
+            "name": "The Lost Watcher",
+            "link": "The Lost Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/34/Rumor-010-The-Lost-Watcher.png/640px-Rumor-010-The-Lost-Watcher.png"
+          },
+          {
+            "coords": [
+              -722.7,
+              1381.1
+            ],
+            "id": "GossipQuest011",
+            "name": "The Inviting Watcher",
+            "link": "The Inviting Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/89/Rumor-011-The-Inviting-Watcher.png/640px-Rumor-011-The-Inviting-Watcher.png"
+          },
+          {
+            "coords": [
+              -673.3,
+              1390.3
+            ],
+            "id": "GossipQuest012",
+            "name": "Old Man of the Grove",
+            "link": "Old Man of the Grove",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/12/Rumor-012-Old-Man-of-the-Grove.png/640px-Rumor-012-Old-Man-of-the-Grove.png"
+          },
+          {
+            "coords": [
+              -668.2,
+              1330.6
+            ],
+            "id": "GossipQuest013",
+            "name": "The Hospitable Watcher",
+            "link": "The Hospitable Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/25/Rumor-013-The-Hospitable-Watcher.png/640px-Rumor-013-The-Hospitable-Watcher.png"
+          },
+          {
+            "coords": [
+              -415.0,
+              1331.4
+            ],
+            "id": "GossipQuest014",
+            "name": "The Sanctuary Watcher",
+            "link": "The Sanctuary Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1c/Rumor-014-The-Sanctuary-Watcher.png/640px-Rumor-014-The-Sanctuary-Watcher.png"
+          },
+          {
+            "coords": [
+              -414.4,
+              1374.3
+            ],
+            "id": "GossipQuest015",
+            "name": "The Watcher Awaiting the Sound of Footsteps",
+            "link": "The Watcher Awaiting the Sound of Footsteps",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/bb/Rumor-015-The-Watcher-Awaiting-the-Sound-of-Footsteps.png/640px-Rumor-015-The-Watcher-Awaiting-the-Sound-of-Footsteps.png"
+          },
+          {
+            "coords": [
+              -706.3,
+              385.5
+            ],
+            "id": "GossipQuest016",
+            "name": "The Sage's Perch",
+            "link": "The Sage's Perch",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/59/Rumor-016-The-Sages-Perch.png/640px-Rumor-016-The-Sages-Perch.png"
+          },
+          {
+            "coords": [
+              -66.6,
+              -80.5
+            ],
+            "id": "GossipQuest017",
+            "name": "Hyrule Royal Family's Stone Marker",
+            "link": "Hyrule Royal Family's Stone Marker",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7c/Rumor-017-Hyrule-Royal-Familys-Stone-Marker.png/640px-Rumor-017-Hyrule-Royal-Familys-Stone-Marker.png"
+          },
+          {
+            "coords": [
+              72.5,
+              273.5
+            ],
+            "id": "GossipQuest018",
+            "name": "Zora River Bridge",
+            "link": "Zora River Bridge",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/cc/Rumor-018-Zora-River-Bridge.png/640px-Rumor-018-Zora-River-Bridge.png"
+          },
+          {
+            "coords": [
+              152.7,
+              400.0
+            ],
+            "id": "GossipQuest019",
+            "name": "Someone's Cart",
+            "link": "Someone's Cart",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/dd/Rumor-019-Someones-Cart.png/640px-Rumor-019-Someones-Cart.png"
+          },
+          {
+            "coords": [
+              -895.9,
+              26.3
+            ],
+            "id": "GossipQuest020",
+            "name": "The Horse-Loving Watcher",
+            "link": "The Horse-Loving Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/af/Rumor-020-The-Horse-Loving-Watcher.png/640px-Rumor-020-The-Horse-Loving-Watcher.png"
+          },
+          {
+            "coords": [
+              -215.2,
+              -968.3
+            ],
+            "id": "GossipQuest021",
+            "name": "The Watcher Held Captive by Spiders",
+            "link": "The Watcher Held Captive by Spiders",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b0/Rumor-021-The-Watcher-Held-Captive-by-Spiders.png/640px-Rumor-021-The-Watcher-Held-Captive-by-Spiders.png"
+          },
+          {
+            "coords": [
+              -390.9,
+              490.7
+            ],
+            "id": "GossipQuest022",
+            "name": "The Gossip-Loving Watcher",
+            "link": "The Gossip-Loving Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/43/Rumor-022-The-Gossip-Loving-Watcher.png/640px-Rumor-022-The-Gossip-Loving-Watcher.png"
+          },
+          {
+            "coords": [
+              501.4,
+              -68.9
+            ],
+            "id": "GossipQuest023",
+            "name": "Fancy Sign",
+            "link": "Fancy Sign",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/81/Rumor-023-Fancy-Sign.png/640px-Rumor-023-Fancy-Sign.png"
+          },
+          {
+            "coords": [
+              592.2,
+              -81.4
+            ],
+            "id": "GossipQuest024",
+            "name": "Mask Shop Information Board",
+            "link": "Mask Shop Information Board",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b9/Rumor-024-MaskShop-Information-Board.png/640px-Rumor-024-MaskShop-Information-Board.png"
+          },
+          {
+            "coords": [
+              571.8,
+              -129.5
+            ],
+            "id": "GossipQuest025",
+            "name": "Rules for Target Practice",
+            "link": "Rules for Target Practice",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/58/Rumor-025-Rules-for-Target-Practice.png/640px-Rumor-025-Rules-for-Target-Practice.png"
+          },
+          {
+            "coords": [
+              554.2,
+              -285.6
+            ],
+            "id": "GossipQuest026",
+            "name": "Overindulgent Guy",
+            "link": "Overindulgent Guy",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/90/Rumor-026-Overindulgent-Guy.png/640px-Rumor-026-Overindulgent-Guy.png"
+          },
+          {
+            "coords": [
+              459.4,
+              -260.1
+            ],
+            "id": "GossipQuest027",
+            "name": "A Mother's House",
+            "link": "A Mother's House",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8c/Rumor-027-A-Mothers-House.png/640px-Rumor-027-A-Mothers-House.png"
+          },
+          {
+            "coords": [
+              548.6,
+              20.8
+            ],
+            "id": "GossipQuest028",
+            "name": "The Delight-Speaking Watcher",
+            "link": "The Delight-Speaking Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e5/Rumor-028-The-Delight-Speaking-Watcher.png/640px-Rumor-028-The-Delight-Speaking-Watcher.png"
+          },
+          {
+            "coords": [
+              556.1,
+              20.9
+            ],
+            "id": "GossipQuest029",
+            "name": "The Joy-Speaking Watcher",
+            "link": "The Joy-Speaking Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/76/Rumor-029-The-Joy-Speaking-Watcher.png/640px-Rumor-029-The-Joy-Speaking-Watcher.png"
+          },
+          {
+            "coords": [
+              563.7,
+              21.0
+            ],
+            "id": "GossipQuest030",
+            "name": "The Sorrow-Speaking Watcher",
+            "link": "The Sorrow-Speaking Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/54/Rumor-030-The-Sorrow-Speaking-Watcher.png/640px-Rumor-030-The-Sorrow-Speaking-Watcher.png"
+          },
+          {
+            "coords": [
+              571.3,
+              20.4
+            ],
+            "id": "GossipQuest031",
+            "name": "The Anger-Speaking Watcher",
+            "link": "The Anger-Speaking Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0b/Rumor-031-The-Anger-Speaking-Watcher.png/640px-Rumor-031-The-Anger-Speaking-Watcher.png"
+          },
+          {
+            "coords": [
+              899.8,
+              -60.8
+            ],
+            "id": "GossipQuest032",
+            "name": "The Evaluating Watcher",
+            "link": "The Evaluating Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/94/Rumor-032-The-Evaluating-Watcher.png/640px-Rumor-032-The-Evaluating-Watcher.png"
+          },
+          {
+            "coords": [
+              961.7,
+              -58.6
+            ],
+            "id": "GossipQuest033",
+            "name": "A Bird's Song",
+            "link": "A Bird's Song",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0e/Rumor-033-A-Birds-Song.png/640px-Rumor-033-A-Birds-Song.png"
+          },
+          {
+            "coords": [
+              1130.0,
+              -137.1
+            ],
+            "id": "GossipQuest034",
+            "name": "The Royal Garden Fountain",
+            "link": "The Royal Garden Fountain",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/ce/Rumor-034-The-Royal-Garden-Fountain.png/640px-Rumor-034-The-Royal-Garden-Fountain.png"
+          },
+          {
+            "coords": [
+              1180.3,
+              -278.5
+            ],
+            "id": "GossipQuest035",
+            "name": "The Wisteria-Trellis Watcher",
+            "link": "The Wisteria-Trellis Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7b/Rumor-035-The-Wisteria-Trellis-Watcher.png/640px-Rumor-035-The-Wisteria-Trellis-Watcher.png"
+          },
+          {
+            "coords": [
+              1221.4,
+              5.5
+            ],
+            "id": "GossipQuest036",
+            "name": "The Hidden-Stone Watcher",
+            "link": "The Hidden-Stone Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c3/Rumor-036-The-Hidden-Stone-Watcher.png/640px-Rumor-036-The-Hidden-Stone-Watcher.png"
+          },
+          {
+            "coords": [
+              -481.3,
+              -247.1
+            ],
+            "id": "GossipQuest037",
+            "name": "A Guide to the Wind",
+            "link": "A Guide to the Wind",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1f/Rumor-037-A-Guide-to-the-Wind.png/640px-Rumor-037-A-Guide-to-the-Wind.png"
+          },
+          {
+            "coords": [
+              -356.8,
+              -434.9
+            ],
+            "id": "GossipQuest038",
+            "name": "Ranch Water Tower",
+            "link": "Ranch Water Tower",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c4/Rumor-038-Ranch-Water-Tower.png/640px-Rumor-038-Ranch-Water-Tower.png"
+          },
+          {
+            "coords": [
+              -453.6,
+              -282.6
+            ],
+            "id": "GossipQuest039",
+            "name": "Malanya",
+            "link": "Malanya (Gossip Quest)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/93/Rumor-039-Malanya.png/640px-Rumor-039-Malanya.png"
+          },
+          {
+            "coords": [
+              -472.9,
+              -299.3
+            ],
+            "id": "GossipQuest040",
+            "name": "A Girl's Memories",
+            "link": "A Girl's Memories",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/96/Rumor-040-A-Girls-Memories.png/640px-Rumor-040-A-Girls-Memories.png"
+          },
+          {
+            "coords": [
+              373.7,
+              726.6
+            ],
+            "id": "GossipQuest041",
+            "name": "Spirit of Hospitality",
+            "link": "Spirit of Hospitality",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3c/Rumor-041-Spirit-of-Hospitality.png/640px-Rumor-041-Spirit-of-Hospitality.png"
+          },
+          {
+            "coords": [
+              492.0,
+              833.8
+            ],
+            "id": "GossipQuest042",
+            "name": "The Carpenter's Best Friend",
+            "link": "The Carpenter's Best Friend",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Rumor-042-The-Carpenters-Best-Friend.png/640px-Rumor-042-The-Carpenters-Best-Friend.png"
+          },
+          {
+            "coords": [
+              531.9,
+              867.4
+            ],
+            "id": "GossipQuest043",
+            "name": "An Unnamed Master",
+            "link": "An Unnamed Master",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e6/Rumor-043-An-Unnamed-Master.png/640px-Rumor-043-An-Unnamed-Master.png"
+          },
+          {
+            "coords": [
+              487.1,
+              923.6
+            ],
+            "id": "GossipQuest044",
+            "name": "A Witness of the Sheikah",
+            "link": "A Witness of the Sheikah",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7a/Rumor-044-A-Witness-of-the-Sheikah.png/640px-Rumor-044-A-Witness-of-the-Sheikah.png"
+          },
+          {
+            "coords": [
+              458.6,
+              906.0
+            ],
+            "id": "GossipQuest045",
+            "name": "Weather-Vane Bird",
+            "link": "Weather-Vane Bird",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0f/Rumor-045-Weather-Vane-Bird.png/640px-Rumor-045-Weather-Vane-Bird.png"
+          },
+          {
+            "coords": [
+              360.3,
+              980.0
+            ],
+            "id": "GossipQuest046",
+            "name": "Cursed Mansion",
+            "link": "Cursed Mansion",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f3/Rumor-046-Cursed-Mansion.png/640px-Rumor-046-Cursed-Mansion.png"
+          },
+          {
+            "coords": [
+              345.8,
+              1012.4
+            ],
+            "id": "GossipQuest047",
+            "name": "The Bee Watcher",
+            "link": "The Bee Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e0/Rumor-047-The-Bee-Watcher.png/640px-Rumor-047-The-Bee-Watcher.png"
+          },
+          {
+            "coords": [
+              513.2,
+              990.9
+            ],
+            "id": "GossipQuest048",
+            "name": "The Reclusive Watcher",
+            "link": "The Reclusive Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/86/Rumor-048-The-Reclusive-Watcher.png/640px-Rumor-048-The-Reclusive-Watcher.png"
+          },
+          {
+            "coords": [
+              290.5,
+              1371.2
+            ],
+            "id": "GossipQuest049",
+            "name": "Gravekeeper's Diary",
+            "link": "Gravekeeper's Diary (Gossip Quest)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/df/Rumor-049-Gravekeepers-Diary.png/640px-Rumor-049-Gravekeepers-Diary.png"
+          },
+          {
+            "coords": [
+              344.6,
+              1571.3
+            ],
+            "id": "GossipQuest050",
+            "name": "The Grave Where Flat the Younger Rests",
+            "link": "The Grave Where Flat the Younger Rests",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a3/Rumor-050-The-Grave-Where-Flat-the-Younger-Rests.png/640px-Rumor-050-The-Grave-Where-Flat-the-Younger-Rests.png"
+          },
+          {
+            "coords": [
+              377.2,
+              1661.8
+            ],
+            "id": "GossipQuest051",
+            "name": "The Shadow Watcher",
+            "link": "The Shadow Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/5e/Rumor-051-The-Shadow-Watcher.png/640px-Rumor-051-The-Shadow-Watcher.png"
+          },
+          {
+            "coords": [
+              406.6,
+              1412.4
+            ],
+            "id": "GossipQuest052",
+            "name": "Gravekeeper's Resting Place",
+            "link": "Gravekeeper's Resting Place",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/66/Rumor-052-Gravekeepers-Resting-Place.png/640px-Rumor-052-Gravekeepers-Resting-Place.png"
+          },
+          {
+            "coords": [
+              300.2,
+              1381.6
+            ],
+            "id": "GossipQuest053",
+            "name": "Former Gravekeeper's Diary",
+            "link": "Former Gravekeeper's Diary",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a7/Rumor-053-Former-Gravekeepers-Diary.png/640px-Rumor-053-Former-Gravekeepers-Diary.png"
+          },
+          {
+            "coords": [
+              1509.3,
+              505.9
+            ],
+            "id": "GossipQuest054",
+            "name": "Warm Welcome to Goron City",
+            "link": "Warm Welcome to Goron City",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/de/Rumor-054-Warm-Welcome-to-Goron-City.png/640px-Rumor-054-Warm-Welcome-to-Goron-City.png"
+          },
+          {
+            "coords": [
+              1668.0,
+              696.8
+            ],
+            "id": "GossipQuest055",
+            "name": "The Blacksmith Watcher",
+            "link": "The Blacksmith Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/10/Rumor-055-The-Blacksmith-Watcher.png/640px-Rumor-055-The-Blacksmith-Watcher.png"
+          },
+          {
+            "coords": [
+              1705.9,
+              494.9
+            ],
+            "id": "GossipQuest056",
+            "name": "Ruby Pedestal",
+            "link": "Ruby Pedestal",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Rumor-056-Ruby-Pedestal.png/640px-Rumor-056-Ruby-Pedestal.png"
+          },
+          {
+            "coords": [
+              1725.0,
+              494.9
+            ],
+            "id": "GossipQuest057",
+            "name": "Dancing Vessel",
+            "link": "Dancing Vessel",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b8/Rumor-057-Dancing-Vessel.png/640px-Rumor-057-Dancing-Vessel.png"
+          },
+          {
+            "coords": [
+              1747.4,
+              187.3
+            ],
+            "id": "GossipQuest058",
+            "name": "The Goron Watcher",
+            "link": "The Goron Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/75/Rumor-058-The-Goron-Watcher.png/640px-Rumor-058-The-Goron-Watcher.png"
+          },
+          {
+            "coords": [
+              3190.0,
+              885.7
+            ],
+            "id": "GossipQuest059",
+            "name": "The Meal Watcher",
+            "link": "The Meal Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1d/Rumor-059-The-Meal-Watcher.png/640px-Rumor-059-The-Meal-Watcher.png"
+          },
+          {
+            "coords": [
+              1086.7,
+              1013.5
+            ],
+            "id": "GossipQuest060",
+            "name": "The Cow-Protecting Watcher",
+            "link": "The Cow-Protecting Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ed/Rumor-060-The-Cow-Protecting-Watcher.png/640px-Rumor-060-The-Cow-Protecting-Watcher.png"
+          },
+          {
+            "coords": [
+              1461.7,
+              1053.9
+            ],
+            "id": "GossipQuest061",
+            "name": "The Throat of the Fire Dragon",
+            "link": "The Throat of the Fire Dragon",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/57/Rumor-061-The-Throat-of-the-Fire-Dragon.png/640px-Rumor-061-The-Throat-of-the-Fire-Dragon.png"
+          },
+          {
+            "coords": [
+              1526.9,
+              1092.9
+            ],
+            "id": "GossipQuest062",
+            "name": "The Mountain-Climbing Watcher",
+            "link": "The Mountain-Climbing Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7c/Rumor-062-The-Mountain-Climbing-Watcher.png/640px-Rumor-062-The-Mountain-Climbing-Watcher.png"
+          },
+          {
+            "coords": [
+              1874.4,
+              814.1
+            ],
+            "id": "GossipQuest063",
+            "name": "The Rock-Spring Watcher",
+            "link": "The Rock-Spring Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8b/Rumor-063-The-Rock-Spring-Watcher.png/640px-Rumor-063-The-Rock-Spring-Watcher.png"
+          },
+          {
+            "coords": [
+              1962.1,
+              1163.5
+            ],
+            "id": "GossipQuest064",
+            "name": "The Flame Watcher",
+            "link": "The Flame Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e8/Rumor-064-The-Flame-Watcher.png/640px-Rumor-064-The-Flame-Watcher.png"
+          },
+          {
+            "coords": [
+              102.5,
+              1203.1
+            ],
+            "id": "GossipQuest065",
+            "name": "Frog Stage",
+            "link": "Frog Stage",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/47/Rumor-065-Frog-Stage.png/640px-Rumor-065-Frog-Stage.png"
+          },
+          {
+            "coords": [
+              7.8,
+              1210.7
+            ],
+            "id": "GossipQuest066",
+            "name": "The Clear-Stream Watcher",
+            "link": "The Clear-Stream Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/ff/Rumor-066-The-Clear-Stream-Watcher.png/640px-Rumor-066-The-Clear-Stream-Watcher.png"
+          },
+          {
+            "coords": [
+              -185.2,
+              1095.4
+            ],
+            "id": "GossipQuest067",
+            "name": "The Grotto Watcher",
+            "link": "The Grotto Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b6/Rumor-067-The-Grotto-Watcher.png/640px-Rumor-067-The-Grotto-Watcher.png"
+          },
+          {
+            "coords": [
+              14.0,
+              1644.0
+            ],
+            "id": "GossipQuest068",
+            "name": "The Waterfall Watcher",
+            "link": "The Waterfall Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/Rumor-068-The-Waterfall-Watcher.png/640px-Rumor-068-The-Waterfall-Watcher.png"
+          },
+          {
+            "coords": [
+              -56.0,
+              840.1
+            ],
+            "id": "GossipQuest069",
+            "name": "The Reverberating Watcher",
+            "link": "The Reverberating Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/69/Rumor-069-The-Reverberating-Watcher.png/640px-Rumor-069-The-Reverberating-Watcher.png"
+          },
+          {
+            "coords": [
+              -297.8,
+              1753.0
+            ],
+            "id": "GossipQuest070",
+            "name": "Before a Deity",
+            "link": "Before a Deity",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ea/Rumor-070-Before-a-Deity.png/640px-Rumor-070-Before-a-Deity.png"
+          },
+          {
+            "coords": [
+              -306.7,
+              1718.9
+            ],
+            "id": "GossipQuest071",
+            "name": "Lucky Zora Fish",
+            "link": "Lucky Zora Fish",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0f/Rumor-071-Lucky-Zora-Fish.png/640px-Rumor-071-Lucky-Zora-Fish.png"
+          },
+          {
+            "coords": [
+              -367.4,
+              1869.5
+            ],
+            "id": "GossipQuest072",
+            "name": "Mocking Fishy Shadows",
+            "link": "Mocking Fishy Shadows",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fb/Rumor-072-Mocking-Fishy-Shadows.png/640px-Rumor-072-Mocking-Fishy-Shadows.png"
+          },
+          {
+            "coords": [
+              -259.7,
+              2129.1
+            ],
+            "id": "GossipQuest073",
+            "name": "The History Watcher",
+            "link": "The History Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/44/Rumor-073-The-History-Watcher.png/640px-Rumor-073-The-History-Watcher.png"
+          },
+          {
+            "coords": [
+              -326.3,
+              2197.5
+            ],
+            "id": "GossipQuest074",
+            "name": "Guardian of Water",
+            "link": "Guardian of Water",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2a/Rumor-074-Guardian-of-Water.png/640px-Rumor-074-Guardian-of-Water.png"
+          },
+          {
+            "coords": [
+              -195.2,
+              2667.8
+            ],
+            "id": "GossipQuest075",
+            "name": "The Fountain Watcher",
+            "link": "The Fountain Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0d/Rumor-075-The-Fountain-Watcher.png/640px-Rumor-075-The-Fountain-Watcher.png"
+          },
+          {
+            "coords": [
+              -609.0,
+              2871.9
+            ],
+            "id": "GossipQuest076",
+            "name": "The Great Fairy Watcher",
+            "link": "The Great Fairy Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1e/Rumor-076-The-Great-Fairy-Watcher.png/640px-Rumor-076-The-Great-Fairy-Watcher.png"
+          },
+          {
+            "coords": [
+              -507.7,
+              2646.0
+            ],
+            "id": "GossipQuest077",
+            "name": "The Gate of Silence",
+            "link": "The Gate of Silence",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1f/Rumor-077-The-Gate-of-Silence.png/640px-Rumor-077-The-Gate-of-Silence.png"
+          },
+          {
+            "coords": [
+              -1580.1,
+              -514.4
+            ],
+            "id": "GossipQuest078",
+            "name": "Ferryboat",
+            "link": "Ferryboat",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/89/Rumor-078-Ferryboat.png/640px-Rumor-078-Ferryboat.png"
+          },
+          {
+            "coords": [
+              -1582.3,
+              -504.0
+            ],
+            "id": "GossipQuest079",
+            "name": "A Big Bite!",
+            "link": "A Big Bite!",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f6/Rumor-079-A-Big-Bite.png/640px-Rumor-079-A-Big-Bite.png"
+          },
+          {
+            "coords": [
+              -1586.8,
+              -322.8
+            ],
+            "id": "GossipQuest080",
+            "name": "The Fish Guardians",
+            "link": "The Fish Guardians",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f5/Rumor-080-The-Fish-Guardians.png/640px-Rumor-080-The-Fish-Guardians.png"
+          },
+          {
+            "coords": [
+              -1277.9,
+              -849.5
+            ],
+            "id": "GossipQuest081",
+            "name": "The Thing in the Tank",
+            "link": "The Thing in the Tank",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/80/Rumor-081-The-Thing-in-the-Tank.png/640px-Rumor-081-The-Thing-in-the-Tank.png"
+          },
+          {
+            "coords": [
+              -1251.0,
+              -881.8
+            ],
+            "id": "GossipQuest082",
+            "name": "Beware of Wild Creatures!",
+            "link": "Beware of Wild Creatures!",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a8/Rumor-082-Beware-of-Wild-Creatures.png/640px-Rumor-082-Beware-of-Wild-Creatures.png"
+          },
+          {
+            "coords": [
+              -1265.5,
+              -881.8
+            ],
+            "id": "GossipQuest083",
+            "name": "Weather Vane atop the Tower",
+            "link": "Weather Vane atop the Tower",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/Rumor-083-Weather-Vane-atop-the-Tower.png/640px-Rumor-083-Weather-Vane-atop-the-Tower.png"
+          },
+          {
+            "coords": [
+              -1768.8,
+              -945.8
+            ],
+            "id": "GossipQuest084",
+            "name": "The Ripple Watcher",
+            "link": "The Ripple Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/69/Rumor-084-The-Ripple-Watcher.png/640px-Rumor-084-The-Ripple-Watcher.png"
+          },
+          {
+            "coords": [
+              -2054.2,
+              -1167.9
+            ],
+            "id": "GossipQuest085",
+            "name": "The Aloof Watcher",
+            "link": "The Aloof Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4b/Rumor-085-The-Aloof-Watcher.png/640px-Rumor-085-The-Aloof-Watcher.png"
+          },
+          {
+            "coords": [
+              -1659.0,
+              -1648.9
+            ],
+            "id": "GossipQuest086",
+            "name": "The Lake Watcher",
+            "link": "The Lake Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/61/Rumor-086-The-Lake-Watcher.png/640px-Rumor-086-The-Lake-Watcher.png"
+          },
+          {
+            "coords": [
+              4.4,
+              -1660.6
+            ],
+            "id": "GossipQuest087",
+            "name": "Li'l Miss Moo in the Valley",
+            "link": "Li'l Miss Moo in the Valley",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f3/Rumor-087-Lil-Miss-Moo-in-the-Valley.png/640px-Rumor-087-Lil-Miss-Moo-in-the-Valley.png"
+          },
+          {
+            "coords": [
+              209.1,
+              -1707.1
+            ],
+            "id": "GossipQuest088",
+            "name": "The Valley-Crossing Watcher",
+            "link": "The Valley-Crossing Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0a/Rumor-088-The-Valley-Crossing-Watcher.png/640px-Rumor-088-The-Valley-Crossing-Watcher.png"
+          },
+          {
+            "coords": [
+              28.8,
+              -1798.0
+            ],
+            "id": "GossipQuest089",
+            "name": "A Meal for Carpenters",
+            "link": "A Meal for Carpenters",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1e/Rumor-089-A-Meal-for-Carpenters.png/640px-Rumor-089-A-Meal-for-Carpenters.png"
+          },
+          {
+            "coords": [
+              664.4,
+              -1797.9
+            ],
+            "id": "GossipQuest090",
+            "name": "Today's Cooking Duty",
+            "link": "Today's Cooking Duty",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d3/Rumor-090-Todays-Cooking-Duty.png/640px-Rumor-090-Todays-Cooking-Duty.png"
+          },
+          {
+            "coords": [
+              837.7,
+              -1849.8
+            ],
+            "id": "GossipQuest091",
+            "name": "Throne of Schemes",
+            "link": "Throne of Schemes",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/15/Rumor-091-Throne-of-Schemes.png/640px-Rumor-091-Throne-of-Schemes.png"
+          },
+          {
+            "coords": [
+              833.9,
+              -1931.5
+            ],
+            "id": "GossipQuest092",
+            "name": "Merciless Iron Door",
+            "link": "Merciless Iron Door",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/11/Rumor-092-Merciless-Iron-Door.png/640px-Rumor-092-Merciless-Iron-Door.png"
+          },
+          {
+            "coords": [
+              447.8,
+              -1781.5
+            ],
+            "id": "GossipQuest093",
+            "name": "Veterans' Allies",
+            "link": "Veterans' Allies",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8f/Rumor-093-Veterans-Allies.png/640px-Rumor-093-Veterans-Allies.png"
+          },
+          {
+            "coords": [
+              422.4,
+              -1805.8
+            ],
+            "id": "GossipQuest094",
+            "name": "Li'l Miss Moo at the Fortress",
+            "link": "Li'l Miss Moo at the Fortress",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/5f/Rumor-094-Lil-Miss-Moo-at-the-Fortress.png/640px-Rumor-094-Lil-Miss-Moo-at-the-Fortress.png"
+          },
+          {
+            "coords": [
+              -448.5,
+              -3176.3
+            ],
+            "id": "GossipQuest095",
+            "name": "A Gauging Gaze",
+            "link": "A Gauging Gaze",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8b/Rumor-095-A-Gauging-Gaze.png/640px-Rumor-095-A-Gauging-Gaze.png"
+          },
+          {
+            "coords": [
+              1302.0,
+              -2489.7
+            ],
+            "id": "GossipQuest096",
+            "name": "Sand Tower Altar",
+            "link": "Sand Tower Altar",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f3/Rumor-096-Sand-Tower-Altar.png/640px-Rumor-096-Sand-Tower-Altar.png"
+          },
+          {
+            "coords": [
+              928.5,
+              -2439.8
+            ],
+            "id": "GossipQuest097",
+            "name": "A Shop Not on the Map",
+            "link": "A Shop Not on the Map",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Rumor-097-A-Shop-Not-on-the-Map.png/640px-Rumor-097-A-Shop-Not-on-the-Map.png"
+          },
+          {
+            "coords": [
+              898.8,
+              -3321.7
+            ],
+            "id": "GossipQuest098",
+            "name": "A Drop of Blessing",
+            "link": "A Drop of Blessing",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4f/Rumor-098-A-Drop-of-Blessing.png/640px-Rumor-098-A-Drop-of-Blessing.png"
+          },
+          {
+            "coords": [
+              949.1,
+              -3685.6
+            ],
+            "id": "GossipQuest099",
+            "name": "The Heat-Haze Watcher",
+            "link": "The Heat-Haze Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b2/Rumor-099-The-Heat-Haze-Watcher.png/640px-Rumor-099-The-Heat-Haze-Watcher.png"
+          },
+          {
+            "coords": [
+              826.8,
+              -703.2
+            ],
+            "id": "GossipQuest100",
+            "name": "Witness to War",
+            "link": "Witness to War",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/86/Rumor-100-Witness-to-War.png/640px-Rumor-100-Witness-to-War.png"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Dungeon",
     "source": "summary",
     "layers": [
