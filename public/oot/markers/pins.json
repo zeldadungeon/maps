@@ -3399,6 +3399,352 @@
     ]
   },
   {
+    "name": "Fairy Thoughts",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "fairythought.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": [
+          {
+            "coords": [
+              77.5,
+              152.2
+            ],
+            "id": "FairyThought001",
+            "name": "Fairy Thought #1: Northeast Ruins",
+            "link": "Ocarina of Time Fairy Thought Locations#Northeast_Ruins",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/64/Fairy-Thought-01.jpg/640px-Fairy-Thought-01.jpg",
+            "description": "Location: On the path between Hyrule Castle Town and Kakariko Village, within some ruins.\nMeaning: This gives Link advice to roll into trees. Oftentimes Rupees will fall out and, in some instances, Gold Skulltulas.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              155.8,
+              424.5
+            ],
+            "id": "FairyThought002",
+            "name": "Fairy Thought #2: Wagon Near Kakariko Village",
+            "link": "Ocarina of Time Fairy Thought Locations#Wagon_Near_Kakariko_Village",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c4/Fairy-Thought-02.jpg/640px-Fairy-Thought-02.jpg",
+            "description": "Location: On the wagon just outside of Kakariko Village.\nMeaning: This hints that there are Bugs nearby. Link can slash the bushes just to the east to find a bunch of them.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              188.4,
+              -296.3
+            ],
+            "id": "FairyThought003",
+            "name": "Fairy Thought #3: West of Castle Town",
+            "link": "Ocarina of Time Fairy Thought Locations#West_of_Castle_Town",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/ba/Fairy-Thought-03.jpg/640px-Fairy-Thought-03.jpg",
+            "description": "Location: Located just west of the drawbridge that leads to Hyrule Castle Town. It is on the north side of the stream.\nMeaning: This teaches Link to roll into boxes. Link can roll into the nearby crate to get a Green Rupee. In other circumstances, Link can roll into wooden boxes to get Gold Skulltulas.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              136.2,
+              -537.6
+            ],
+            "id": "FairyThought004",
+            "name": "Fairy Thought #4: Northwest Corner",
+            "link": "Ocarina of Time Fairy Thought Locations#Northwest_Corner",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Fairy-Thought-04.jpg/640px-Fairy-Thought-04.jpg",
+            "description": "Location: Found at the far northwest portion of Hyrule Field, just south of the river.\nMeaning: This gives Link the hint that Peahats are weak against fire. Link can use Din's Fire and defeat a Peahat with a single hit.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -625.3,
+              -624.0
+            ],
+            "id": "FairyThought005",
+            "name": "Fairy Thought #5: West of Lon Lon Ranch",
+            "link": "Ocarina of Time Fairy Thought Locations#West_of_Lon_Lon_Ranch",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/cb/Fairy-Thought-05.jpg/640px-Fairy-Thought-05.jpg",
+            "description": "Location: Found just west of Lon Lon Ranch on the outside of the storage building of the ranch.\nMeaning: This gives Link the hint to play the Sun's Song. Play the song and Link will receive a Full Recovery."
+          },
+          {
+            "coords": [
+              -1104.7,
+              -112.0
+            ],
+            "id": "FairyThought006",
+            "name": "Fairy Thought #6: South End Archway",
+            "link": "Ocarina of Time Fairy Thought Locations#South_End_Archway",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/dc/Fairy-Thought-06.jpg/640px-Fairy-Thought-06.jpg",
+            "description": "Location: Found at the far south end of Hyrule Field, on a broken archway.\nMeaning: This gives Link the hint to pull out a Deku Stick. The nearby butterfly will flap its wings before turning into a fairy and replenishing some of Link's health.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -377.4,
+              501.1
+            ],
+            "id": "FairyThought007",
+            "name": "Fairy Thought #7: East End Campsite",
+            "link": "Ocarina of Time Fairy Thought Locations#East_End_Campsite",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8e/Fairy-Thought-07.jpg/640px-Fairy-Thought-07.jpg",
+            "description": "Location: Found at the far east end of Hyrule Field, near the campsite, between the entrance of Kokiri Forest and Zora River.\nMeaning: This is a hint for the nearby Secret Grotto, where there are some Blue Rupees in the small puddles of water.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -905.7,
+              37.9
+            ],
+            "id": "FairyThought008",
+            "name": "Fairy Thought #8: Southeast Grotto (Child)",
+            "link": "Ocarina of Time Fairy Thought Locations#Southeast_Grotto_(Child)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/85/Fairy-Thought-08.jpg/640px-Fairy-Thought-08.jpg",
+            "description": "Location: Found at the southeast part of Hyrule Field, inside of the Secret Grotto that is surrounded by some very shallow water. Use a Bomb to enter the grotto.\nMeaning: This is part of a two-part quest. In this grotto there is a Skulltula on the wall. Link must defeat the Skulltula. Later, he can return to this grotto as an adult and will find a Gold Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -892.7,
+              36.4
+            ],
+            "id": "FairyThought009",
+            "name": "Fairy Thought #9: Southeast Grotto (Adult)",
+            "link": "Ocarina of Time Fairy Thought Locations#Southeast_Grotto_(Adult)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/93/Fairy-Thought-09.jpg/640px-Fairy-Thought-09.jpg",
+            "description": "Location: Found at the southeast part of Hyrule Field, inside of the Secret Grotto that is surrounded by some very shallow water. This is the same grotto where a Fairy Thought was found as a child.\nMeaning: After first visiting this same grotto as a child and defeating the regular Skulltula, Link can enter this grotto as an adult and the Fairy Thought changes. The fairy hints at a nearby Gold Skulltula. Link can roll into the wooden crate to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              155.8,
+              41.3
+            ],
+            "id": "FairyThought010",
+            "name": "Fairy Thought #10: East of Castle Town",
+            "link": "Ocarina of Time Fairy Thought Locations#East_of_Castle_Town",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/09/Fairy-Thought-10.jpg/640px-Fairy-Thought-10.jpg",
+            "description": "Location: Found just east of the broken drawbridge outside of Hyrule Castle Town as an adult. It is on a tree, north of the stream.\nMeaning: Just to the southwest of the Fairy Thought, there is a Secret Grotto with a Business Scrub inside. You can tell him the password, but he just sold his last good. Return to this same grotto as a child and say the password \"Sell somethin', will ya?\" The Business Scrub will then offer to sell Link a Piece of Heart for 100 Rupees.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -223.4,
+              -811.3
+            ],
+            "id": "FairyThought011",
+            "name": "Fairy Thought #11: West End Near Gerudo Valley",
+            "link": "Ocarina of Time Fairy Thought Locations#West_End_Near_Gerudo_Valley",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a5/Fairy-Thought-11.jpg/640px-Fairy-Thought-11.jpg",
+            "description": "Location: Found at the west end of Hyrule Field, underneath the overhangs that are found near the entrance to Gerudo Valley. As an adult, there is an opened Treasure Chest.\nMeaning: The chest next to the Fairy Thought is already opened. However, after reading the Fairy Thought, Link can return here as a child, where he can then open the chest, which contains a Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -430.8,
+              -405.5
+            ],
+            "id": "FairyThought012",
+            "name": "Fairy Thought #12: Lon Lon Ranch",
+            "link": "Ocarina of Time Fairy Thought Locations#Lon_Lon_Ranch",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/cf/Fairy-Thought-12.jpg/640px-Fairy-Thought-12.jpg",
+            "description": "Location: Found on the outside of the barn within Lon Lon Ranch.\nMeaning: The thought gives importance to Epona's Song, seemingly encouraging players to speak with Malon to learn it. It also hints at playing the song for a Cow, which causes the animal to produce Lon Lon Milk.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1954.6,
+              -1463.8
+            ],
+            "id": "FairyThought013",
+            "name": "Fairy Thought #13: Lake Hylia",
+            "link": "Ocarina of Time Fairy Thought Locations#Lake_Hylia",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7e/Fairy-Thought-13.jpg/640px-Fairy-Thought-13.jpg",
+            "description": "Location: Found at the west end of Lake Hylia.\nMeaning: The thought talks about the nearby pots that are against the wall. One of the pots has a Fairy inside that can be captured in a Bottle.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              354.2,
+              1598.3
+            ],
+            "id": "FairyThought014",
+            "name": "Fairy Thought #14: Tomb of the Royal Family Gravestone",
+            "link": "Ocarina of Time Fairy Thought Locations#Tomb_of_the_Royal_Family_Gravestone",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/88/Fairy-Thought-14.jpg/640px-Fairy-Thought-14.jpg",
+            "description": "Location: Found at the far east end of the Graveyard on the tombstone of the Tomb of the Royal Family.\nMeaning: The thought hints that Link can play the Sun's Song when confronting ReDeads. This will freeze them in place, allowing Link to run by them or defeat them.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              358.6,
+              1616.1
+            ],
+            "id": "FairyThought015",
+            "name": "Fairy Thought #15: Tomb of the Royal Family Interior",
+            "link": "Ocarina of Time Fairy Thought Locations#Tomb_of_the_Royal_Family_Interior",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/31/Fairy-Thought-15.jpg/640px-Fairy-Thought-15.jpg",
+            "description": "Location: Found inside the Tomb of the Royal Family within the Graveyard.\nMeaning: The thought hints that Link can play the Sun's Song and receive a Full Recovery.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1142.1,
+              1044.7
+            ],
+            "id": "FairyThought016",
+            "name": "Fairy Thought #16: Death Mountain Trail",
+            "link": "Ocarina of Time Fairy Thought Locations#Death_Mountain_Trail",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b4/Fairy-Thought-16.jpg/640px-Fairy-Thought-16.jpg",
+            "description": "Location: Found just outside of Goron City on the Death Mountain Trail, on the lower ledge to the east.\nMeaning: The thought hints that Link can play the Song of Storms when he sees a spinning leaf on the ground. This leads to several Secret Grotto locations throughout the overworld, including one right next to this Fairy Thought.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3.4,
+              1067.9
+            ],
+            "id": "FairyThought017",
+            "name": "Fairy Thought #17: Zora River",
+            "link": "Ocarina of Time Fairy Thought Locations#Zora_River",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/92/Fairy-Thought-17.jpg/640px-Fairy-Thought-17.jpg",
+            "description": "Location: Found on a cliff near the first half of Zora River. Navigate the river until you see the broken bridge and drop down to find the thought.\nMeaning: The thought hints that Link can drop a Bug whenever he sees a Fresh Soil spot, including one near the Bean Seller in Zora River. This causes a Gold Skulltula to appear.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -3491.2,
+              2528.3
+            ],
+            "id": "FairyThought018",
+            "name": "Fairy Thought #18: Forest Temple",
+            "link": "Ocarina of Time Fairy Thought Locations#Forest_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/76/Fairy-Thought-18.jpg/640px-Fairy-Thought-18.jpg",
+            "description": "Location: Found on the 3F of the Forest Temple at the far northeast corner of the map. It is located in the room just before the second winding hallway, after traveling through the series of blue rooms where Link fought Beth.\nMeaning: The thought hints that Link can play the Sun's Song in order to receive a Full Recovery.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3658.2,
+              2844.9
+            ],
+            "id": "FairyThought019",
+            "name": "Fairy Thought #19: Fire Temple",
+            "link": "Ocarina of Time Fairy Thought Locations#Fire_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2d/Fairy-Thought-19.jpg/640px-Fairy-Thought-19.jpg",
+            "description": "Location: Found against the west wall in the Fire Temple, in the same room where Link acquires the Megaton Hammer.\nMeaning: The thought hints that Link can play the Sun's Song in order to receive a Full Recovery.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1632.3,
+              3897.1
+            ],
+            "id": "FairyThought020",
+            "name": "Fairy Thought #20: Ice Cavern",
+            "link": "Ocarina of Time Fairy Thought Locations#Ice_Cavern",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d1/Fairy-Thought-20.jpg/640px-Fairy-Thought-20.jpg",
+            "description": "Location: Found in the east corridor of the Ice Cavern. It is located behind the Red Ice next to the chest that contains the Compass.\nMeaning: The thought hints that Link can play the Sun's Song in order to receive a Full Recovery.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2042.4,
+              -3794.4
+            ],
+            "id": "FairyThought021",
+            "name": "Fairy Thought #21: Water Temple",
+            "link": "Ocarina of Time Fairy Thought Locations#Water_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/20/Fairy-Thought-21.jpg/640px-Fairy-Thought-21.jpg",
+            "description": "Location: From the central chamber, raise the water to the highest level and head through the door to the west on the 3F. While using the Hookshot on the targets, Link can jump to the stationary platform on the right to find the Fairy Thought.\nMeaning: The thought hints that Link can play the Sun's Song in order to receive a Full Recovery.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              523.6,
+              3223.1
+            ],
+            "id": "FairyThought022",
+            "name": "Fairy Thought #22: Bottom of the Well",
+            "link": "Ocarina of Time Fairy Thought Locations#Bottom_of_the_Well",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1c/Fairy-Thought-22.jpg/640px-Fairy-Thought-22.jpg",
+            "description": "Location: Found in the large room at the west side of the Bottom of the Well. One of the caskets on the north side of the room can be burned to find the Fairy Thought.\nMeaning: The thought hints that Link can play the Song of Storms in order to receive a Full Recovery.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1759.5,
+              3635.0
+            ],
+            "id": "FairyThought023",
+            "name": "Fairy Thought #23: Shadow Temple",
+            "link": "Ocarina of Time Fairy Thought Locations#Shadow_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/33/Fairy-Thought-23.jpg/640px-Fairy-Thought-23.jpg",
+            "description": "Location: Found in the room with the giant spike platforms that slam down onto the ground. Link can push the large block to prevent them from smashing him. In the prison cell-like structure at the north side of the room, the Fairy Thought is on the wall.\nMeaning: The thought hints that Link can play the Song of Storms in order to receive a Full Recovery.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1162.1,
+              -3641.9
+            ],
+            "id": "FairyThought024",
+            "name": "Fairy Thought #24: Evil Desert Colossus",
+            "link": "Ocarina of Time Fairy Thought Locations#Evil_Desert_Colossus",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d6/Fairy-Thought-24.jpg/640px-Fairy-Thought-24.jpg",
+            "description": "Location: Found in the Evil Desert Colossus, while Link is traveling through the Spirit Temple. As either a child or adult, once Link reaches the Silver Gauntlets or Mirror Shield, in the chests that are outside, he can drop down slightly to the area in the center, where the Fairy Thought is located.\nMeaning: The thought hints that Link can play the Song of Storms in order to receive a Full Recovery."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "Fresh Soil",
     "source": "summary",
     "layers": [
