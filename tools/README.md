@@ -27,3 +27,22 @@ Starting from romfs/UI/Map/MainField, this is the process for generating the map
 - - For each layer under RootPane, go to Colors in the bottom-left window and set those as FG and BG colors in GIMP
 - - GIMP: Select "FG to BG (RGB)" gradient, then Color -> Map -> Gradient Map
 - - GIMP: Scale any layers that need to be scaled, referring to the Pane window in the bottomleft of STB
+
+# Ocarina of Time map
+
+## Replacing the map image
+
+1. `npm install --no-save sharp` (once)
+2. `node tools/make-tiles.mjs <image> oot "#000000"` (the color fills any space around a non-square image)
+
+Coordinates don't depend on the image's resolution, so a sharper copy of the same image can be swapped in without moving markers. If the layout or cropping changes, markers need to be moved.
+
+## Adding and editing markers
+
+The marker editor is available in `npm run dev` and on staging, and can be turned off in Settings.
+
+1. Click the map to add a marker, or open a marker and choose "Edit marker". Text labels have a white dot to click.
+2. Put pictures in `public/oot/images` and enter just the file name, or enter a full URL.
+3. Choose "Download pins.json" and replace `public/oot/markers/pins.json` with it.
+
+Categories (name, icon, size, minimum zoom) are defined in `pins.json` too. Don't change a marker's `id` after publishing, because players' completion data refers to it.

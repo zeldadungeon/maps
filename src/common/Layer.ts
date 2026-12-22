@@ -60,7 +60,9 @@ export class Layer extends LayerGroup {
       layer.maxZoom = json.maxZoom;
     }
 
-    layer.markers = json.markers.map((m) => ZDMarker.fromJSON(m, layer, wiki));
+    layer.markers = json.markers.map((m) =>
+      ZDMarker.fromJSON(m, layer, wiki, directory)
+    );
 
     return layer;
   }

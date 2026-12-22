@@ -30,6 +30,9 @@ export interface Options extends L.PopupOptions {
   name: string;
   link?: string;
   infoSource: string;
+  imageUrl?: string;
+  description?: string;
+  restriction?: string;
   coords?: number[];
   wiki: WikiConnector;
   linkClicked(target: string): void;
@@ -55,13 +58,31 @@ export class ZDPopup extends Popup {
     if (options.link) {
       const link = DomUtil.create("a", "", title);
       link.setAttribute("target", "_blank");
-      link.setAttribute("href", `/wiki/${encodeURIComponent(options.link)}`);
+      link.setAttribute("href", options.wiki.getPageUrl(options.link));
       link.innerText = options.name;
     } else {
       title.innerText = options.name;
     }
 
+    if (options.restriction) {
+      DomUtil.create("p", "zd-popup__restriction", this.container).innerText =
+        options.restriction;
+    }
+
+    if (options.imageUrl) {
+      const image = DomUtil.create("img", "zd-popup__image", this.container);
+      image.alt = options.name;
+      // resize and recenter once the picture's dimensions are known
+      image.addEventListener("load", () => this.update());
+      image.addEventListener("error", () => image.remove());
+      image.src = options.imageUrl;
+    }
+
     this.body = DomUtil.create("div", "zd-popup__body", this.container);
+    if (options.description) {
+      DomUtil.create("p", "", this.body).innerText = options.description;
+      this.contentState = ContentState.Loaded;
+    }
 
     function formatCoord(coord: number) {
       return `${coord < 0 ? "-" : ""}${Math.round(Math.abs(coord))
@@ -181,6 +202,9 @@ export class ZDPopup extends Popup {
         ? this.myOptions.link.split("#")
         : [];
     if (this.myOptions.infoSource === "summary") {
+      if (!linkParts[0]) {
+        return;
+      }
       const query = this.myOptions.wiki.getPageSummary(linkParts[0]);
       this.loadContentFromQuery(query);
     } else if (this.myOptions.infoSource === "section") {

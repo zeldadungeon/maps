@@ -44,6 +44,16 @@ const pages = createPages([
     },
   },
   {
+    name: "oot",
+    filename: "oot/index.html",
+    entry: "/src/oot.ts",
+    data: {
+      title: "Ocarina of Time Interactive Map",
+      description:
+        "Interactive, searchable map of Hyrule with locations, descriptions, guides, and more.",
+    },
+  },
+  {
     name: "ss",
     filename: "ss/index.html",
     entry: "/src/ss.ts",
@@ -57,6 +67,10 @@ const pages = createPages([
 
 // tslint:disable-next-line:no-default-export vite convention
 export default defineConfig(({ command, mode, ssrBuild }) => ({
+  // used to stop caches from serving marker data from an older build
+  define: {
+    "import.meta.env.BUILD_VERSION": JSON.stringify(Date.now().toString(36)),
+  },
   base: mode === "production" ? "/maps/" : "/maps-beta/",
   plugins: [
     createMpaPlugin({

@@ -41,7 +41,9 @@ export class MapLayer extends LayerGroup {
     }/icons/${layerIdEnabled}.png`;
     layerId = layerId ? `tiles/${layerId}` : "tiles";
     this.tileLayer = new TileLayer(
-      `${import.meta.env.BASE_URL}${map.directory}/${layerId}/{z}/{x}_{y}.jpg`,
+      `${import.meta.env.BASE_URL}${map.directory}/${layerId}/{z}/{x}_{y}.jpg${
+        map.tileVersion ? `?v=${map.tileVersion}` : ""
+      }`,
       {
         tileSize: tileSize,
         minZoom: 0,

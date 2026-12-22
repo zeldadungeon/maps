@@ -1,0 +1,4113 @@
+[
+  {
+    "name": "Location",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 2,
+        "markers": [
+          {
+            "coords": [
+              -393,
+              110
+            ],
+            "id": "Location001",
+            "name": "Hyrule Field",
+            "link": "Hyrule Field"
+          },
+          {
+            "coords": [
+              -2022,
+              -1196
+            ],
+            "id": "Location003",
+            "name": "Lake Hylia",
+            "link": "Lake Hylia"
+          },
+          {
+            "coords": [
+              -46,
+              -1751
+            ],
+            "id": "Location004",
+            "name": "Gerudo Valley",
+            "link": "Gerudo Valley"
+          },
+          {
+            "coords": [
+              1156,
+              -3391
+            ],
+            "id": "Location007",
+            "name": "Evil Desert Colossus",
+            "link": "Desert Colossus"
+          },
+          {
+            "coords": [
+              1126,
+              -116
+            ],
+            "id": "Location009",
+            "name": "Hyrule Castle (Child)",
+            "link": "Hyrule Castle"
+          },
+          {
+            "coords": [
+              399,
+              941
+            ],
+            "id": "Location010",
+            "name": "Kakariko Village",
+            "link": "Kakariko Village"
+          },
+          {
+            "coords": [
+              1674,
+              496
+            ],
+            "id": "Location013",
+            "name": "Goron City",
+            "link": "Goron City"
+          },
+          {
+            "coords": [
+              2086,
+              873
+            ],
+            "id": "Location014",
+            "name": "Death Mountain Crater",
+            "link": "Death Mountain Crater"
+          },
+          {
+            "coords": [
+              -249,
+              1968
+            ],
+            "id": "Location016",
+            "name": "Zora Domain",
+            "link": "Zora's Domain"
+          },
+          {
+            "coords": [
+              -1370,
+              1300
+            ],
+            "id": "Location019",
+            "name": "Lost Woods",
+            "link": "Lost Woods"
+          },
+          {
+            "coords": [
+              -1962,
+              1299
+            ],
+            "id": "Location020",
+            "name": "Kokiri Forest",
+            "link": "Kokiri Forest"
+          },
+          {
+            "coords": [
+              1356,
+              -893
+            ],
+            "id": "Location022",
+            "name": "Ganondorf's Castle (Adult)",
+            "link": "Ganon's Castle"
+          }
+        ]
+      },
+      {
+        "minZoom": 3,
+        "markers": [
+          {
+            "coords": [
+              -596,
+              -368
+            ],
+            "id": "Location002",
+            "name": "Lon Lon Ranch",
+            "link": "Lon Lon Ranch"
+          },
+          {
+            "coords": [
+              616,
+              -1789
+            ],
+            "id": "Location005",
+            "name": "Gerudo Fortress",
+            "link": "Gerudo's Fortress"
+          },
+          {
+            "coords": [
+              1457,
+              -2523
+            ],
+            "id": "Location006",
+            "name": "Mirage Desert",
+            "link": "Haunted Wasteland"
+          },
+          {
+            "coords": [
+              533,
+              -178
+            ],
+            "id": "Location008",
+            "name": "Hyrule Castle Town (Child)",
+            "link": "Market"
+          },
+          {
+            "coords": [
+              349,
+              1467
+            ],
+            "id": "Location011",
+            "name": "Graveyard",
+            "link": "Graveyard"
+          },
+          {
+            "coords": [
+              1044,
+              948
+            ],
+            "id": "Location012",
+            "name": "Death Mountain Trail",
+            "link": "Death Mountain Trail"
+          },
+          {
+            "coords": [
+              -89,
+              1129
+            ],
+            "id": "Location015",
+            "name": "Zora River",
+            "link": "Zora's River"
+          },
+          {
+            "coords": [
+              -431,
+              2744
+            ],
+            "id": "Location017",
+            "name": "Zora Fountain",
+            "link": "Zora's Fountain"
+          },
+          {
+            "coords": [
+              -502,
+              1356
+            ],
+            "id": "Location018",
+            "name": "Sacred Grove",
+            "link": "Sacred Forest Meadow"
+          },
+          {
+            "coords": [
+              442,
+              -828
+            ],
+            "id": "Location021",
+            "name": "Hyrule Castle Town (Adult)",
+            "link": "Market"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Gossip Quest",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "gossipquest.png",
+          "width": 24,
+          "height": 24
+        },
+        "markers": [
+          {
+            "coords": [
+              -2051.3,
+              1474.3
+            ],
+            "id": "GossipQuest001",
+            "name": "A Tribute to Rupees",
+            "link": "A Tribute to Rupees",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e7/Rumor-001-A-Tribute-to-Rupees.png/640px-Rumor-001-A-Tribute-to-Rupees.png"
+          },
+          {
+            "coords": [
+              -1883.5,
+              1440.1
+            ],
+            "id": "GossipQuest002",
+            "name": "Golden Warrior",
+            "link": "Golden Warrior",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/73/Rumor-002-Golden-Warrior.png/640px-Rumor-002-Golden-Warrior.png"
+          },
+          {
+            "coords": [
+              -1802.4,
+              1803.0
+            ],
+            "id": "GossipQuest003",
+            "name": "The Storyteller Watcher",
+            "link": "The Storyteller Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/28/Rumor-003-The-Storyteller-Watcher.png/640px-Rumor-003-The-Storyteller-Watcher.png"
+          },
+          {
+            "coords": [
+              -1756.6,
+              1810.5
+            ],
+            "id": "GossipQuest004",
+            "name": "The Shade Watcher",
+            "link": "The Shade Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fd/Rumor-004-The-Shade-Watcher.png/640px-Rumor-004-The-Shade-Watcher.png"
+          },
+          {
+            "coords": [
+              -1797.2,
+              1214.3
+            ],
+            "id": "GossipQuest005",
+            "name": "Moss Bench",
+            "link": "Moss Bench",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e2/Rumor-005-Moss-Bench.png/640px-Rumor-005-Moss-Bench.png"
+          },
+          {
+            "coords": [
+              -1731.2,
+              1225.1
+            ],
+            "id": "GossipQuest006",
+            "name": "The Timid Watcher",
+            "link": "The Timid Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/9f/Rumor-006-The-Timid-Watcher.png/640px-Rumor-006-The-Timid-Watcher.png"
+          },
+          {
+            "coords": [
+              -2047.3,
+              1246.7
+            ],
+            "id": "GossipQuest007",
+            "name": "A Cute, Unusual Visitor",
+            "link": "A Cute, Unusual Visitor",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/20/Rumor-007-A-Cute-Unusual-Visitor.png/640px-Rumor-007-A-Cute-Unusual-Visitor.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1314.1,
+              1421.8
+            ],
+            "id": "GossipQuest008",
+            "name": "Kids' Favorite",
+            "link": "Kids' Favorite",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b5/Rumor-008-Kids-Favorite.png/640px-Rumor-008-Kids-Favorite.png"
+          },
+          {
+            "coords": [
+              -1259.3,
+              1192.8
+            ],
+            "id": "GossipQuest009",
+            "name": "A Kid's Favorite",
+            "link": "A Kid's Favorite",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c6/Rumor-009-A-Kids-Favorite.png/640px-Rumor-009-A-Kids-Favorite.png"
+          },
+          {
+            "coords": [
+              -1466.2,
+              1189.5
+            ],
+            "id": "GossipQuest010",
+            "name": "The Lost Watcher",
+            "link": "The Lost Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/34/Rumor-010-The-Lost-Watcher.png/640px-Rumor-010-The-Lost-Watcher.png"
+          },
+          {
+            "coords": [
+              -722.7,
+              1381.1
+            ],
+            "id": "GossipQuest011",
+            "name": "The Inviting Watcher",
+            "link": "The Inviting Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/89/Rumor-011-The-Inviting-Watcher.png/640px-Rumor-011-The-Inviting-Watcher.png"
+          },
+          {
+            "coords": [
+              -673.3,
+              1390.3
+            ],
+            "id": "GossipQuest012",
+            "name": "Old Man of the Grove",
+            "link": "Old Man of the Grove",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/12/Rumor-012-Old-Man-of-the-Grove.png/640px-Rumor-012-Old-Man-of-the-Grove.png"
+          },
+          {
+            "coords": [
+              -668.2,
+              1330.6
+            ],
+            "id": "GossipQuest013",
+            "name": "The Hospitable Watcher",
+            "link": "The Hospitable Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/25/Rumor-013-The-Hospitable-Watcher.png/640px-Rumor-013-The-Hospitable-Watcher.png"
+          },
+          {
+            "coords": [
+              -415.0,
+              1331.4
+            ],
+            "id": "GossipQuest014",
+            "name": "The Sanctuary Watcher",
+            "link": "The Sanctuary Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1c/Rumor-014-The-Sanctuary-Watcher.png/640px-Rumor-014-The-Sanctuary-Watcher.png"
+          },
+          {
+            "coords": [
+              -414.4,
+              1374.3
+            ],
+            "id": "GossipQuest015",
+            "name": "The Watcher Awaiting the Sound of Footsteps",
+            "link": "The Watcher Awaiting the Sound of Footsteps",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/bb/Rumor-015-The-Watcher-Awaiting-the-Sound-of-Footsteps.png/640px-Rumor-015-The-Watcher-Awaiting-the-Sound-of-Footsteps.png"
+          },
+          {
+            "coords": [
+              -706.3,
+              385.5
+            ],
+            "id": "GossipQuest016",
+            "name": "The Sage's Perch",
+            "link": "The Sage's Perch",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/59/Rumor-016-The-Sages-Perch.png/640px-Rumor-016-The-Sages-Perch.png"
+          },
+          {
+            "coords": [
+              -66.6,
+              -80.5
+            ],
+            "id": "GossipQuest017",
+            "name": "Hyrule Royal Family's Stone Marker",
+            "link": "Hyrule Royal Family's Stone Marker",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7c/Rumor-017-Hyrule-Royal-Familys-Stone-Marker.png/640px-Rumor-017-Hyrule-Royal-Familys-Stone-Marker.png"
+          },
+          {
+            "coords": [
+              72.5,
+              273.5
+            ],
+            "id": "GossipQuest018",
+            "name": "Zora River Bridge",
+            "link": "Zora River Bridge",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/cc/Rumor-018-Zora-River-Bridge.png/640px-Rumor-018-Zora-River-Bridge.png"
+          },
+          {
+            "coords": [
+              152.7,
+              400.0
+            ],
+            "id": "GossipQuest019",
+            "name": "Someone's Cart",
+            "link": "Someone's Cart",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/dd/Rumor-019-Someones-Cart.png/640px-Rumor-019-Someones-Cart.png"
+          },
+          {
+            "coords": [
+              -895.9,
+              26.3
+            ],
+            "id": "GossipQuest020",
+            "name": "The Horse-Loving Watcher",
+            "link": "The Horse-Loving Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/af/Rumor-020-The-Horse-Loving-Watcher.png/640px-Rumor-020-The-Horse-Loving-Watcher.png"
+          },
+          {
+            "coords": [
+              -215.2,
+              -968.3
+            ],
+            "id": "GossipQuest021",
+            "name": "The Watcher Held Captive by Spiders",
+            "link": "The Watcher Held Captive by Spiders",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b0/Rumor-021-The-Watcher-Held-Captive-by-Spiders.png/640px-Rumor-021-The-Watcher-Held-Captive-by-Spiders.png"
+          },
+          {
+            "coords": [
+              -390.9,
+              490.7
+            ],
+            "id": "GossipQuest022",
+            "name": "The Gossip-Loving Watcher",
+            "link": "The Gossip-Loving Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/43/Rumor-022-The-Gossip-Loving-Watcher.png/640px-Rumor-022-The-Gossip-Loving-Watcher.png"
+          },
+          {
+            "coords": [
+              501.4,
+              -68.9
+            ],
+            "id": "GossipQuest023",
+            "name": "Fancy Sign",
+            "link": "Fancy Sign",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/81/Rumor-023-Fancy-Sign.png/640px-Rumor-023-Fancy-Sign.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              592.2,
+              -81.4
+            ],
+            "id": "GossipQuest024",
+            "name": "Mask Shop Information Board",
+            "link": "Mask Shop Information Board",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b9/Rumor-024-MaskShop-Information-Board.png/640px-Rumor-024-MaskShop-Information-Board.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              571.8,
+              -129.5
+            ],
+            "id": "GossipQuest025",
+            "name": "Rules for Target Practice",
+            "link": "Rules for Target Practice",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/58/Rumor-025-Rules-for-Target-Practice.png/640px-Rumor-025-Rules-for-Target-Practice.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              554.2,
+              -285.6
+            ],
+            "id": "GossipQuest026",
+            "name": "Overindulgent Guy",
+            "link": "Overindulgent Guy",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/90/Rumor-026-Overindulgent-Guy.png/640px-Rumor-026-Overindulgent-Guy.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              459.4,
+              -260.1
+            ],
+            "id": "GossipQuest027",
+            "name": "A Mother's House",
+            "link": "A Mother's House",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8c/Rumor-027-A-Mothers-House.png/640px-Rumor-027-A-Mothers-House.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              548.6,
+              20.8
+            ],
+            "id": "GossipQuest028",
+            "name": "The Delight-Speaking Watcher",
+            "link": "The Delight-Speaking Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e5/Rumor-028-The-Delight-Speaking-Watcher.png/640px-Rumor-028-The-Delight-Speaking-Watcher.png"
+          },
+          {
+            "coords": [
+              556.1,
+              20.9
+            ],
+            "id": "GossipQuest029",
+            "name": "The Joy-Speaking Watcher",
+            "link": "The Joy-Speaking Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/76/Rumor-029-The-Joy-Speaking-Watcher.png/640px-Rumor-029-The-Joy-Speaking-Watcher.png"
+          },
+          {
+            "coords": [
+              563.7,
+              21.0
+            ],
+            "id": "GossipQuest030",
+            "name": "The Sorrow-Speaking Watcher",
+            "link": "The Sorrow-Speaking Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/54/Rumor-030-The-Sorrow-Speaking-Watcher.png/640px-Rumor-030-The-Sorrow-Speaking-Watcher.png"
+          },
+          {
+            "coords": [
+              571.3,
+              20.4
+            ],
+            "id": "GossipQuest031",
+            "name": "The Anger-Speaking Watcher",
+            "link": "The Anger-Speaking Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0b/Rumor-031-The-Anger-Speaking-Watcher.png/640px-Rumor-031-The-Anger-Speaking-Watcher.png"
+          },
+          {
+            "coords": [
+              899.8,
+              -60.8
+            ],
+            "id": "GossipQuest032",
+            "name": "The Evaluating Watcher",
+            "link": "The Evaluating Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/94/Rumor-032-The-Evaluating-Watcher.png/640px-Rumor-032-The-Evaluating-Watcher.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              961.7,
+              -58.6
+            ],
+            "id": "GossipQuest033",
+            "name": "A Bird's Song",
+            "link": "A Bird's Song",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0e/Rumor-033-A-Birds-Song.png/640px-Rumor-033-A-Birds-Song.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1130.0,
+              -137.1
+            ],
+            "id": "GossipQuest034",
+            "name": "The Royal Garden Fountain",
+            "link": "The Royal Garden Fountain",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/ce/Rumor-034-The-Royal-Garden-Fountain.png/640px-Rumor-034-The-Royal-Garden-Fountain.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1180.3,
+              -278.5
+            ],
+            "id": "GossipQuest035",
+            "name": "The Wisteria-Trellis Watcher",
+            "link": "The Wisteria-Trellis Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7b/Rumor-035-The-Wisteria-Trellis-Watcher.png/640px-Rumor-035-The-Wisteria-Trellis-Watcher.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1221.4,
+              5.5
+            ],
+            "id": "GossipQuest036",
+            "name": "The Hidden-Stone Watcher",
+            "link": "The Hidden-Stone Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c3/Rumor-036-The-Hidden-Stone-Watcher.png/640px-Rumor-036-The-Hidden-Stone-Watcher.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -481.3,
+              -247.1
+            ],
+            "id": "GossipQuest037",
+            "name": "A Guide to the Wind",
+            "link": "A Guide to the Wind",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1f/Rumor-037-A-Guide-to-the-Wind.png/640px-Rumor-037-A-Guide-to-the-Wind.png"
+          },
+          {
+            "coords": [
+              -356.8,
+              -434.9
+            ],
+            "id": "GossipQuest038",
+            "name": "Ranch Water Tower",
+            "link": "Ranch Water Tower",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c4/Rumor-038-Ranch-Water-Tower.png/640px-Rumor-038-Ranch-Water-Tower.png"
+          },
+          {
+            "coords": [
+              -453.6,
+              -282.6
+            ],
+            "id": "GossipQuest039",
+            "name": "Malanya",
+            "link": "Malanya (Gossip Quest)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/93/Rumor-039-Malanya.png/640px-Rumor-039-Malanya.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -472.9,
+              -299.3
+            ],
+            "id": "GossipQuest040",
+            "name": "A Girl's Memories",
+            "link": "A Girl's Memories",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/96/Rumor-040-A-Girls-Memories.png/640px-Rumor-040-A-Girls-Memories.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              373.7,
+              726.6
+            ],
+            "id": "GossipQuest041",
+            "name": "Spirit of Hospitality",
+            "link": "Spirit of Hospitality",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3c/Rumor-041-Spirit-of-Hospitality.png/640px-Rumor-041-Spirit-of-Hospitality.png"
+          },
+          {
+            "coords": [
+              492.0,
+              833.8
+            ],
+            "id": "GossipQuest042",
+            "name": "The Carpenter's Best Friend",
+            "link": "The Carpenter's Best Friend",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Rumor-042-The-Carpenters-Best-Friend.png/640px-Rumor-042-The-Carpenters-Best-Friend.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              531.9,
+              867.4
+            ],
+            "id": "GossipQuest043",
+            "name": "An Unnamed Master",
+            "link": "An Unnamed Master",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e6/Rumor-043-An-Unnamed-Master.png/640px-Rumor-043-An-Unnamed-Master.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              487.1,
+              923.6
+            ],
+            "id": "GossipQuest044",
+            "name": "A Witness of the Sheikah",
+            "link": "A Witness of the Sheikah",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7a/Rumor-044-A-Witness-of-the-Sheikah.png/640px-Rumor-044-A-Witness-of-the-Sheikah.png"
+          },
+          {
+            "coords": [
+              458.6,
+              906.0
+            ],
+            "id": "GossipQuest045",
+            "name": "Weather-Vane Bird",
+            "link": "Weather-Vane Bird",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0f/Rumor-045-Weather-Vane-Bird.png/640px-Rumor-045-Weather-Vane-Bird.png"
+          },
+          {
+            "coords": [
+              360.3,
+              980.0
+            ],
+            "id": "GossipQuest046",
+            "name": "Cursed Mansion",
+            "link": "Cursed Mansion",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f3/Rumor-046-Cursed-Mansion.png/640px-Rumor-046-Cursed-Mansion.png"
+          },
+          {
+            "coords": [
+              345.8,
+              1012.4
+            ],
+            "id": "GossipQuest047",
+            "name": "The Bee Watcher",
+            "link": "The Bee Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e0/Rumor-047-The-Bee-Watcher.png/640px-Rumor-047-The-Bee-Watcher.png"
+          },
+          {
+            "coords": [
+              513.2,
+              990.9
+            ],
+            "id": "GossipQuest048",
+            "name": "The Reclusive Watcher",
+            "link": "The Reclusive Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/86/Rumor-048-The-Reclusive-Watcher.png/640px-Rumor-048-The-Reclusive-Watcher.png"
+          },
+          {
+            "coords": [
+              290.5,
+              1371.2
+            ],
+            "id": "GossipQuest049",
+            "name": "Gravekeeper's Diary",
+            "link": "Gravekeeper's Diary (Gossip Quest)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/df/Rumor-049-Gravekeepers-Diary.png/640px-Rumor-049-Gravekeepers-Diary.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              344.6,
+              1571.3
+            ],
+            "id": "GossipQuest050",
+            "name": "The Grave Where Flat the Younger Rests",
+            "link": "The Grave Where Flat the Younger Rests",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a3/Rumor-050-The-Grave-Where-Flat-the-Younger-Rests.png/640px-Rumor-050-The-Grave-Where-Flat-the-Younger-Rests.png"
+          },
+          {
+            "coords": [
+              377.2,
+              1661.8
+            ],
+            "id": "GossipQuest051",
+            "name": "The Shadow Watcher",
+            "link": "The Shadow Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/5e/Rumor-051-The-Shadow-Watcher.png/640px-Rumor-051-The-Shadow-Watcher.png"
+          },
+          {
+            "coords": [
+              406.6,
+              1412.4
+            ],
+            "id": "GossipQuest052",
+            "name": "Gravekeeper's Resting Place",
+            "link": "Gravekeeper's Resting Place",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/66/Rumor-052-Gravekeepers-Resting-Place.png/640px-Rumor-052-Gravekeepers-Resting-Place.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              300.2,
+              1381.6
+            ],
+            "id": "GossipQuest053",
+            "name": "Former Gravekeeper's Diary",
+            "link": "Former Gravekeeper's Diary",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a7/Rumor-053-Former-Gravekeepers-Diary.png/640px-Rumor-053-Former-Gravekeepers-Diary.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1509.3,
+              505.9
+            ],
+            "id": "GossipQuest054",
+            "name": "Warm Welcome to Goron City",
+            "link": "Warm Welcome to Goron City",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/de/Rumor-054-Warm-Welcome-to-Goron-City.png/640px-Rumor-054-Warm-Welcome-to-Goron-City.png"
+          },
+          {
+            "coords": [
+              1668.0,
+              696.8
+            ],
+            "id": "GossipQuest055",
+            "name": "The Blacksmith Watcher",
+            "link": "The Blacksmith Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/10/Rumor-055-The-Blacksmith-Watcher.png/640px-Rumor-055-The-Blacksmith-Watcher.png"
+          },
+          {
+            "coords": [
+              1705.9,
+              494.9
+            ],
+            "id": "GossipQuest056",
+            "name": "Ruby Pedestal",
+            "link": "Ruby Pedestal",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Rumor-056-Ruby-Pedestal.png/640px-Rumor-056-Ruby-Pedestal.png"
+          },
+          {
+            "coords": [
+              1725.0,
+              494.9
+            ],
+            "id": "GossipQuest057",
+            "name": "Dancing Vessel",
+            "link": "Dancing Vessel",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b8/Rumor-057-Dancing-Vessel.png/640px-Rumor-057-Dancing-Vessel.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1747.4,
+              187.3
+            ],
+            "id": "GossipQuest058",
+            "name": "The Goron Watcher",
+            "link": "The Goron Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/75/Rumor-058-The-Goron-Watcher.png/640px-Rumor-058-The-Goron-Watcher.png"
+          },
+          {
+            "coords": [
+              3190.0,
+              885.7
+            ],
+            "id": "GossipQuest059",
+            "name": "The Meal Watcher",
+            "link": "The Meal Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1d/Rumor-059-The-Meal-Watcher.png/640px-Rumor-059-The-Meal-Watcher.png"
+          },
+          {
+            "coords": [
+              1086.7,
+              1013.5
+            ],
+            "id": "GossipQuest060",
+            "name": "The Cow-Protecting Watcher",
+            "link": "The Cow-Protecting Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ed/Rumor-060-The-Cow-Protecting-Watcher.png/640px-Rumor-060-The-Cow-Protecting-Watcher.png"
+          },
+          {
+            "coords": [
+              1461.7,
+              1053.9
+            ],
+            "id": "GossipQuest061",
+            "name": "The Throat of the Fire Dragon",
+            "link": "The Throat of the Fire Dragon",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/57/Rumor-061-The-Throat-of-the-Fire-Dragon.png/640px-Rumor-061-The-Throat-of-the-Fire-Dragon.png"
+          },
+          {
+            "coords": [
+              1526.9,
+              1092.9
+            ],
+            "id": "GossipQuest062",
+            "name": "The Mountain-Climbing Watcher",
+            "link": "The Mountain-Climbing Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7c/Rumor-062-The-Mountain-Climbing-Watcher.png/640px-Rumor-062-The-Mountain-Climbing-Watcher.png"
+          },
+          {
+            "coords": [
+              1874.4,
+              814.1
+            ],
+            "id": "GossipQuest063",
+            "name": "The Rock-Spring Watcher",
+            "link": "The Rock-Spring Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8b/Rumor-063-The-Rock-Spring-Watcher.png/640px-Rumor-063-The-Rock-Spring-Watcher.png"
+          },
+          {
+            "coords": [
+              1962.1,
+              1163.5
+            ],
+            "id": "GossipQuest064",
+            "name": "The Flame Watcher",
+            "link": "The Flame Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e8/Rumor-064-The-Flame-Watcher.png/640px-Rumor-064-The-Flame-Watcher.png"
+          },
+          {
+            "coords": [
+              102.5,
+              1203.1
+            ],
+            "id": "GossipQuest065",
+            "name": "Frog Stage",
+            "link": "Frog Stage",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/47/Rumor-065-Frog-Stage.png/640px-Rumor-065-Frog-Stage.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              7.8,
+              1210.7
+            ],
+            "id": "GossipQuest066",
+            "name": "The Clear-Stream Watcher",
+            "link": "The Clear-Stream Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/ff/Rumor-066-The-Clear-Stream-Watcher.png/640px-Rumor-066-The-Clear-Stream-Watcher.png"
+          },
+          {
+            "coords": [
+              -185.2,
+              1095.4
+            ],
+            "id": "GossipQuest067",
+            "name": "The Grotto Watcher",
+            "link": "The Grotto Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b6/Rumor-067-The-Grotto-Watcher.png/640px-Rumor-067-The-Grotto-Watcher.png"
+          },
+          {
+            "coords": [
+              14.0,
+              1644.0
+            ],
+            "id": "GossipQuest068",
+            "name": "The Waterfall Watcher",
+            "link": "The Waterfall Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/Rumor-068-The-Waterfall-Watcher.png/640px-Rumor-068-The-Waterfall-Watcher.png"
+          },
+          {
+            "coords": [
+              -56.0,
+              840.1
+            ],
+            "id": "GossipQuest069",
+            "name": "The Reverberating Watcher",
+            "link": "The Reverberating Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/69/Rumor-069-The-Reverberating-Watcher.png/640px-Rumor-069-The-Reverberating-Watcher.png"
+          },
+          {
+            "coords": [
+              -297.8,
+              1753.0
+            ],
+            "id": "GossipQuest070",
+            "name": "Before a Deity",
+            "link": "Before a Deity",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ea/Rumor-070-Before-a-Deity.png/640px-Rumor-070-Before-a-Deity.png"
+          },
+          {
+            "coords": [
+              -306.7,
+              1718.9
+            ],
+            "id": "GossipQuest071",
+            "name": "Lucky Zora Fish",
+            "link": "Lucky Zora Fish",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0f/Rumor-071-Lucky-Zora-Fish.png/640px-Rumor-071-Lucky-Zora-Fish.png"
+          },
+          {
+            "coords": [
+              -367.4,
+              1869.5
+            ],
+            "id": "GossipQuest072",
+            "name": "Mocking Fishy Shadows",
+            "link": "Mocking Fishy Shadows",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fb/Rumor-072-Mocking-Fishy-Shadows.png/640px-Rumor-072-Mocking-Fishy-Shadows.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -259.7,
+              2129.1
+            ],
+            "id": "GossipQuest073",
+            "name": "The History Watcher",
+            "link": "The History Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/44/Rumor-073-The-History-Watcher.png/640px-Rumor-073-The-History-Watcher.png"
+          },
+          {
+            "coords": [
+              -326.3,
+              2197.5
+            ],
+            "id": "GossipQuest074",
+            "name": "Guardian of Water",
+            "link": "Guardian of Water",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2a/Rumor-074-Guardian-of-Water.png/640px-Rumor-074-Guardian-of-Water.png"
+          },
+          {
+            "coords": [
+              -195.2,
+              2667.8
+            ],
+            "id": "GossipQuest075",
+            "name": "The Fountain Watcher",
+            "link": "The Fountain Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0d/Rumor-075-The-Fountain-Watcher.png/640px-Rumor-075-The-Fountain-Watcher.png"
+          },
+          {
+            "coords": [
+              -609.0,
+              2871.9
+            ],
+            "id": "GossipQuest076",
+            "name": "The Great Fairy Watcher",
+            "link": "The Great Fairy Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1e/Rumor-076-The-Great-Fairy-Watcher.png/640px-Rumor-076-The-Great-Fairy-Watcher.png"
+          },
+          {
+            "coords": [
+              -507.7,
+              2646.0
+            ],
+            "id": "GossipQuest077",
+            "name": "The Gate of Silence",
+            "link": "The Gate of Silence",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1f/Rumor-077-The-Gate-of-Silence.png/640px-Rumor-077-The-Gate-of-Silence.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1703.4,
+              -563.2
+            ],
+            "id": "GossipQuest078",
+            "name": "Ferryboat",
+            "link": "Ferryboat",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/89/Rumor-078-Ferryboat.png/640px-Rumor-078-Ferryboat.png"
+          },
+          {
+            "coords": [
+              -1705.6,
+              -552.8
+            ],
+            "id": "GossipQuest079",
+            "name": "A Big Bite!",
+            "link": "A Big Bite!",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f6/Rumor-079-A-Big-Bite.png/640px-Rumor-079-A-Big-Bite.png"
+          },
+          {
+            "coords": [
+              -1710.1,
+              -371.6
+            ],
+            "id": "GossipQuest080",
+            "name": "The Fish Guardians",
+            "link": "The Fish Guardians",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f5/Rumor-080-The-Fish-Guardians.png/640px-Rumor-080-The-Fish-Guardians.png"
+          },
+          {
+            "coords": [
+              -1401.2,
+              -898.3
+            ],
+            "id": "GossipQuest081",
+            "name": "The Thing in the Tank",
+            "link": "The Thing in the Tank",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/80/Rumor-081-The-Thing-in-the-Tank.png/640px-Rumor-081-The-Thing-in-the-Tank.png"
+          },
+          {
+            "coords": [
+              -1374.3,
+              -930.6
+            ],
+            "id": "GossipQuest082",
+            "name": "Beware of Wild Creatures!",
+            "link": "Beware of Wild Creatures!",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a8/Rumor-082-Beware-of-Wild-Creatures.png/640px-Rumor-082-Beware-of-Wild-Creatures.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1388.8,
+              -930.6
+            ],
+            "id": "GossipQuest083",
+            "name": "Weather Vane atop the Tower",
+            "link": "Weather Vane atop the Tower",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/Rumor-083-Weather-Vane-atop-the-Tower.png/640px-Rumor-083-Weather-Vane-atop-the-Tower.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1892.1,
+              -994.6
+            ],
+            "id": "GossipQuest084",
+            "name": "The Ripple Watcher",
+            "link": "The Ripple Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/69/Rumor-084-The-Ripple-Watcher.png/640px-Rumor-084-The-Ripple-Watcher.png"
+          },
+          {
+            "coords": [
+              -2177.5,
+              -1216.7
+            ],
+            "id": "GossipQuest085",
+            "name": "The Aloof Watcher",
+            "link": "The Aloof Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4b/Rumor-085-The-Aloof-Watcher.png/640px-Rumor-085-The-Aloof-Watcher.png"
+          },
+          {
+            "coords": [
+              -1782.3,
+              -1697.7
+            ],
+            "id": "GossipQuest086",
+            "name": "The Lake Watcher",
+            "link": "The Lake Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/61/Rumor-086-The-Lake-Watcher.png/640px-Rumor-086-The-Lake-Watcher.png"
+          },
+          {
+            "coords": [
+              4.4,
+              -1660.6
+            ],
+            "id": "GossipQuest087",
+            "name": "Li'l Miss Moo in the Valley",
+            "link": "Li'l Miss Moo in the Valley",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f3/Rumor-087-Lil-Miss-Moo-in-the-Valley.png/640px-Rumor-087-Lil-Miss-Moo-in-the-Valley.png",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              209.1,
+              -1707.1
+            ],
+            "id": "GossipQuest088",
+            "name": "The Valley-Crossing Watcher",
+            "link": "The Valley-Crossing Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0a/Rumor-088-The-Valley-Crossing-Watcher.png/640px-Rumor-088-The-Valley-Crossing-Watcher.png"
+          },
+          {
+            "coords": [
+              28.8,
+              -1798.0
+            ],
+            "id": "GossipQuest089",
+            "name": "A Meal for Carpenters",
+            "link": "A Meal for Carpenters",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1e/Rumor-089-A-Meal-for-Carpenters.png/640px-Rumor-089-A-Meal-for-Carpenters.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              664.4,
+              -1797.9
+            ],
+            "id": "GossipQuest090",
+            "name": "Today's Cooking Duty",
+            "link": "Today's Cooking Duty",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d3/Rumor-090-Todays-Cooking-Duty.png/640px-Rumor-090-Todays-Cooking-Duty.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              837.7,
+              -1849.8
+            ],
+            "id": "GossipQuest091",
+            "name": "Throne of Schemes",
+            "link": "Throne of Schemes",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/15/Rumor-091-Throne-of-Schemes.png/640px-Rumor-091-Throne-of-Schemes.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              833.9,
+              -1931.5
+            ],
+            "id": "GossipQuest092",
+            "name": "Merciless Iron Door",
+            "link": "Merciless Iron Door",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/11/Rumor-092-Merciless-Iron-Door.png/640px-Rumor-092-Merciless-Iron-Door.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              447.8,
+              -1781.5
+            ],
+            "id": "GossipQuest093",
+            "name": "Veterans' Allies",
+            "link": "Veterans' Allies",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8f/Rumor-093-Veterans-Allies.png/640px-Rumor-093-Veterans-Allies.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              422.4,
+              -1805.8
+            ],
+            "id": "GossipQuest094",
+            "name": "Li'l Miss Moo at the Fortress",
+            "link": "Li'l Miss Moo at the Fortress",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/5f/Rumor-094-Lil-Miss-Moo-at-the-Fortress.png/640px-Rumor-094-Lil-Miss-Moo-at-the-Fortress.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -448.5,
+              -3176.3
+            ],
+            "id": "GossipQuest095",
+            "name": "A Gauging Gaze",
+            "link": "A Gauging Gaze",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8b/Rumor-095-A-Gauging-Gaze.png/640px-Rumor-095-A-Gauging-Gaze.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1302.0,
+              -2489.7
+            ],
+            "id": "GossipQuest096",
+            "name": "Sand Tower Altar",
+            "link": "Sand Tower Altar",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f3/Rumor-096-Sand-Tower-Altar.png/640px-Rumor-096-Sand-Tower-Altar.png"
+          },
+          {
+            "coords": [
+              928.5,
+              -2439.8
+            ],
+            "id": "GossipQuest097",
+            "name": "A Shop Not on the Map",
+            "link": "A Shop Not on the Map",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Rumor-097-A-Shop-Not-on-the-Map.png/640px-Rumor-097-A-Shop-Not-on-the-Map.png",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              898.8,
+              -3321.7
+            ],
+            "id": "GossipQuest098",
+            "name": "A Drop of Blessing",
+            "link": "A Drop of Blessing",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4f/Rumor-098-A-Drop-of-Blessing.png/640px-Rumor-098-A-Drop-of-Blessing.png"
+          },
+          {
+            "coords": [
+              949.1,
+              -3685.6
+            ],
+            "id": "GossipQuest099",
+            "name": "The Heat-Haze Watcher",
+            "link": "The Heat-Haze Watcher",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b2/Rumor-099-The-Heat-Haze-Watcher.png/640px-Rumor-099-The-Heat-Haze-Watcher.png"
+          },
+          {
+            "coords": [
+              826.8,
+              -868.9
+            ],
+            "id": "GossipQuest100",
+            "name": "Witness to War",
+            "link": "Witness to War",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/86/Rumor-100-Witness-to-War.png/640px-Rumor-100-Witness-to-War.png",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Heart Pieces",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "pieceofheart.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": [
+          {
+            "coords": [
+              462.7,
+              961.6
+            ],
+            "id": "PieceofHeart001",
+            "name": "Heart Piece #1: Man on a Roof",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_01:_Kakariko_Village_-_Man_on_a_Roof",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ec/OoTNS2-Heart-Piece-01-2.jpg/640px-OoTNS2-Heart-Piece-01-2.jpg",
+            "description": "Location: Kakariko Village\n1. Grab a Cucco and jump from the Windmill over the gate.\n2. Grab another Cucco and glide over to the purple roof.\n3. Speak to the man to get the Piece of Heart."
+          },
+          {
+            "coords": [
+              288.5,
+              1500.5
+            ],
+            "id": "PieceofHeart002",
+            "name": "Heart Piece #2: Under the Gravestone",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_02:_Graveyard_-_Under_the_Gravestone",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0c/OoTNS2-Heart-Piece-02-2.jpg/640px-OoTNS2-Heart-Piece-02-2.jpg",
+            "description": "Location: Graveyard\n1. Pull the gravestone in the back-right part of the graveyard.\n2. Drop down the hole.\n3. Open the chest to get the Piece of Heart."
+          },
+          {
+            "coords": [
+              360.3,
+              1420.2
+            ],
+            "id": "PieceofHeart003",
+            "name": "Heart Piece #3: Grave-Digging Tour",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_03:_Graveyard_-_Grave-Digging_Tour",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b8/OoTNS2-Heart-Piece-03-2.jpg/640px-OoTNS2-Heart-Piece-03-2.jpg",
+            "description": "Location: Graveyard\n1. At nighttime, speak with Dampé to play the Heart-Pounding Grave-Digging Tour.\n2. Pay 10 Rupees to get Dampé to dig a hole.\n3. Dig up a Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -645.7,
+              -618.7
+            ],
+            "id": "PieceofHeart004",
+            "name": "Heart Piece #4: Storage Shed",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_04:_Lon_Lon_Ranch_-_Storage_Shed",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/89/OoTNS2-Heart-Piece-04-2.jpg/640px-OoTNS2-Heart-Piece-04-2.jpg",
+            "description": "Location: Lon Lon Ranch\n1. Push the blocks in the storage shed.\n2. Crawl through the small hole.\n3. Collect the Piece of Heart."
+          },
+          {
+            "coords": [
+              -220.3,
+              -1660.5
+            ],
+            "id": "PieceofHeart005",
+            "name": "Heart Piece #5: Fly with a Cucco",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_05:_Gerudo_Valley_-_Fly_with_a_Cucco",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/88/OoTNS2-Heart-Piece-05-2.jpg/640px-OoTNS2-Heart-Piece-05-2.jpg",
+            "description": "Location: Gerudo Valley\n1. Grab a Cucco.\n2. Glide over to the chest."
+          },
+          {
+            "coords": [
+              313.3,
+              -1611.3
+            ],
+            "id": "PieceofHeart006",
+            "name": "Heart Piece #6: Behind the Waterfall",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_06:_Gerudo_Valley_-_Behind_the_Waterfall",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0d/OoTNS2-Heart-Piece-06-2.jpg/640px-OoTNS2-Heart-Piece-06-2.jpg",
+            "description": "Location: Gerudo Valley\n1. Run towards the waterfall.\n2. Climb up the steps behind the waterfall.\n3. Collect the Piece of Heart."
+          },
+          {
+            "coords": [
+              -1755.4,
+              -516.8
+            ],
+            "id": "PieceofHeart007",
+            "name": "Heart Piece #7: Fishing Pond",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_07:_Lake_Hylia_-_Fishing_Pond",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/75/OoTNS2-Heart-Piece-07-2.jpg/640px-OoTNS2-Heart-Piece-07-2.jpg",
+            "description": "Location: Lake Hylia Fishing Pond\n1. Toss the lure into the pond.\n2. Once a Hyrule Bass bites, pull in the direction it is swimming.\n3. Catch a fish that is at least 50cm long.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1315.0,
+              1414.3
+            ],
+            "id": "PieceofHeart008",
+            "name": "Heart Piece #8: Play Simon",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_08:_Lost_Woods_-_Play_Simon",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/91/OoTNS2-Heart-Piece-08-2.jpg/640px-OoTNS2-Heart-Piece-08-2.jpg",
+            "description": "Location: Lost Woods\n1. Enter the Lost Woods and take a right to find two Skull Kids.\n2. Stand on the stump and pull out the Fairy Ocarina.\n3. Repeat the notes they play to get the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1275.2,
+              1208.0
+            ],
+            "id": "PieceofHeart009",
+            "name": "Heart Piece #9: Saria's Song",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_09:_Lost_Woods_-_Saria's_Song",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a3/OoTNS2-Heart-Piece-09-2.jpg/640px-OoTNS2-Heart-Piece-09-2.jpg",
+            "description": "Location: Lost Woods\n1. Enter the Lost Woods and take a left to find a Skull Kid.\n2. Pull out the Fairy Ocarina.\n3. Play Saria's Song to earn the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              445.8,
+              -94.6
+            ],
+            "id": "PieceofHeart010",
+            "name": "Heart Piece #10: Little Richard",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_10:_Hyrule_Castle_Town_-_Little_Richard",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b0/OoTNS2-Heart-Piece-10-2.jpg/640px-OoTNS2-Heart-Piece-10-2.jpg",
+            "description": "Location: Hyrule Castle Town (Night)\n1. Speak with Mamamu Yan to find that Richard has gone missing.\n2. Richard is usually near the back alley at the northwest part of town.\n3. Bring Richard back to Mamamu Yan to get the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1732.6,
+              494.3
+            ],
+            "id": "PieceofHeart011",
+            "name": "Heart Piece #11: Goron Vase",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_11:_Goron_City_-_Goron_Vase",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/02/OoTNS2-Heart-Piece-11-2.jpg/640px-OoTNS2-Heart-Piece-11-2.jpg",
+            "description": "Location: Goron City\n1. Light the torches with a lit Deku Stick.\n2. The Goron Vase will begin to spin.\n3. Toss a Bomb Flower into the spinning vase.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1992.6,
+              788.0
+            ],
+            "id": "PieceofHeart012",
+            "name": "Heart Piece #12: Business Scrub",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_12:_Death_Mountain_Crater_-_Business_Scrub",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c6/OoTNS2-Heart-Piece-12-2.jpg/640px-OoTNS2-Heart-Piece-12-2.jpg",
+            "description": "Location: Death Mountain Crater\n1. Drop down below.\n2. Defeat the Business Scrub.\n3. Purchase the Piece of Heart for 100 Rupees.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              2006.1,
+              914.7
+            ],
+            "id": "PieceofHeart013",
+            "name": "Heart Piece #13: Climb Down",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_13:_Death_Mountain_Crater_-_Climb_Down",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3e/OoTNS2-Heart-Piece-13-2.jpg/640px-OoTNS2-Heart-Piece-13-2.jpg",
+            "description": "Location: Death Mountain Crater\n1. Walk to the center of the crater.\n2. Climb or fall down the grating.\n3. Collect the Piece of Heart."
+          },
+          {
+            "coords": [
+              199.7,
+              938.2
+            ],
+            "id": "PieceofHeart014",
+            "name": "Heart Piece #14: Owl Ride",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_14:_Kakariko_Village_-_Owl_Ride",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e5/OoTNS2-Heart-Piece-14-2.jpg/640px-OoTNS2-Heart-Piece-14-2.jpg",
+            "description": "Location: Kakariko Village\n1. Speak with Kaepora Gaebora at the top of the Death Mountain Trail.\n2. Ride Kaepora Gaebora back down to Kakariko Village.\n3. Jump down to the south to get the Piece of Heart."
+          },
+          {
+            "coords": [
+              507.7,
+              -179.4
+            ],
+            "id": "PieceofHeart015",
+            "name": "Heart Piece #15: Bombchu Bowling",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_15:_Hyrule_Castle_Town_-_Bombchu_Bowling",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e8/OoTNS2-Heart-Piece-15-2.jpg/640px-OoTNS2-Heart-Piece-15-2.jpg",
+            "description": "Location: Hyrule Castle Town\n1. Play at the Bombchu Bowling Alley after completing Dodongo Cavern.\n2. Win once to get 10 Bombchus.\n3. Win again to get an upgraded Bomb Bag.\n4. Win a third time to get a Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              124.6,
+              1566.9
+            ],
+            "id": "PieceofHeart016",
+            "name": "Heart Piece #16: Cucco Ride",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_16:_Zora_River_-_Cucco_Ride",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/21/OoTNS2-Heart-Piece-16-2.jpg/640px-OoTNS2-Heart-Piece-16-2.jpg",
+            "description": "Location: Zora River\n1. Grab the Cucco behind the gate near the Bean Seller.\n2. Carry the Cucco to the end of Zora River.\n3. Glide over to the Piece of Heart."
+          },
+          {
+            "coords": [
+              14.3,
+              1152.7
+            ],
+            "id": "PieceofHeart017",
+            "name": "Heart Piece #17: Two Cuccos",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_17:_Zora_River_-_Two_Cuccos",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/04/OoTNS2-Heart-Piece-17-2.jpg/640px-OoTNS2-Heart-Piece-17-2.jpg",
+            "description": "Location: Zora River\n1. Use the Cucco to reach the ledge at the south part of the river.\n2. Drop into the Secret Grotto and get a second Cucco.\n3. Glide to the pillar in the center of Zora River."
+          },
+          {
+            "coords": [
+              -210.4,
+              1963.3
+            ],
+            "id": "PieceofHeart018",
+            "name": "Heart Piece #18: Light Torches",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_18:_Zora_Domain_-_Light_Torches",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/64/OoTNS2-Heart-Piece-18-2.jpg/640px-OoTNS2-Heart-Piece-18-2.jpg",
+            "description": "Location: Zora Domain\n1. Light a Deku Stick on fire.\n2. Light the various torches.\n3. Get the Piece of Heart behind the waterfall.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              420.9,
+              1075.8
+            ],
+            "id": "PieceofHeart019",
+            "name": "Heart Piece #19: Windmill",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_19:_Kakariko_Village_-_Windmill",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/82/OoTNS2-Heart-Piece-19-2.jpg/640px-OoTNS2-Heart-Piece-19-2.jpg",
+            "description": "Location: Windmill Hut\n1. Aim at the target after getting the Hookshot.\n2. You'll appear within the Windmill.\n3. Carefully jump over to the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              414.2,
+              1412.5
+            ],
+            "id": "PieceofHeart020",
+            "name": "Heart Piece #20: Dampé's Tomb",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_20:_Graveyard_-_Dampé's_Tomb",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f0/OoTNS2-Heart-Piece-20-2.jpg/640px-OoTNS2-Heart-Piece-20-2.jpg",
+            "description": "Location: Graveyard\n1. Enter the Tomb of Gravekeeper Dampé once again.\n2. Race him through the maze.\n3. Complete it within 1 minute.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              322.0,
+              992.2
+            ],
+            "id": "PieceofHeart021",
+            "name": "Heart Piece #21: Gold Skulltulas",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_21:_Kakariko_Village_-_Gold_Skulltulas",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/79/OoTNS2-Heart-Piece-21-2.jpg/640px-OoTNS2-Heart-Piece-21-2.jpg",
+            "description": "Location: Kakariko Village (House of Skulltula)\n1. Collect 50 Skulltulas and return to the House of Skulltula.\n2. Speak with the Cursed Rich Man.\n3. You'll get a Piece of Heart for restoring his final son."
+          },
+          {
+            "coords": [
+              401.4,
+              1368.6
+            ],
+            "id": "PieceofHeart022",
+            "name": "Heart Piece #22: Magic Bean Leaf",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_22:_Graveyard_-_Magic_Bean_Leaf",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a9/OoTNS2-Heart-Piece-22-2.jpg/640px-OoTNS2-Heart-Piece-22-2.jpg",
+            "description": "Location: Graveyard\n1. Plant a Magic Bean in the Fresh Soil as a child.\n2. Return and use the leaf to ride up.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1154.0,
+              911.5
+            ],
+            "id": "PieceofHeart023",
+            "name": "Heart Piece #23: Magic Bean Leaf",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_23:_Death_Mountain_Trail_-_Magic_Bean_Leaf",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/19/OoTNS2-Heart-Piece-23-2.jpg/640px-OoTNS2-Heart-Piece-23-2.jpg",
+            "description": "Location: Death Mountain Trail\n1. Plant a Magic Bean just outside Dodongo Cavern.\n2. Ride the leaf up to the higher ledge.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              147.7,
+              26.6
+            ],
+            "id": "PieceofHeart024",
+            "name": "Heart Piece #24: Fairy Thought Business Scrub",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_24:_Hyrule_Field_-_Fairy_Thought_Business_Scrub",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4a/OoTNS2-Heart-Piece-24-2.jpg/640px-OoTNS2-Heart-Piece-24-2.jpg",
+            "description": "Location: Hyrule Field\n1. Read the Fairy Thought as an adult.\n2. Return as a child and blow up the grotto entrance.\n3. Purchase the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -216.0,
+              -813.2
+            ],
+            "id": "PieceofHeart025",
+            "name": "Heart Piece #25: Fairy Thought Treasure Chest",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_25:_Hyrule_Field_-_Fairy_Thought_Treasure_Chest",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a2/OoTNS2-Heart-Piece-25-2.jpg/640px-OoTNS2-Heart-Piece-25-2.jpg",
+            "description": "Location: Hyrule Field\n1. Read the Fairy Thought as an adult.\n2. Return to the area as a child.\n3. Open the chest for the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              110.1,
+              1202.9
+            ],
+            "id": "PieceofHeart026",
+            "name": "Heart Piece #26: Frog Song of Storms",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_26:_Zora_River_-_Frog_Song_of_Storms",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c4/OoTNS2-Heart-Piece-26-2.jpg/640px-OoTNS2-Heart-Piece-26-2.jpg",
+            "description": "Location: Zora River\n1. Walk over to the frog in Zora River.\n2. Play the Song of Storms.\n3. The frogs will give Link a Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              105.1,
+              1196.0
+            ],
+            "id": "PieceofHeart027",
+            "name": "Heart Piece #27: Frog Ocarina Songs",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_27:_Zora_River_-_Frog_Ocarina_Songs",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3b/OoTNS2-Heart-Piece-27-2.jpg/640px-OoTNS2-Heart-Piece-27-2.jpg",
+            "description": "Location: Zora River\n1. Play the songs to get the frogs to grow.\n2. Then play the correct note based on which frog the insect is above.\n3. Do it fast enough to win the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1390.6,
+              -923.2
+            ],
+            "id": "PieceofHeart028",
+            "name": "Heart Piece #28: Magic Bean Leaf",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_28:_Lake_Hylia_-_Magic_Bean_Leaf",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8d/OoTNS2-Heart-Piece-28-2.jpg/640px-OoTNS2-Heart-Piece-28-2.jpg",
+            "description": "Location: Lake Hylia\n1. Ride the Magic Bean Leaf.\n2. Climb up to the top of the building.\n3. Grab the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1353.7,
+              -903.2
+            ],
+            "id": "PieceofHeart029",
+            "name": "Heart Piece #29: Gold Scale Dive",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_29:_Lake_Hylia_-_Gold_Scale_Dive",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2a/OoTNS2-Heart-Piece-29-2.jpg/640px-OoTNS2-Heart-Piece-29-2.jpg",
+            "description": "Location: Lake Hylia\n1. Enter the Lakeside Laboratory.\n2. Dive to the bottom of the water.\n3. Speak with the Lake Scientist.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              2151.8,
+              813.1
+            ],
+            "id": "PieceofHeart030",
+            "name": "Heart Piece #30: Magic Bean Leaf",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_30:_Death_Mountain_Crater_-_Magic_Bean_Leaf",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/14/OoTNS2-Heart-Piece-30-2.jpg/640px-OoTNS2-Heart-Piece-30-2.jpg",
+            "description": "Location: Death Mountain Crater\n1. Plant a Magic Bean in the Fresh Soil.\n2. Ride the Magic Bean Leaf.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -281.9,
+              2961.8
+            ],
+            "id": "PieceofHeart031",
+            "name": "Heart Piece #31: Ice Blocks",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_31:_Zora_Fountain_-_Ice_Blocks",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/14/OoTNS2-Heart-Piece-31-2.jpg/640px-OoTNS2-Heart-Piece-31-2.jpg",
+            "description": "Location: Zora Fountain\n1. There is a series of ice blocks to the east.\n2. Jump across the ice blocks.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -317.2,
+              2836.2
+            ],
+            "id": "PieceofHeart032",
+            "name": "Heart Piece #32: Bottom of the Lake",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_32:_Zora_Fountain_-_Bottom_of_the_Lake",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ed/OoTNS2-Heart-Piece-32-2.jpg/640px-OoTNS2-Heart-Piece-32-2.jpg",
+            "description": "Location: Zora Fountain\n1. Put on the Iron Boots.\n2. Sink to the bottom of the lake.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              491.3,
+              -298.8
+            ],
+            "id": "PieceofHeart033",
+            "name": "Heart Piece #33: Treasure-Chest Shop",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_33:_Hyrule_Castle_Town_-_Treasure-Chest_Shop",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fd/OoTNS2-Heart-Piece-33-2.jpg/640px-OoTNS2-Heart-Piece-33-2.jpg",
+            "description": "Location: Hyrule Castle Town\n1. Enter the Treasure-Chest Shop.\n2. Use the Lenses of Truth to see what is in the chests.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              794.5,
+              -1875.7
+            ],
+            "id": "PieceofHeart034",
+            "name": "Heart Piece #34: Treasure Chest",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_34:_Gerudo_Fortress_-_Treasure_Chest",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3f/OoTNS2-Heart-Piece-34-2.jpg/640px-OoTNS2-Heart-Piece-34-2.jpg",
+            "description": "Location: Gerudo Fortress\n1. Jump from the jail cell.\n2. Climb up the tall ladder.\n3. Hookshot over to the treasure chest.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              461.1,
+              -1770.9
+            ],
+            "id": "PieceofHeart035",
+            "name": "Heart Piece #35: Horseback Riding",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_35:_Gerudo_Fortress_-_Horseback_Riding",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d4/OoTNS2-Heart-Piece-35-2.jpg/640px-OoTNS2-Heart-Piece-35-2.jpg",
+            "description": "Location: Gerudo Fortress\n1. Shoot the pots for 100 points.\n2. A bullseye gets you 100 points.\n3. Score at least 750 points to get the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1159.6,
+              -3554.1
+            ],
+            "id": "PieceofHeart036",
+            "name": "Heart Piece #36: Magic Bean Leaf",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_36:_Evil_Desert_Colossus_-_Magic_Bean_Leaf",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/6b/OoTNS2-Heart-Piece-36-2.jpg/640px-OoTNS2-Heart-Piece-36-2.jpg",
+            "description": "Location: Evil Desert Colossus\n1. Plant a Magic Bean.\n2. Ride the bean plant.\n3. The Piece of Heart is just in front of the Spirit Temple.",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Gold Skulltula",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "goldskulltula.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": [
+          {
+            "coords": [
+              -3605.8,
+              -214.0
+            ],
+            "id": "GoldSkulltula001",
+            "name": "Gold Skulltula #1",
+            "link": "Ocarina of Time Gold Skulltulas#Great_Deku_Tree_(Gold_Skulltulas_1-4)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/99/Gold-Skulltula-OOTNS2-001-Screen.jpg/640px-Gold-Skulltula-OOTNS2-001-Screen.jpg",
+            "description": "Location: Great Deku Tree (3F)\nFound in the same room as the Compass. Raise the platforms and jump over to the area to the left.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -3536.3,
+              912.1
+            ],
+            "id": "GoldSkulltula002",
+            "name": "Gold Skulltula #2",
+            "link": "Ocarina of Time Gold Skulltulas#Great_Deku_Tree_(Gold_Skulltulas_1-4)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/Gold-Skulltula-OOTNS2-002-Screen.jpg/640px-Gold-Skulltula-OOTNS2-002-Screen.jpg",
+            "description": "Location: Great Deku Tree (B1)\nOnce you break the spider web and reach the basement, turn around and look at the vines. Shoot the Skulltula with the Fairy Slingshot.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -3453.6,
+              782.9
+            ],
+            "id": "GoldSkulltula003",
+            "name": "Gold Skulltula #3",
+            "link": "Ocarina of Time Gold Skulltulas#Great_Deku_Tree_(Gold_Skulltulas_1-4)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b6/Gold-Skulltula-OOTNS2-003-Screen.jpg/640px-Gold-Skulltula-OOTNS2-003-Screen.jpg",
+            "description": "Location: Great Deku Tree (B1)\nAfter breaking the web and reaching the basement, the Skulltula can be found along the north wall.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -3479.2,
+              380.9
+            ],
+            "id": "GoldSkulltula004",
+            "name": "Gold Skulltula #4",
+            "link": "Ocarina of Time Gold Skulltulas#Great_Deku_Tree_(Gold_Skulltulas_1-4)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/88/Gold-Skulltula-OOTNS2-004-Screen.jpg/640px-Gold-Skulltula-OOTNS2-004-Screen.jpg",
+            "description": "Location: Great Deku Tree (B1)\nIn the room with the Gohma Larva, burn the web to the northwest and shoot the Skulltula on the vines.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              356.5,
+              -48.2
+            ],
+            "id": "GoldSkulltula005",
+            "name": "Gold Skulltula #5",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Castle_(Gold_Skulltulas_5-6)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a1/Gold-Skulltula-OOTNS2-005-Screen.jpg/640px-Gold-Skulltula-OOTNS2-005-Screen.jpg",
+            "description": "Location: Hyrule Castle Town (Guard House)\nFound in the Guard House, which is the first building on the right when entering Hyrule Castle Town. Roll into the crate to find the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1168.3,
+              -213.6
+            ],
+            "id": "GoldSkulltula006",
+            "name": "Gold Skulltula #6",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Castle_(Gold_Skulltulas_5-6)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/56/Gold-Skulltula-OOTNS2-006-Screen.jpg/640px-Gold-Skulltula-OOTNS2-006-Screen.jpg",
+            "description": "Location: Hyrule Castle\nWhen sneaking into Hyrule Castle, there is a tree along the west side of the castle. Roll into the tree to get a Skulltula to fall out.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              407.8,
+              1387.5
+            ],
+            "id": "GoldSkulltula007",
+            "name": "Gold Skulltula #7",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2e/Gold-Skulltula-OOTNS2-007-Screen.jpg/640px-Gold-Skulltula-OOTNS2-007-Screen.jpg",
+            "description": "Location: Graveyard\nDrop a Bug into the Fresh Soil. There is a bug underneath the rock, just to the right when you enter the Graveyard. Alternatively, you can find bugs in Hyrule Field.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              417.8,
+              844.9
+            ],
+            "id": "GoldSkulltula008",
+            "name": "Gold Skulltula #8",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2b/Gold-Skulltula-OOTNS2-008-Screen.jpg/640px-Gold-Skulltula-OOTNS2-008-Screen.jpg",
+            "description": "Location: Kakariko Village\nRoll into the tree found near the entrance of Kakariko Village.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              364.8,
+              987.6
+            ],
+            "id": "GoldSkulltula009",
+            "name": "Gold Skulltula #9",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/93/Gold-Skulltula-OOTNS2-009-Screen.jpg/640px-Gold-Skulltula-OOTNS2-009-Screen.jpg",
+            "description": "Location: Kakariko Village (Night)\nFound at nighttime next to the House of Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              363.3,
+              887.2
+            ],
+            "id": "GoldSkulltula010",
+            "name": "Gold Skulltula #10",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f8/Gold-Skulltula-OOTNS2-010-Screen.jpg/640px-Gold-Skulltula-OOTNS2-010-Screen.jpg",
+            "description": "Location: Kakariko Village\nLocated on the higher ledge of the construction site at the south part of town.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              494.7,
+              924.0
+            ],
+            "id": "GoldSkulltula011",
+            "name": "Gold Skulltula #11",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/01/Gold-Skulltula-OOTNS2-011-Screen.jpg/640px-Gold-Skulltula-OOTNS2-011-Screen.jpg",
+            "description": "Location: Kakariko Village\nOn the ladder leading up to the massive watchtower in the center of town.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              548.3,
+              837.3
+            ],
+            "id": "GoldSkulltula012",
+            "name": "Gold Skulltula #12",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltulas_7-12)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1b/Gold-Skulltula-OOTNS2-012-Screen.jpg/640px-Gold-Skulltula-OOTNS2-012-Screen.jpg",
+            "description": "Location: Kakariko Village\nBehind the house located at the northwest part of town.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -422.3,
+              -238.7
+            ],
+            "id": "GoldSkulltula013",
+            "name": "Gold Skulltula #13",
+            "link": "Ocarina of Time Gold Skulltulas#Lon_Lon_Ranch_(Gold_Skulltula_13)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/79/Gold-Skulltula-OOTNS2-013-Screen.jpg/640px-Gold-Skulltula-OOTNS2-013-Screen.jpg",
+            "description": "Location: Lon Lon Ranch\nWhen you first enter the ranch, turn left immediately and walk around the building. Roll into the tree to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -80.9,
+              -1670.2
+            ],
+            "id": "GoldSkulltula014",
+            "name": "Gold Skulltula #14",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Valley_(Gold_Skulltula_14)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/11/Gold-Skulltula-OOTNS2-014-Screen.jpg/640px-Gold-Skulltula-OOTNS2-014-Screen.jpg",
+            "description": "Location: Gerudo Valley\nUse a Cucco to glide down to the bottom of the area, on the west side of the river. There is some Fresh Soil. Drop a Bug into the soil to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1317.9,
+              -862.0
+            ],
+            "id": "GoldSkulltula015",
+            "name": "Gold Skulltula #15",
+            "link": "Ocarina of Time Gold Skulltulas#Lake_Hylia_(Gold_Skulltulas_15-16)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/95/Gold-Skulltula-OOTNS2-015-Screen.jpg/640px-Gold-Skulltula-OOTNS2-015-Screen.jpg",
+            "description": "Location: Lake Hylia\nNext to the Lakeside Laboratory there is some Fresh Soil. Drop a Bug into the soil to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -2246.9,
+              -1485.6
+            ],
+            "id": "GoldSkulltula016",
+            "name": "Gold Skulltula #16",
+            "link": "Ocarina of Time Gold Skulltulas#Lake_Hylia_(Gold_Skulltulas_15-16)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/bb/Gold-Skulltula-OOTNS2-016-Screen.jpg/640px-Gold-Skulltula-OOTNS2-016-Screen.jpg",
+            "description": "Location: Lake Hylia\nAt the far southwest corner of the lake, crawl through the small hole to find the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -633.4,
+              132.6
+            ],
+            "id": "GoldSkulltula017",
+            "name": "Gold Skulltula #17",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Field_(Gold_Skulltula_17)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/14/Gold-Skulltula-OOTNS2-017-Screen.jpg/640px-Gold-Skulltula-OOTNS2-017-Screen.jpg",
+            "description": "Location: Hyrule Field\nThere is a tree almost directly in the middle between Lon Lon Ranch and the entrance to Kokiri Forest. Roll into this tree and a Gold Skulltula will drop out."
+          },
+          {
+            "coords": [
+              -1904.8,
+              1088.2
+            ],
+            "id": "GoldSkulltula018",
+            "name": "Gold Skulltula #18",
+            "link": "Ocarina of Time Gold Skulltulas#Kokiri_Forest_(Gold_Skulltulas_18-19)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/60/Gold-Skulltula-OOTNS2-018-Screen.jpg/640px-Gold-Skulltula-OOTNS2-018-Screen.jpg",
+            "description": "Location: Kokiri Forest (Night)\nBehind the Know-It-All Brothers' house, at the west side of the map.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1879.8,
+              1468.6
+            ],
+            "id": "GoldSkulltula019",
+            "name": "Gold Skulltula #19",
+            "link": "Ocarina of Time Gold Skulltulas#Kokiri_Forest_(Gold_Skulltulas_18-19)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7f/Gold-Skulltula-OOTNS2-019-Screen.jpg/640px-Gold-Skulltula-OOTNS2-019-Screen.jpg",
+            "description": "Location: Kokiri Forest\nDrop a Bug in the Fresh Soil, just east of the Kokiri Shop.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1348.1,
+              1198.4
+            ],
+            "id": "GoldSkulltula020",
+            "name": "Gold Skulltula #20",
+            "link": "Ocarina of Time Gold Skulltulas#Lost_Woods_(Gold_Skulltulas_20-21)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/04/Gold-Skulltula-OOTNS2-020-Screen.jpg/640px-Gold-Skulltula-OOTNS2-020-Screen.jpg",
+            "description": "Location: Lost Woods\nFrom the Kokiri Forest entrance, take a left and then another left. Drop a Bug in the Fresh Soil.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1121.7,
+              1338.5
+            ],
+            "id": "GoldSkulltula021",
+            "name": "Gold Skulltula #21",
+            "link": "Ocarina of Time Gold Skulltulas#Lost_Woods_(Gold_Skulltulas_20-21)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/14/Gold-Skulltula-OOTNS2-021-Screen.jpg/640px-Gold-Skulltula-OOTNS2-021-Screen.jpg",
+            "description": "Location: Lost Woods\nFrom the Kokiri Forest entrance, take a right, left, right, left, and then left. Behind the Business Scrub on the right, there is some Fresh Soil. Drop a Bug to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1136.1,
+              888.7
+            ],
+            "id": "GoldSkulltula022",
+            "name": "Gold Skulltula #22",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltulas_22-26)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a2/Gold-Skulltula-OOTNS2-022-Screen.jpg/640px-Gold-Skulltula-OOTNS2-022-Screen.jpg",
+            "description": "Location: Death Mountain Trail\nJust outside of Dodongo Cavern, there is some Fresh Soil. Drop a Bug into the soil to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3031.3,
+              1010.1
+            ],
+            "id": "GoldSkulltula023",
+            "name": "Gold Skulltula #23",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltulas_22-26)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0d/Gold-Skulltula-OOTNS2-023-Screen.jpg/640px-Gold-Skulltula-OOTNS2-023-Screen.jpg",
+            "description": "Location: Dodongo Cavern (1F)\nIn the main chamber, take the path to the southeast. In the hallway, there is a wall to the south that can be bombed. If one of the Baby Dodongos is defeated near the wall, its body will blow up the wall. The Skulltula is then found on the wall.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3681.2,
+              645.2
+            ],
+            "id": "GoldSkulltula024",
+            "name": "Gold Skulltula #24",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltulas_22-26)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/98/Gold-Skulltula-OOTNS2-024-Screen.jpg/640px-Gold-Skulltula-OOTNS2-024-Screen.jpg",
+            "description": "Location: Dodongo Cavern (2F)\nAt the west side of the dungeon, after using a Bomb Flower to blow up and create a massive staircase, climb up and walk around. At the south end of the room up on the fencing, there is a Gold Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3730.3,
+              866.2
+            ],
+            "id": "GoldSkulltula025",
+            "name": "Gold Skulltula #25",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltulas_22-26)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/31/Gold-Skulltula-OOTNS2-025-Screen.jpg/640px-Gold-Skulltula-OOTNS2-025-Screen.jpg",
+            "description": "Location: Dodongo Cavern (2F)\nOn the upper floor in the main chamber, there is a boulder at the northeast that can be blown up with bombs. Inside the room, there are two Dodongos that are guarding the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3404.0,
+              663.1
+            ],
+            "id": "GoldSkulltula026",
+            "name": "Gold Skulltula #26",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltulas_22-26)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b3/Gold-Skulltula-OOTNS2-026-Screen.jpg/640px-Gold-Skulltula-OOTNS2-026-Screen.jpg",
+            "description": "Location: Dodongo Cavern (1F)\nJust before the boss room, at the far northwest end of the dungeon, there is a wall that can be blown up with a bomb. Inside, the Skulltula is hiding behind the Armos statue.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              947.3,
+              849.9
+            ],
+            "id": "GoldSkulltula027",
+            "name": "Gold Skulltula #27",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_(Gold_Skulltulas_27-29)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Gold-Skulltula-OOTNS2-027-Screen.jpg/640px-Gold-Skulltula-OOTNS2-027-Screen.jpg",
+            "description": "Location: Death Mountain Trail\nJust south of Dodongo Cavern on the path heading back to Kakariko Village, there are some boulders on the east side. Use a Bomb to blast them and find the Skulltula behind."
+          },
+          {
+            "coords": [
+              1766.3,
+              205.6
+            ],
+            "id": "GoldSkulltula028",
+            "name": "Gold Skulltula #28",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_(Gold_Skulltulas_27-29)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1a/Gold-Skulltula-OOTNS2-028-Screen.jpg/640px-Gold-Skulltula-OOTNS2-028-Screen.jpg",
+            "description": "Location: Goron City\nIn Goron City on the top floor, either blast the rocks or walk across the narrow bridge to reach the northwest part of the area. Here there is a maze of blocks that can be blown up with bombs, beginning with the one on the right. In the back of this cave, there is a wooden crate. Roll into the crate to find the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1898.5,
+              892.1
+            ],
+            "id": "GoldSkulltula029",
+            "name": "Gold Skulltula #29",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_(Gold_Skulltulas_27-29)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/24/Gold-Skulltula-OOTNS2-029-Screen.jpg/640px-Gold-Skulltula-OOTNS2-029-Screen.jpg",
+            "description": "Location: Death Mountain Crater\nOnce you enter the Death Mountain Crater, walk forward, and to the left there are two wooden crates. Roll into the further crate to find the Gold Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -80.0,
+              933.0
+            ],
+            "id": "GoldSkulltula030",
+            "name": "Gold Skulltula #30",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_River_and_Fountain_(Gold_Skulltulas_30-32)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/52/Gold-Skulltula-OOTNS2-030-Screen.jpg/640px-Gold-Skulltula-OOTNS2-030-Screen.jpg",
+            "description": "Location: Zora River\nNear the entrance of the Zora River, drop a Bug in the Fresh Soil near the Bean Seller.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              72.3,
+              1632.9
+            ],
+            "id": "GoldSkulltula031",
+            "name": "Gold Skulltula #31",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_River_and_Fountain_(Gold_Skulltulas_30-32)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8d/Gold-Skulltula-OOTNS2-031-Screen.jpg/640px-Gold-Skulltula-OOTNS2-031-Screen.jpg",
+            "description": "Location: Zora River (Night)\nRight near the waterfall that leads to Zora Domain. Drop down below and at nighttime a Skulltula is against the wall.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -588.2,
+              2798.7
+            ],
+            "id": "GoldSkulltula032",
+            "name": "Gold Skulltula #32",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_River_and_Fountain_(Gold_Skulltulas_30-32)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f4/Gold-Skulltula-OOTNS2-032-Screen.jpg/640px-Gold-Skulltula-OOTNS2-032-Screen.jpg",
+            "description": "Location: Zora Fountain\nRoll into the tree located at the south end of the Zora Fountain.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -652.4,
+              3469.1
+            ],
+            "id": "GoldSkulltula033",
+            "name": "Gold Skulltula #33",
+            "link": "Ocarina of Time Gold Skulltulas#Lord_Jabu-Jabu's_Belly_(Gold_Skulltulas_33-36)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/ad/Gold-Skulltula-OOTNS2-033-Screen.jpg/640px-Gold-Skulltula-OOTNS2-033-Screen.jpg",
+            "description": "Location: Lord Jabu-Jabu's Belly (B1)\nStep on the floor switch to raise the water. Climb the vines to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -574.0,
+              3420.0
+            ],
+            "id": "GoldSkulltula034",
+            "name": "Gold Skulltula #34",
+            "link": "Ocarina of Time Gold Skulltulas#Lord_Jabu-Jabu's_Belly_(Gold_Skulltulas_33-36)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0e/Gold-Skulltula-OOTNS2-034-Screen.jpg/640px-Gold-Skulltula-OOTNS2-034-Screen.jpg",
+            "description": "Location: Lord Jabu-Jabu's Belly (B1)\nAfter falling down the hole after removing the green tentacle, the Skulltula is on the wall. Use the Boomerang to defeat it.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -595.8,
+              3387.4
+            ],
+            "id": "GoldSkulltula035",
+            "name": "Gold Skulltula #35",
+            "link": "Ocarina of Time Gold Skulltulas#Lord_Jabu-Jabu's_Belly_(Gold_Skulltulas_33-36)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/dc/Gold-Skulltula-OOTNS2-035-Screen.jpg/640px-Gold-Skulltula-OOTNS2-035-Screen.jpg",
+            "description": "Location: Lord Jabu-Jabu's Belly (B1)\nRight next to the previous Skulltula. It is located up above in the room just before battling the Big Octo.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -395.0,
+              3501.6
+            ],
+            "id": "GoldSkulltula036",
+            "name": "Gold Skulltula #36",
+            "link": "Ocarina of Time Gold Skulltulas#Lord_Jabu-Jabu's_Belly_(Gold_Skulltulas_33-36)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/79/Gold-Skulltula-OOTNS2-036-Screen.jpg/640px-Gold-Skulltula-OOTNS2-036-Screen.jpg",
+            "description": "Location: Lord Jabu-Jabu's Belly (2F)\nTwo rooms before the battle with Barinade, the Skulltula is on the vines and it's impossible to miss.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -545.0,
+              2628.4
+            ],
+            "id": "GoldSkulltula037",
+            "name": "Gold Skulltula #37",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_Fountain_(Gold_Skulltula_37)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b5/Gold-Skulltula-OOTNS2-037-Screen.jpg/640px-Gold-Skulltula-OOTNS2-037-Screen.jpg",
+            "description": "Location: Zora Fountain (Night)\nImmediately after completing Jabu-Jabu's Belly and back at Zora Fountain, the Gold Skulltula can be found against the southwest wall at nighttime. Use the Boomerang to reach it.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -460.0,
+              -313.4
+            ],
+            "id": "GoldSkulltula038",
+            "name": "Gold Skulltula #38",
+            "link": "Ocarina of Time Gold Skulltulas#Lon_Lon_Ranch_(Gold_Skulltulas_38-39)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/9c/Gold-Skulltula-OOTNS2-038-Screen.jpg/640px-Gold-Skulltula-OOTNS2-038-Screen.jpg",
+            "description": "Location: Lon Lon Ranch (Night)\nUpon entering the ranch, head forward and look up on the left. On the outside of the window at night a Skulltula can be heard crawling around.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -651.8,
+              -581.4
+            ],
+            "id": "GoldSkulltula039",
+            "name": "Gold Skulltula #39",
+            "link": "Ocarina of Time Gold Skulltulas#Lon_Lon_Ranch_(Gold_Skulltulas_38-39)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/82/Gold-Skulltula-OOTNS2-039-Screen.jpg/640px-Gold-Skulltula-OOTNS2-039-Screen.jpg",
+            "description": "Location: Lon Lon Ranch (Night)\nIn the storage shed at the southwest part of the ranch. At nighttime a Skulltula can be seen crawling on the vines. Use the Boomerang to defeat the Skulltula."
+          },
+          {
+            "coords": [
+              -92.1,
+              -1381.8
+            ],
+            "id": "GoldSkulltula040",
+            "name": "Gold Skulltula #40",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Valley_(Gold_Skulltula_40)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1e/Gold-Skulltula-OOTNS2-040-Screen.jpg/640px-Gold-Skulltula-OOTNS2-040-Screen.jpg",
+            "description": "Location: Gerudo Valley (Night)\nOnce you enter Gerudo Valley, there is a wooden ramp above the water. The Skulltula can be found underneath the ramp at night. Use the Boomerang to reach the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1415.9,
+              -927.3
+            ],
+            "id": "GoldSkulltula041",
+            "name": "Gold Skulltula #41",
+            "link": "Ocarina of Time Gold Skulltulas#Lake_Hylia_(Gold_Skulltula_41)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/dd/Gold-Skulltula-OOTNS2-041-Screen.jpg/640px-Gold-Skulltula-OOTNS2-041-Screen.jpg",
+            "description": "Location: Lake Hylia (Night)\nFound on the backside of the Lakeside Laboratory at night. The Boomerang can be used to reach the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              283.7,
+              1357.4
+            ],
+            "id": "GoldSkulltula042",
+            "name": "Gold Skulltula #42",
+            "link": "Ocarina of Time Gold Skulltulas#Graveyard_(Gold_Skulltula_42)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/28/Gold-Skulltula-OOTNS2-042-Screen.jpg/640px-Gold-Skulltula-OOTNS2-042-Screen.jpg",
+            "description": "Location: Graveyard (Night)\nFound just on the side of Dampé's house. Use the Boomerang at nighttime to defeat the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -863.3,
+              -625.6
+            ],
+            "id": "GoldSkulltula043",
+            "name": "Gold Skulltula #43",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Field_(Gold_Skulltula_43)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e7/Gold-Skulltula-OOTNS2-043-Screen.jpg/640px-Gold-Skulltula-OOTNS2-043-Screen.jpg",
+            "description": "Location: Hyrule Field (Night)\nFound at the southwest part of Hyrule Field, in the bushes. There is a Secret Grotto next to a large Peahat. Use Bombs to open the grotto and inside, use the Boomerang to get the Skulltula."
+          },
+          {
+            "coords": [
+              199.2,
+              951.4
+            ],
+            "id": "GoldSkulltula044",
+            "name": "Gold Skulltula #44",
+            "link": "Ocarina of Time Gold Skulltulas#Kakariko_Village_(Gold_Skulltula_44)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d6/Gold-Skulltula-OOTNS2-044-Screen.jpg/640px-Gold-Skulltula-OOTNS2-044-Screen.jpg",
+            "description": "Location: Kakariko Village (Night)\nAfter acquiring the Hookshot, use it on the vines at the south end of town, next to the building with the blue roof. From there, you'll find a Skulltula on the wall at nighttime.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              933.3,
+              -761.5
+            ],
+            "id": "GoldSkulltula045",
+            "name": "Gold Skulltula #45",
+            "link": "Ocarina of Time Gold Skulltulas#Ganondorf's_Castle_(Gold_Skulltula_45)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3d/Gold-Skulltula-OOTNS2-045-Screen.jpg/640px-Gold-Skulltula-OOTNS2-045-Screen.jpg",
+            "description": "Location: Ganondorf's Castle\nMake your way to Ganondorf's Castle and once you walk back by the broken arch on the right, turn around and look up to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2074.2,
+              1514.5
+            ],
+            "id": "GoldSkulltula046",
+            "name": "Gold Skulltula #46",
+            "link": "Ocarina of Time Gold Skulltulas#Kokiri_Forest_(Gold_Skulltula_46)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fa/Gold-Skulltula-OOTNS2-046-Screen.jpg/640px-Gold-Skulltula-OOTNS2-046-Screen.jpg",
+            "description": "Location: Kokiri Forest (Night)\nLocated behind the house at the far southeast end of town. Aim up with the Hookshot at nighttime to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -653.7,
+              1389.1
+            ],
+            "id": "GoldSkulltula047",
+            "name": "Gold Skulltula #47",
+            "link": "Ocarina of Time Gold Skulltulas#Sacred_Grove_(Gold_Skulltula_47)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/04/Gold-Skulltula-OOTNS2-047-Screen.jpg/640px-Gold-Skulltula-OOTNS2-047-Screen.jpg",
+            "description": "Location: Sacred Grove\nAfter going through the maze and defeating the Moblins, just before reaching the Great Moblin, turn back around and climb the ladder. There is a Skulltula along the wall to the east.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3893.2,
+              3501.7
+            ],
+            "id": "GoldSkulltula048",
+            "name": "Gold Skulltula #48",
+            "link": "Ocarina of Time Gold Skulltulas#Forest_Temple_(Gold_Skulltulas_48-52)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/70/Gold-Skulltula-OOTNS2-048-Screen.jpg/640px-Gold-Skulltula-OOTNS2-048-Screen.jpg",
+            "description": "Location: Forest Temple (1F)\nIn the entrance room, climb up the vines on the right and then shoot the Skulltula that is also on the vines.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3589.9,
+              3488.3
+            ],
+            "id": "GoldSkulltula049",
+            "name": "Gold Skulltula #49",
+            "link": "Ocarina of Time Gold Skulltulas#Forest_Temple_(Gold_Skulltulas_48-52)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a9/Gold-Skulltula-OOTNS2-049-Screen.jpg/640px-Gold-Skulltula-OOTNS2-049-Screen.jpg",
+            "description": "Location: Forest Temple (1F)\nIn the central chamber of the temple, there is a door at the north end of the room. Turn around and look to the east to see the Skulltula on the wall.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3647.6,
+              3342.0
+            ],
+            "id": "GoldSkulltula050",
+            "name": "Gold Skulltula #50",
+            "link": "Ocarina of Time Gold Skulltulas#Forest_Temple_(Gold_Skulltulas_48-52)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2b/Gold-Skulltula-OOTNS2-050-Screen.jpg/640px-Gold-Skulltula-OOTNS2-050-Screen.jpg",
+            "description": "Location: Forest Temple (1F)\nAfter getting the Boss Key and dropping down to the floor below, you'll exit and be back in the west courtyard. The Skulltula is found higher up against the south wall.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3543.5,
+              3607.4
+            ],
+            "id": "GoldSkulltula051",
+            "name": "Gold Skulltula #51",
+            "link": "Ocarina of Time Gold Skulltulas#Forest_Temple_(Gold_Skulltulas_48-52)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/eb/Gold-Skulltula-OOTNS2-051-Screen.jpg/640px-Gold-Skulltula-OOTNS2-051-Screen.jpg",
+            "description": "Location: Forest Temple (1F)\nAfter falling down, you'll be in a black and white checkerboard room. Exit to the west to be back in the east courtyard. Here you can play the Scarecrow Song and Pierre will appear. Hookshot to Pierre to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3921.6,
+              3839.7
+            ],
+            "id": "GoldSkulltula052",
+            "name": "Gold Skulltula #52",
+            "link": "Ocarina of Time Gold Skulltulas#Forest_Temple_(Gold_Skulltulas_48-52)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d2/Gold-Skulltula-OOTNS2-052-Screen.jpg/640px-Gold-Skulltula-OOTNS2-052-Screen.jpg",
+            "description": "Location: Forest Temple (B2)\nAfter reaching the lowest basement, take the south path and defeat the Skulltula. The Gold Skulltula is up on the wall to the side.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1221.2,
+              13.1
+            ],
+            "id": "GoldSkulltula053",
+            "name": "Gold Skulltula #53",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Castle_(Gold_Skulltula_53)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/9a/Gold-Skulltula-OOTNS2-053-Screen.jpg/640px-Gold-Skulltula-OOTNS2-053-Screen.jpg",
+            "description": "Location: Hyrule Castle\nThere is a Secret Grotto near where Link first met Talon outside Hyrule Castle. At the southeast of this area, play the Song of Storms to unlock the grotto. Inside, blow up the boulders and one of the alcoves has a Skulltula up top.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1125.1,
+              1345.3
+            ],
+            "id": "GoldSkulltula054",
+            "name": "Gold Skulltula #54",
+            "link": "Ocarina of Time Gold Skulltulas#Lost_Woods_(Gold_Skulltula_54)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/98/Gold-Skulltula-OOTNS2-054-Screen.jpg/640px-Gold-Skulltula-OOTNS2-054-Screen.jpg",
+            "description": "Location: Lost Woods\nFrom the Kokiri Forest entrance of the Lost Woods, head right, left, right, left, and left. Use the leaf from the Magic Bean to reach the higher ledge with the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -901.2,
+              31.8
+            ],
+            "id": "GoldSkulltula055",
+            "name": "Gold Skulltula #55",
+            "link": "Ocarina of Time Gold Skulltulas#Hyrule_Field_(Gold_Skulltula_55)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/10/Gold-Skulltula-OOTNS2-055-Screen.jpg/640px-Gold-Skulltula-OOTNS2-055-Screen.jpg",
+            "description": "Location: Hyrule Field\nThere is a Secret Grotto found almost right in the middle between Kokiri Forest and Lake Hylia. Use a bomb to enter it as a child. Inside, read the Fairy Thought and defeat the regular Skulltula. Then return here as an adult and the Fairy Thought message has changed. Roll into the crate to get the Gold Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3126.3,
+              984.5
+            ],
+            "id": "GoldSkulltula056",
+            "name": "Gold Skulltula #56",
+            "link": "Ocarina of Time Gold Skulltulas#Dodongo_Cavern_(Gold_Skulltula_56)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2f/Gold-Skulltula-OOTNS2-056-Screen.jpg/640px-Gold-Skulltula-OOTNS2-056-Screen.jpg",
+            "description": "Location: Dodongo Cavern\nEnter Dodongo Cavern as an adult. In the main chamber, take the path to the southeast. In this first room, look up to the higher ledge and play the Scarecrow Song. Hookshot up to Pierre and collect the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1707.0,
+              504.5
+            ],
+            "id": "GoldSkulltula057",
+            "name": "Gold Skulltula #57",
+            "link": "Ocarina of Time Gold Skulltulas#Goron_City_(Gold_Skulltula_57)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fb/Gold-Skulltula-OOTNS2-057-Screen.jpg/640px-Gold-Skulltula-OOTNS2-057-Screen.jpg",
+            "description": "Location: Goron City\nDrop down to the second highest level of the city and make your way to the northeast part of the map. From there, look towards the center of the room and the Skulltula is underneath the middle platform.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              2177.3,
+              936.6
+            ],
+            "id": "GoldSkulltula058",
+            "name": "Gold Skulltula #58",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_Crater_(Gold_Skulltula_58)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/75/Gold-Skulltula-OOTNS2-058-Screen.jpg/640px-Gold-Skulltula-OOTNS2-058-Screen.jpg",
+            "description": "Location: Death Mountain Crater\nAfter learning the Bolero of Fire, return to the Death Mountain Crater as a child. Drop a Bug into the Fresh Soil to get the Gold Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3016.2,
+              3432.4
+            ],
+            "id": "GoldSkulltula059",
+            "name": "Gold Skulltula #59",
+            "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/62/Gold-Skulltula-OOTNS2-059-Screen.jpg/640px-Gold-Skulltula-OOTNS2-059-Screen.jpg",
+            "description": "Location: Fire Temple (1F)\nFrom the entrance, head right a screen to the large open room. At the northeast corner, ride the platform up to the time block. Play the Song of Time and head through the door. Avoid the Flying Tiles and Like Like to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3404.5,
+              3218.0
+            ],
+            "id": "GoldSkulltula060",
+            "name": "Gold Skulltula #60",
+            "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8c/Gold-Skulltula-OOTNS2-060-Screen.jpg/640px-Gold-Skulltula-OOTNS2-060-Screen.jpg",
+            "description": "Location: Fire Temple (3F)\nOnce you reach the large room with the rolling boulders on the 3F, head to the north part of the room. Use a bomb on the debris to find the Skulltula behind it.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3712.7,
+              3798.4
+            ],
+            "id": "GoldSkulltula061",
+            "name": "Gold Skulltula #61",
+            "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/99/Gold-Skulltula-OOTNS2-061-Screen.jpg/640px-Gold-Skulltula-OOTNS2-061-Screen.jpg",
+            "description": "Location: Fire Temple (4F)\nIn the room with the rolling boulders on the 3F, head to the north side of the room on the higher ledges. Play the Scarecrow Song and Hookshot to Pierre. Then Hookshot to the target next to Pierre and ride it up. Go through the door and climb the grating here. The Skulltula can be found on the wall here.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3718.5,
+              3208.9
+            ],
+            "id": "GoldSkulltula062",
+            "name": "Gold Skulltula #62",
+            "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ef/Gold-Skulltula-OOTNS2-062-Screen.jpg/640px-Gold-Skulltula-OOTNS2-062-Screen.jpg",
+            "description": "Location: Fire Temple (5F)\nImmediately after getting the previous Skulltula, head through the door to be in a giant open room on the 5F. The Skulltula can be found against the wall just to the right when entering.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              2994.3,
+              3227.9
+            ],
+            "id": "GoldSkulltula063",
+            "name": "Gold Skulltula #63",
+            "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3a/Gold-Skulltula-OOTNS2-063-Screen.jpg/640px-Gold-Skulltula-OOTNS2-063-Screen.jpg",
+            "description": "Location: Fire Temple (1F)\nLate in the temple, return to the entrance of the temple and use the Megaton Hammer to clear the blocks on the right. Progress two rooms until you reach a room with a Like Like and more Flying Tiles. Break the boulder here to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1482.1,
+              1077.6
+            ],
+            "id": "GoldSkulltula064",
+            "name": "Gold Skulltula #64",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_Trail_(Gold_Skulltulas_64-65)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ef/Gold-Skulltula-OOTNS2-064-Screen.jpg/640px-Gold-Skulltula-OOTNS2-064-Screen.jpg",
+            "description": "Location: Death Mountain Trail\nNear the top of the Death Mountain Trail, just down the wall from the Death Mountain Crater, there is a large rock on the east side of the path. Smash it with the Megaton Hammer to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1121.2,
+              952.3
+            ],
+            "id": "GoldSkulltula065",
+            "name": "Gold Skulltula #65",
+            "link": "Ocarina of Time Gold Skulltulas#Death_Mountain_Trail_(Gold_Skulltulas_64-65)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/64/Gold-Skulltula-OOTNS2-065-Screen.jpg/640px-Gold-Skulltula-OOTNS2-065-Screen.jpg",
+            "description": "Location: Death Mountain Trail\nOutside of Goron City, there is another large rock that can be smashed with the hammer. Another Skulltula is found just beyond the wall.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -173.6,
+              1022.9
+            ],
+            "id": "GoldSkulltula066",
+            "name": "Gold Skulltula #66",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_River_(Gold_Skulltulas_66-67)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/19/Gold-Skulltula-OOTNS2-066-Screen.jpg/640px-Gold-Skulltula-OOTNS2-066-Screen.jpg",
+            "description": "Location: Zora River (Night)\nAt the center part of the river, make your way up to the higher plateau to the south. You can reach this by riding a bean plant, or by climbing up from the water on the south end. Against the southern wall, a Skulltula can be seen at nighttime and it can be defeated with the Hookshot.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              68.0,
+              1476.3
+            ],
+            "id": "GoldSkulltula067",
+            "name": "Gold Skulltula #67",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_River_(Gold_Skulltulas_66-67)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4f/Gold-Skulltula-OOTNS2-067-Screen.jpg/640px-Gold-Skulltula-OOTNS2-067-Screen.jpg",
+            "description": "Location: Zora River (Night)\nTowards the back end of the river, closer to the Zora Domain entrance. When the path crosses a bridge and turns east, a Skulltula can be seen along the north wall, way up there. Standing on the very edge, Link is barely able to reach the Skulltula with the Hookshot.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -251.9,
+              1955.9
+            ],
+            "id": "GoldSkulltula068",
+            "name": "Gold Skulltula #68",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_Domain_(Gold_Skulltula_68)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4c/Gold-Skulltula-OOTNS2-068-Screen.jpg/640px-Gold-Skulltula-OOTNS2-068-Screen.jpg",
+            "description": "Location: Zora Domain\nMake your way to the top of the waterfall. Look against the wall to the left and you'll barely see the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1618.9,
+              3671.8
+            ],
+            "id": "GoldSkulltula069",
+            "name": "Gold Skulltula #69",
+            "link": "Ocarina of Time Gold Skulltulas#Ice_Cavern_(Gold_Skulltulas_69-71)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b8/Gold-Skulltula-OOTNS2-069-Screen.jpg/640px-Gold-Skulltula-OOTNS2-069-Screen.jpg",
+            "description": "Location: Ice Cavern\nOnce you reach the central room that requires Link to collect five diamonds, look up to the wall on the left, just above the red ice. Use the Hookshot to defeat the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1638.2,
+              3908.3
+            ],
+            "id": "GoldSkulltula070",
+            "name": "Gold Skulltula #70",
+            "link": "Ocarina of Time Gold Skulltulas#Ice_Cavern_(Gold_Skulltulas_69-71)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/54/Gold-Skulltula-OOTNS2-070-Screen.jpg/640px-Gold-Skulltula-OOTNS2-070-Screen.jpg",
+            "description": "Location: Ice Cavern\nAt the east end of the dungeon, right after you get the Compass from the chest, turn around and the Skulltula is on the right.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1598.1,
+              3622.2
+            ],
+            "id": "GoldSkulltula071",
+            "name": "Gold Skulltula #71",
+            "link": "Ocarina of Time Gold Skulltulas#Ice_Cavern_(Gold_Skulltulas_69-71)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fe/Gold-Skulltula-OOTNS2-071-Screen.jpg/640px-Gold-Skulltula-OOTNS2-071-Screen.jpg",
+            "description": "Location: Ice Cavern\nAt the west side of the dungeon, in the large block-pushing room, look at the wall to the southeast to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1366.5,
+              -910.3
+            ],
+            "id": "GoldSkulltula072",
+            "name": "Gold Skulltula #72",
+            "link": "Ocarina of Time Gold Skulltulas#Lake_Hylia_(Gold_Skulltula_72)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/df/Gold-Skulltula-OOTNS2-072-Screen.jpg/640px-Gold-Skulltula-OOTNS2-072-Screen.jpg",
+            "description": "Location: Lake Hylia Lakeside Laboratory\nEnter the Lakeside Laboratory and jump in the water. Use the Iron Boots to sink to the bottom and then roll into the wooden crate to get the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2472.9,
+              -3091.3
+            ],
+            "id": "GoldSkulltula073",
+            "name": "Gold Skulltula #73",
+            "link": "Ocarina of Time Gold Skulltulas#Water_Temple_(Gold_Skulltulas_73-77)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d3/Gold-Skulltula-OOTNS2-073-Screen.jpg/640px-Gold-Skulltula-OOTNS2-073-Screen.jpg",
+            "description": "Location: Water Temple (B1)\nAfter raising the water level to the middle level, a platform rises in the central pillar. Use the Iron Boots and sink below. Hit the switch, clear the enemies, and float back up. There is a chest here with a Red Rupee, but also a Gold Skulltula on the opposite wall.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2030.1,
+              -3010.6
+            ],
+            "id": "GoldSkulltula074",
+            "name": "Gold Skulltula #74",
+            "link": "Ocarina of Time Gold Skulltulas#Water_Temple_(Gold_Skulltulas_73-77)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/42/Gold-Skulltula-OOTNS2-074-Screen.jpg/640px-Gold-Skulltula-OOTNS2-074-Screen.jpg",
+            "description": "Location: Water Temple (2F)\nAfter raising the water to the middle level, take the east path on the 1F. Float up to the 2nd floor and there is a cracked wall here. Break it with a bomb or hammer and you'll find a Gold Skulltula in the next room.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1882.8,
+              -3287.7
+            ],
+            "id": "GoldSkulltula075",
+            "name": "Gold Skulltula #75",
+            "link": "Ocarina of Time Gold Skulltulas#Water_Temple_(Gold_Skulltulas_73-77)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/06/Gold-Skulltula-OOTNS2-075-Screen.jpg/640px-Gold-Skulltula-OOTNS2-075-Screen.jpg",
+            "description": "Location: Water Temple (2F)\nAfter defeating Dark Link and getting the Longshot, you'll drop down into some waterways. At the second turn near the end of the waterway, a Skulltula can be found along the north wall. Link can use Iron Boots and shoot the Skulltula down with the Longshot from underwater.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2045.6,
+              -3636.4
+            ],
+            "id": "GoldSkulltula076",
+            "name": "Gold Skulltula #76",
+            "link": "Ocarina of Time Gold Skulltulas#Water_Temple_(Gold_Skulltulas_73-77)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ec/Gold-Skulltula-OOTNS2-076-Screen.jpg/640px-Gold-Skulltula-OOTNS2-076-Screen.jpg",
+            "description": "Location: Water Temple (3F)\nAfter getting the Longshot, return to the middle room where you can raise the water to the middle level. Aim the Longshot at the ceiling to find a Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2520.9,
+              -3637.5
+            ],
+            "id": "GoldSkulltula077",
+            "name": "Gold Skulltula #77",
+            "link": "Ocarina of Time Gold Skulltulas#Water_Temple_(Gold_Skulltulas_73-77)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/38/Gold-Skulltula-OOTNS2-077-Screen.jpg/640px-Gold-Skulltula-OOTNS2-077-Screen.jpg",
+            "description": "Location: Water Temple (1F)\nAfter getting the Boss Key, exit the room and there is a small waterfall. Look up beyond the waterfall to find a Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1860.5,
+              -1012.6
+            ],
+            "id": "GoldSkulltula078",
+            "name": "Gold Skulltula #78",
+            "link": "Ocarina of Time Gold Skulltulas#Lake_Hylia_(Gold_Skulltula_78)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/bb/Gold-Skulltula-OOTNS2-078-Screen.jpg/640px-Gold-Skulltula-OOTNS2-078-Screen.jpg",
+            "description": "Location: Lake Hylia (Night)\nOn the island where Link warps to after playing the Serenade of Water, there is a tree with some vines at the top. Use the Longshot to grapple and you'll find a Skulltula here.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              541.2,
+              3378.5
+            ],
+            "id": "GoldSkulltula079",
+            "name": "Gold Skulltula #79",
+            "link": "Ocarina of Time Gold Skulltulas#Bottom_of_the_Well_(Gold_Skulltulas_79-81)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/00/Gold-Skulltula-OOTNS2-079-Screen.jpg/640px-Gold-Skulltula-OOTNS2-079-Screen.jpg",
+            "description": "Location: Bottom of the Well\nThere are two locked doors in the center room of the dungeon, both leading to Skulltulas. One of the small keys is at the west end of the dungeon. Use the Silver Scale to dive under the fence. In the room, defeat the Gibdo and burn the casket straight ahead to find a small key. Use it on the locked door to the west and get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              540.1,
+              3421.7
+            ],
+            "id": "GoldSkulltula080",
+            "name": "Gold Skulltula #80",
+            "link": "Ocarina of Time Gold Skulltulas#Bottom_of_the_Well_(Gold_Skulltulas_79-81)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0f/Gold-Skulltula-OOTNS2-080-Screen.jpg/640px-Gold-Skulltula-OOTNS2-080-Screen.jpg",
+            "description": "Location: Bottom of the Well\nAt the southeast part of the dungeon, wear the Lenses of Truth to see through a fake wall that leads to a chest containing a small key. Use the key on the door to the east. Inside, wear the lenses to see where the path is and reach the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              490.5,
+              3509.8
+            ],
+            "id": "GoldSkulltula081",
+            "name": "Gold Skulltula #81",
+            "link": "Ocarina of Time Gold Skulltulas#Bottom_of_the_Well_(Gold_Skulltulas_79-81)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/75/Gold-Skulltula-OOTNS2-081-Screen.jpg/640px-Gold-Skulltula-OOTNS2-081-Screen.jpg",
+            "description": "Location: Bottom of the Well\nEnter the room at the northeast part of the dungeon. Wear the Lenses of Truth to avoid falling in holes. In the next room, defeat the Like Like and use the Boomerang to get the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1739.2,
+              3935.0
+            ],
+            "id": "GoldSkulltula082",
+            "name": "Gold Skulltula #82",
+            "link": "Ocarina of Time Gold Skulltulas#Shadow_Temple_(Gold_Skulltulas_82-86)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/22/Gold-Skulltula-OOTNS2-082-Screen.jpg/640px-Gold-Skulltula-OOTNS2-082-Screen.jpg",
+            "description": "Location: Shadow Temple (B3)\nFound at the east end of the B3 Floor. Defeat all of the Fire Keese and the Like Like in the room. The Skulltula, along with two chests, can be found in the subsequent room.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1761.1,
+              3664.3
+            ],
+            "id": "GoldSkulltula083",
+            "name": "Gold Skulltula #83",
+            "link": "Ocarina of Time Gold Skulltulas#Shadow_Temple_(Gold_Skulltulas_82-86)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3a/Gold-Skulltula-OOTNS2-083-Screen.jpg/640px-Gold-Skulltula-OOTNS2-083-Screen.jpg",
+            "description": "Location: Shadow Temple (B3)\nAt the west end of the B3 Floor, in the room where spikes are falling from the ceiling. Climb up on top of the spikes and make your way to the northeast part of the room. Use the Hookshot to get the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1908.4,
+              3755.1
+            ],
+            "id": "GoldSkulltula084",
+            "name": "Gold Skulltula #84",
+            "link": "Ocarina of Time Gold Skulltulas#Shadow_Temple_(Gold_Skulltulas_82-86)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3b/Gold-Skulltula-OOTNS2-084-Screen.jpg/640px-Gold-Skulltula-OOTNS2-084-Screen.jpg",
+            "description": "Location: Shadow Temple (B3)\nWhile making your way through the narrow corridors with large fans, use the Iron Boots when you are at the 3rd fan and turn around. The Skulltula is down below.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1447.6,
+              3713.6
+            ],
+            "id": "GoldSkulltula085",
+            "name": "Gold Skulltula #85",
+            "link": "Ocarina of Time Gold Skulltulas#Shadow_Temple_(Gold_Skulltulas_82-86)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/31/Gold-Skulltula-OOTNS2-085-Screen.jpg/640px-Gold-Skulltula-OOTNS2-085-Screen.jpg",
+            "description": "Location: Shadow Temple (B4)\nWhen you reach the room with the giant ferry boat, look to the west before climbing on the boat. Up above, you can play the Scarecrow Song to summon Pierre. Use the Hookshot to reach the platform and find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1450.8,
+              3124.8
+            ],
+            "id": "GoldSkulltula086",
+            "name": "Gold Skulltula #86",
+            "link": "Ocarina of Time Gold Skulltulas#Shadow_Temple_(Gold_Skulltulas_82-86)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0a/Gold-Skulltula-OOTNS2-086-Screen.jpg/640px-Gold-Skulltula-OOTNS2-086-Screen.jpg",
+            "description": "Location: Shadow Temple (B4)\nAt the far west end of the B4 Floor, there is an optional room that has three large spinning skulls. Toss bombs into the skulls to break them, with one of them holding a Gold Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -110.0,
+              -1790.2
+            ],
+            "id": "GoldSkulltula087",
+            "name": "Gold Skulltula #87",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Valley_(Gold_Skulltulas_87-88)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/76/Gold-Skulltula-OOTNS2-087-Screen.jpg/640px-Gold-Skulltula-OOTNS2-087-Screen.jpg",
+            "description": "Location: Gerudo Valley (Night)\nAfter crossing the broken bridge to the west side of the valley, look at the large pillar to the south. A Skulltula can be seen here at nighttime.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              93.4,
+              -1834.9
+            ],
+            "id": "GoldSkulltula088",
+            "name": "Gold Skulltula #88",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Valley_(Gold_Skulltulas_87-88)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2c/Gold-Skulltula-OOTNS2-088-Screen.jpg/640px-Gold-Skulltula-OOTNS2-088-Screen.jpg",
+            "description": "Location: Gerudo Valley (Night)\nA Skulltula can be found on the wall behind the tent at nighttime.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              737.6,
+              -1814.3
+            ],
+            "id": "GoldSkulltula089",
+            "name": "Gold Skulltula #89",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Fortress_(Gold_Skulltulas_89-90)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d9/Gold-Skulltula-OOTNS2-089-Screen.jpg/640px-Gold-Skulltula-OOTNS2-089-Screen.jpg",
+            "description": "Location: Gerudo Fortress (Night)\nFrom the jail cell, jump and land on the higher ledge. Enter the first door and wrap around to the left. Climb the large ladder here and Hookshot over to the treasure chest. Walk forward and the Skulltula can be found at the wall to the south during the nighttime.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              784.3,
+              -1500.6
+            ],
+            "id": "GoldSkulltula090",
+            "name": "Gold Skulltula #90",
+            "link": "Ocarina of Time Gold Skulltulas#Gerudo_Fortress_(Gold_Skulltulas_89-90)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ee/Gold-Skulltula-OOTNS2-090-Screen.jpg/640px-Gold-Skulltula-OOTNS2-090-Screen.jpg",
+            "description": "Location: Gerudo Fortress (Night)\nAt the Horseback Archery game, head over to the far bullseye post. The Skulltula can be found on the backside.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1266.7,
+              -2488.9
+            ],
+            "id": "GoldSkulltula091",
+            "name": "Gold Skulltula #91",
+            "link": "Ocarina of Time Gold Skulltulas#Mirage_Desert_(Gold_Skulltula_91)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/6c/Gold-Skulltula-OOTNS2-091-Screen.jpg/640px-Gold-Skulltula-OOTNS2-091-Screen.jpg",
+            "description": "Location: Mirage Desert\nAfter following the flags in the Mirage Desert, you'll come to a structure in the desert. Drop down to the basement area to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1398.9,
+              -3678.8
+            ],
+            "id": "GoldSkulltula092",
+            "name": "Gold Skulltula #92",
+            "link": "Ocarina of Time Gold Skulltulas#Evil_Desert_Colossus_(Gold_Skulltulas_92-94)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/91/Gold-Skulltula-OOTNS2-092-Screen.jpg/640px-Gold-Skulltula-OOTNS2-092-Screen.jpg",
+            "description": "Location: Evil Desert Colossus (Night)\nAt the far northwest part of the desert, there are a bunch of enemy Guay flying around. Against the wall to the west at nighttime, there is a Skulltula."
+          },
+          {
+            "coords": [
+              1132.0,
+              -3634.4
+            ],
+            "id": "GoldSkulltula093",
+            "name": "Gold Skulltula #93",
+            "link": "Ocarina of Time Gold Skulltulas#Evil_Desert_Colossus_(Gold_Skulltulas_92-94)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d0/Gold-Skulltula-OOTNS2-093-Screen.jpg/640px-Gold-Skulltula-OOTNS2-093-Screen.jpg",
+            "description": "Location: Evil Desert Colossus\nReturn as a child and drop a Bug in the Fresh Soil that is right next to the entrance to the Spirit Temple.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1223.2,
+              -3291.4
+            ],
+            "id": "GoldSkulltula094",
+            "name": "Gold Skulltula #94",
+            "link": "Ocarina of Time Gold Skulltulas#Evil_Desert_Colossus_(Gold_Skulltulas_92-94)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/eb/Gold-Skulltula-OOTNS2-094-Screen.jpg/640px-Gold-Skulltula-OOTNS2-094-Screen.jpg",
+            "description": "Location: Evil Desert Colossus (Night)\nAs an adult, ride the bean plant and it will take you to the higher platform at the northeast part of the desert. At nighttime, there is a Skulltula found here.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3034.5,
+              -3297.9
+            ],
+            "id": "GoldSkulltula095",
+            "name": "Gold Skulltula #95",
+            "link": "Ocarina of Time Gold Skulltulas#Spirit_Temple_(Gold_Skulltulas_95-99)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/6d/Gold-Skulltula-OOTNS2-095-Screen.jpg/640px-Gold-Skulltula-OOTNS2-095-Screen.jpg",
+            "description": "Location: Spirit Temple\nThe Skulltula is in the room on the west side of the dungeon where child Link acquires a small key. Use the Boomerang to defeat the Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3177.6,
+              -3721.8
+            ],
+            "id": "GoldSkulltula096",
+            "name": "Gold Skulltula #96",
+            "link": "Ocarina of Time Gold Skulltulas#Spirit_Temple_(Gold_Skulltulas_95-99)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/09/Gold-Skulltula-OOTNS2-096-Screen.jpg/640px-Gold-Skulltula-OOTNS2-096-Screen.jpg",
+            "description": "Location: Spirit Temple\nFound in the large central chamber of the temple with the giant statue. The Skulltula is on the lowest level at the top-right corner of the map.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3503.4,
+              -3475.6
+            ],
+            "id": "GoldSkulltula097",
+            "name": "Gold Skulltula #97",
+            "link": "Ocarina of Time Gold Skulltulas#Spirit_Temple_(Gold_Skulltulas_95-99)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4c/Gold-Skulltula-OOTNS2-097-Screen.jpg/640px-Gold-Skulltula-OOTNS2-097-Screen.jpg",
+            "description": "Location: Spirit Temple\nFound in the room after collecting the five diamonds and a small key. As soon as you enter the small hallway, turn around to find the Skulltula above the door.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3076.2,
+              -3094.5
+            ],
+            "id": "GoldSkulltula098",
+            "name": "Gold Skulltula #98",
+            "link": "Ocarina of Time Gold Skulltulas#Spirit_Temple_(Gold_Skulltulas_95-99)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/97/Gold-Skulltula-OOTNS2-098-Screen.jpg/640px-Gold-Skulltula-OOTNS2-098-Screen.jpg",
+            "description": "Location: Spirit Temple\nFound at the east side of the temple, in one of the first rooms as an adult. Located in the room with the rolling boulders, it is in one of the small openings on the side.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3749.0,
+              -3339.5
+            ],
+            "id": "GoldSkulltula099",
+            "name": "Gold Skulltula #99",
+            "link": "Ocarina of Time Gold Skulltulas#Spirit_Temple_(Gold_Skulltulas_95-99)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0c/Gold-Skulltula-OOTNS2-099-Screen.jpg/640px-Gold-Skulltula-OOTNS2-099-Screen.jpg",
+            "description": "Location: Spirit Temple\nFound in the large central chamber of the temple with the giant statue. At the northwest corner of the room, play the Scarecrow Song to summon Pierre. Use the Longshot to reach him and find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -477.5,
+              2911.5
+            ],
+            "id": "GoldSkulltula100",
+            "name": "Gold Skulltula #100",
+            "link": "Ocarina of Time Gold Skulltulas#Zora_Fountain_(Gold_Skulltula_100)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a9/Gold-Skulltula-OOTNS2-100-Screen.jpg/640px-Gold-Skulltula-OOTNS2-100-Screen.jpg",
+            "description": "Location: Zora Fountain (Night)\nAfter acquiring the Silver Gauntlets, return to Zora Fountain and head to the southeast part of the map. Lift the large rocks to find a passageway. Wear the Lenses of Truth to see the Skulltulas here. Climb further up until you are overlooking Zora Fountain. Turn around and at nighttime, a Skulltula can be seen up above.",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Great Fairy Fountains",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "greatfairyfountain.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": [
+          {
+            "coords": [
+              1610.3,
+              1019.9
+            ],
+            "id": "GreatFairyFountain001",
+            "name": "Great Fairy Fountain #1: Death Mountain Trail",
+            "link": "Ocarina of Time Fairy Fountains#Death_Mountain_Trail",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/92/OoTNS2-Great-Fairy-Fountain-01.jpg/640px-OoTNS2-Great-Fairy-Fountain-01.jpg",
+            "description": "Location: Located at the very peak of the Death Mountain Trail, just outside the Death Mountain Crater. Link will first need to complete Dodongo Cavern and acquire the Bomb Bag. Use a Bomb to blow up the wall on the left side that is just behind Kaepora Gaebora.\nReward: Give an offering of 25 Rupees and the Great Fairy of Magic will give Link Din's Fire, which also grants Link a Magic Meter."
+          },
+          {
+            "coords": [
+              1021.0,
+              134.7
+            ],
+            "id": "GreatFairyFountain002",
+            "name": "Great Fairy Fountain #2: Hyrule Castle",
+            "link": "Ocarina of Time Fairy Fountains#Hyrule_Castle",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b7/OoTNS2-Great-Fairy-Fountain-02.jpg/640px-OoTNS2-Great-Fairy-Fountain-02.jpg",
+            "description": "Location: Located north of Hyrule Castle Town on the way to Hyrule Castle. Climb up the vines on the right side and then follow the path, jumping off beyond the large gate. There is a pathway on the right that has a large boulder that can be blown up with a Bomb. Blow it up and crawl through the hole.\nReward: Give an offering of 50 Rupees and the Great Fairy of Power will give Link the Gift of Improved Spin, which causes Link's spin attack to shoot out a wave of magic power.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -657.2,
+              2850.2
+            ],
+            "id": "GreatFairyFountain003",
+            "name": "Great Fairy Fountain #3: Zora Fountain",
+            "link": "Ocarina of Time Fairy Fountains#Zora_Fountain",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/OoTNS2-Great-Fairy-Fountain-03.jpg/640px-OoTNS2-Great-Fairy-Fountain-03.jpg",
+            "description": "Location: Located at the southeast corner of Zora Fountain, behind Lord Jabu-Jabu. Place a Bomb against the boulder to explode the wall, revealing the entrance.\nReward: Give an offering of 100 Rupees and the Great Fairy of Magic will give Link Farore's Wind, which allows Link to create a warp point in a dungeon and return to it later."
+          },
+          {
+            "coords": [
+              2039.3,
+              705.6
+            ],
+            "id": "GreatFairyFountain004",
+            "name": "Great Fairy Fountain #4: Death Mountain Crater",
+            "link": "Ocarina of Time Fairy Fountains#Death_Mountain_Crater",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/51/OoTNS2-Great-Fairy-Fountain-04.jpg/640px-OoTNS2-Great-Fairy-Fountain-04.jpg",
+            "description": "Location: After acquiring the Megaton Hammer from the Fire Temple, make your way to the west end of the Death Mountain Crater. Break up the series of large rocks with the Megaton Hammer and walk inside.\nReward: Give an offering of 200 Rupees and the Great Fairy of Wisdom will give Link the Gift of Doubled Magic, which doubles the capacity of his Magic Meter.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1324.4,
+              -3193.5
+            ],
+            "id": "GreatFairyFountain005",
+            "name": "Great Fairy Fountain #5: Evil Desert Colossus",
+            "link": "Ocarina of Time Fairy Fountains#Evil_Desert_Colossus",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/70/OoTNS2-Great-Fairy-Fountain-05.jpg/640px-OoTNS2-Great-Fairy-Fountain-05.jpg",
+            "description": "Location: Follow the wall on the north side of the Evil Desert Colossus to find a pair of palm trees with a cracked wall. Blast it open and head inside.\nReward: Give an offering of 300 Rupees and the Great Fairy of Magic will give Link Nayru's Love, which temporarily creates a barrier that prevents him from taking any damage."
+          },
+          {
+            "coords": [
+              966.8,
+              -710.9
+            ],
+            "id": "GreatFairyFountain006",
+            "name": "Great Fairy Fountain #6: Ganondorf's Castle",
+            "link": "Ocarina of Time Fairy Fountains#Ganondorf's_Castle",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/6c/OoTNS2-Great-Fairy-Fountain-06.jpg/640px-OoTNS2-Great-Fairy-Fountain-06.jpg",
+            "description": "Location: In the area just outside of Ganondorf's Castle, walk to the far end to find a massive pillar right up against the wall. After acquiring the Golden Gauntlets from within Ganondorf's Castle, Link will be able to remove it.\nReward: Give an offering of 500 Rupees and the Great Fairy of Courage will give Link the Gift of Halved Damage, which causes Link to take half the damage from all attacks.",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fairy Fountains",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "fairyfountain.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": [
+          {
+            "coords": [
+              -628.4,
+              1358.7
+            ],
+            "id": "FairyFountain001",
+            "name": "Fairy Fountain #1: Sacred Grove",
+            "link": "Ocarina of Time Fairy Fountains#Sacred_Grove",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3b/OoTNS2-Fairy-Fountain-01.jpg/640px-OoTNS2-Fairy-Fountain-01.jpg",
+            "description": "Location: Once you reach the staircase that leads up to Saria and the Forest Temple, turn around to find a ladder. Climb up and there is a small area in the center of the maze that has a hole. Drop down inside to find the Fairy Fountain."
+          },
+          {
+            "coords": [
+              349.2,
+              1442.1
+            ],
+            "id": "FairyFountain002",
+            "name": "Fairy Fountain #2: Graveyard",
+            "link": "Ocarina of Time Fairy Fountains#Graveyard",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ee/OoTNS2-Fairy-Fountain-02.jpg/640px-OoTNS2-Fairy-Fountain-02.jpg",
+            "description": "Location: There is a grave in the first row that has some flowers in front of it. It is the second grave from the left. Pull it back and drop into the hole beneath the grave to find the Fairy Fountain."
+          },
+          {
+            "coords": [
+              -322.0,
+              -131.6
+            ],
+            "id": "FairyFountain003",
+            "name": "Fairy Fountain #3: Hyrule Field",
+            "link": "Ocarina of Time Fairy Fountains#Hyrule_Field",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d1/OoTNS2-Fairy-Fountain-03.jpg/640px-OoTNS2-Fairy-Fountain-03.jpg",
+            "description": "Location: There is a Secret Grotto located just northeast of Lon Lon Ranch. Drop down into the hole to find the Fairy Fountain."
+          },
+          {
+            "coords": [
+              -64.8,
+              1177.4
+            ],
+            "id": "FairyFountain004",
+            "name": "Fairy Fountain #4: Zora River",
+            "link": "Ocarina of Time Fairy Fountains#Zora_River",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/34/OoTNS2-Fairy-Fountain-04.jpg/640px-OoTNS2-Fairy-Fountain-04.jpg",
+            "description": "Location: Found along the south-central portion of Zora River, on the higher ledge. Look for a boulder surrounded by small rocks. Blow it up and drop down to find the Fairy Fountain. As a child, use a Cucco to glide over from the east end of the river. As an adult, ride the bean plant if Link planted a Magic Bean as a child."
+          },
+          {
+            "coords": [
+              892.0,
+              -3318.2
+            ],
+            "id": "FairyFountain005",
+            "name": "Fairy Fountain #5: Evil Desert Colossus",
+            "link": "Ocarina of Time Fairy Fountains#Evil_Desert_Colossus_2",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b3/OoTNS2-Fairy-Fountain-05.jpg/640px-OoTNS2-Fairy-Fountain-05.jpg",
+            "description": "Location: At the south end of the Evil Desert Colossus, there is a dried-up pond. Navi will fly over to a nearby rock and turn green. Stand on this rock and play the Song of Storms, causing water to fill the Oasis and making a bunch of fairies appear."
+          },
+          {
+            "coords": [
+              3441.5,
+              -800.1
+            ],
+            "id": "FairyFountain006",
+            "name": "Fairy Fountain #6: Ganondorf's Castle",
+            "link": "Ocarina of Time Fairy Fountains#Ganondorf's_Castle_2",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4c/OoTNS2-Fairy-Fountain-06.jpg/640px-OoTNS2-Fairy-Fountain-06.jpg",
+            "description": "Location: In the room around Ganon's Tower, under the entrance, behind a fake wall that can be seen through with the Lenses of Truth.",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fairy Thoughts",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "fairythought.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": [
+          {
+            "coords": [
+              77.5,
+              152.2
+            ],
+            "id": "FairyThought001",
+            "name": "Fairy Thought #1: Northeast Ruins",
+            "link": "Ocarina of Time Fairy Thought Locations#Northeast_Ruins",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/64/Fairy-Thought-01.jpg/640px-Fairy-Thought-01.jpg",
+            "description": "Location: On the path between Hyrule Castle Town and Kakariko Village, within some ruins.\nMeaning: This gives Link advice to roll into trees. Oftentimes Rupees will fall out and, in some instances, Gold Skulltulas.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              155.8,
+              424.5
+            ],
+            "id": "FairyThought002",
+            "name": "Fairy Thought #2: Wagon Near Kakariko Village",
+            "link": "Ocarina of Time Fairy Thought Locations#Wagon_Near_Kakariko_Village",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c4/Fairy-Thought-02.jpg/640px-Fairy-Thought-02.jpg",
+            "description": "Location: On the wagon just outside of Kakariko Village.\nMeaning: This hints that there are Bugs nearby. Link can slash the bushes just to the east to find a bunch of them.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              188.4,
+              -296.3
+            ],
+            "id": "FairyThought003",
+            "name": "Fairy Thought #3: West of Castle Town",
+            "link": "Ocarina of Time Fairy Thought Locations#West_of_Castle_Town",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/ba/Fairy-Thought-03.jpg/640px-Fairy-Thought-03.jpg",
+            "description": "Location: Located just west of the drawbridge that leads to Hyrule Castle Town. It is on the north side of the stream.\nMeaning: This teaches Link to roll into boxes. Link can roll into the nearby crate to get a Green Rupee. In other circumstances, Link can roll into wooden boxes to get Gold Skulltulas.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              136.2,
+              -537.6
+            ],
+            "id": "FairyThought004",
+            "name": "Fairy Thought #4: Northwest Corner",
+            "link": "Ocarina of Time Fairy Thought Locations#Northwest_Corner",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f9/Fairy-Thought-04.jpg/640px-Fairy-Thought-04.jpg",
+            "description": "Location: Found at the far northwest portion of Hyrule Field, just south of the river.\nMeaning: This gives Link the hint that Peahats are weak against fire. Link can use Din's Fire and defeat a Peahat with a single hit.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -625.3,
+              -624.0
+            ],
+            "id": "FairyThought005",
+            "name": "Fairy Thought #5: West of Lon Lon Ranch",
+            "link": "Ocarina of Time Fairy Thought Locations#West_of_Lon_Lon_Ranch",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/cb/Fairy-Thought-05.jpg/640px-Fairy-Thought-05.jpg",
+            "description": "Location: Found just west of Lon Lon Ranch on the outside of the storage building of the ranch.\nMeaning: This gives Link the hint to play the Sun's Song. Play the song and Link will receive a Full Recovery."
+          },
+          {
+            "coords": [
+              -1104.7,
+              -112.0
+            ],
+            "id": "FairyThought006",
+            "name": "Fairy Thought #6: South End Archway",
+            "link": "Ocarina of Time Fairy Thought Locations#South_End_Archway",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/dc/Fairy-Thought-06.jpg/640px-Fairy-Thought-06.jpg",
+            "description": "Location: Found at the far south end of Hyrule Field, on a broken archway.\nMeaning: This gives Link the hint to pull out a Deku Stick. The nearby butterfly will flap its wings before turning into a fairy and replenishing some of Link's health.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -377.4,
+              501.1
+            ],
+            "id": "FairyThought007",
+            "name": "Fairy Thought #7: East End Campsite",
+            "link": "Ocarina of Time Fairy Thought Locations#East_End_Campsite",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8e/Fairy-Thought-07.jpg/640px-Fairy-Thought-07.jpg",
+            "description": "Location: Found at the far east end of Hyrule Field, near the campsite, between the entrance of Kokiri Forest and Zora River.\nMeaning: This is a hint for the nearby Secret Grotto, where there are some Blue Rupees in the small puddles of water.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -905.7,
+              37.9
+            ],
+            "id": "FairyThought008",
+            "name": "Fairy Thought #8: Southeast Grotto (Child)",
+            "link": "Ocarina of Time Fairy Thought Locations#Southeast_Grotto_(Child)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/85/Fairy-Thought-08.jpg/640px-Fairy-Thought-08.jpg",
+            "description": "Location: Found at the southeast part of Hyrule Field, inside of the Secret Grotto that is surrounded by some very shallow water. Use a Bomb to enter the grotto.\nMeaning: This is part of a two-part quest. In this grotto there is a Skulltula on the wall. Link must defeat the Skulltula. Later, he can return to this grotto as an adult and will find a Gold Skulltula.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -892.7,
+              36.4
+            ],
+            "id": "FairyThought009",
+            "name": "Fairy Thought #9: Southeast Grotto (Adult)",
+            "link": "Ocarina of Time Fairy Thought Locations#Southeast_Grotto_(Adult)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/93/Fairy-Thought-09.jpg/640px-Fairy-Thought-09.jpg",
+            "description": "Location: Found at the southeast part of Hyrule Field, inside of the Secret Grotto that is surrounded by some very shallow water. This is the same grotto where a Fairy Thought was found as a child.\nMeaning: After first visiting this same grotto as a child and defeating the regular Skulltula, Link can enter this grotto as an adult and the Fairy Thought changes. The fairy hints at a nearby Gold Skulltula. Link can roll into the wooden crate to find the Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              155.8,
+              41.3
+            ],
+            "id": "FairyThought010",
+            "name": "Fairy Thought #10: East of Castle Town",
+            "link": "Ocarina of Time Fairy Thought Locations#East_of_Castle_Town",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/09/Fairy-Thought-10.jpg/640px-Fairy-Thought-10.jpg",
+            "description": "Location: Found just east of the broken drawbridge outside of Hyrule Castle Town as an adult. It is on a tree, north of the stream.\nMeaning: Just to the southwest of the Fairy Thought, there is a Secret Grotto with a Business Scrub inside. You can tell him the password, but he just sold his last good. Return to this same grotto as a child and say the password \"Sell somethin', will ya?\" The Business Scrub will then offer to sell Link a Piece of Heart for 100 Rupees.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -223.4,
+              -811.3
+            ],
+            "id": "FairyThought011",
+            "name": "Fairy Thought #11: West End Near Gerudo Valley",
+            "link": "Ocarina of Time Fairy Thought Locations#West_End_Near_Gerudo_Valley",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a5/Fairy-Thought-11.jpg/640px-Fairy-Thought-11.jpg",
+            "description": "Location: Found at the west end of Hyrule Field, underneath the overhangs that are found near the entrance to Gerudo Valley. As an adult, there is an opened Treasure Chest.\nMeaning: The chest next to the Fairy Thought is already opened. However, after reading the Fairy Thought, Link can return here as a child, where he can then open the chest, which contains a Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -430.8,
+              -405.5
+            ],
+            "id": "FairyThought012",
+            "name": "Fairy Thought #12: Lon Lon Ranch",
+            "link": "Ocarina of Time Fairy Thought Locations#Lon_Lon_Ranch",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/cf/Fairy-Thought-12.jpg/640px-Fairy-Thought-12.jpg",
+            "description": "Location: Found on the outside of the barn within Lon Lon Ranch.\nMeaning: The thought gives importance to Epona's Song, seemingly encouraging players to speak with Malon to learn it. It also hints at playing the song for a Cow, which causes the animal to produce Lon Lon Milk.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -2077.9,
+              -1512.6
+            ],
+            "id": "FairyThought013",
+            "name": "Fairy Thought #13: Lake Hylia",
+            "link": "Ocarina of Time Fairy Thought Locations#Lake_Hylia",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/7e/Fairy-Thought-13.jpg/640px-Fairy-Thought-13.jpg",
+            "description": "Location: Found at the west end of Lake Hylia.\nMeaning: The thought talks about the nearby pots that are against the wall. One of the pots has a Fairy inside that can be captured in a Bottle.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              354.2,
+              1598.3
+            ],
+            "id": "FairyThought014",
+            "name": "Fairy Thought #14: Tomb of the Royal Family Gravestone",
+            "link": "Ocarina of Time Fairy Thought Locations#Tomb_of_the_Royal_Family_Gravestone",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/88/Fairy-Thought-14.jpg/640px-Fairy-Thought-14.jpg",
+            "description": "Location: Found at the far east end of the Graveyard on the tombstone of the Tomb of the Royal Family.\nMeaning: The thought hints that Link can play the Sun's Song when confronting ReDeads. This will freeze them in place, allowing Link to run by them or defeat them.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              358.6,
+              1616.1
+            ],
+            "id": "FairyThought015",
+            "name": "Fairy Thought #15: Tomb of the Royal Family Interior",
+            "link": "Ocarina of Time Fairy Thought Locations#Tomb_of_the_Royal_Family_Interior",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/31/Fairy-Thought-15.jpg/640px-Fairy-Thought-15.jpg",
+            "description": "Location: Found inside the Tomb of the Royal Family within the Graveyard.\nMeaning: The thought hints that Link can play the Sun's Song and receive a Full Recovery.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1142.1,
+              1044.7
+            ],
+            "id": "FairyThought016",
+            "name": "Fairy Thought #16: Death Mountain Trail",
+            "link": "Ocarina of Time Fairy Thought Locations#Death_Mountain_Trail",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b4/Fairy-Thought-16.jpg/640px-Fairy-Thought-16.jpg",
+            "description": "Location: Found just outside of Goron City on the Death Mountain Trail, on the lower ledge to the east.\nMeaning: The thought hints that Link can play the Song of Storms when he sees a spinning leaf on the ground. This leads to several Secret Grotto locations throughout the overworld, including one right next to this Fairy Thought.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              3.4,
+              1067.9
+            ],
+            "id": "FairyThought017",
+            "name": "Fairy Thought #17: Zora River",
+            "link": "Ocarina of Time Fairy Thought Locations#Zora_River",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/92/Fairy-Thought-17.jpg/640px-Fairy-Thought-17.jpg",
+            "description": "Location: Found on a cliff near the first half of Zora River. Navigate the river until you see the broken bridge and drop down to find the thought.\nMeaning: The thought hints that Link can drop a Bug whenever he sees a Fresh Soil spot, including one near the Bean Seller in Zora River. This causes a Gold Skulltula to appear.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -3491.2,
+              2528.3
+            ],
+            "id": "FairyThought018",
+            "name": "Fairy Thought #18: Forest Temple",
+            "link": "Ocarina of Time Fairy Thought Locations#Forest_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/76/Fairy-Thought-18.jpg/640px-Fairy-Thought-18.jpg",
+            "description": "Location: Found on the 3F of the Forest Temple at the far northeast corner of the map. It is located in the room just before the second winding hallway, after traveling through the series of blue rooms where Link fought Beth.\nMeaning: The thought hints that Link can play the Sun's Song in order to receive a Full Recovery.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3658.2,
+              2844.9
+            ],
+            "id": "FairyThought019",
+            "name": "Fairy Thought #19: Fire Temple",
+            "link": "Ocarina of Time Fairy Thought Locations#Fire_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2d/Fairy-Thought-19.jpg/640px-Fairy-Thought-19.jpg",
+            "description": "Location: Found against the west wall in the Fire Temple, in the same room where Link acquires the Megaton Hammer.\nMeaning: The thought hints that Link can play the Sun's Song in order to receive a Full Recovery.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1632.3,
+              3897.1
+            ],
+            "id": "FairyThought020",
+            "name": "Fairy Thought #20: Ice Cavern",
+            "link": "Ocarina of Time Fairy Thought Locations#Ice_Cavern",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d1/Fairy-Thought-20.jpg/640px-Fairy-Thought-20.jpg",
+            "description": "Location: Found in the east corridor of the Ice Cavern. It is located behind the Red Ice next to the chest that contains the Compass.\nMeaning: The thought hints that Link can play the Sun's Song in order to receive a Full Recovery.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2042.4,
+              -3794.4
+            ],
+            "id": "FairyThought021",
+            "name": "Fairy Thought #21: Water Temple",
+            "link": "Ocarina of Time Fairy Thought Locations#Water_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/20/Fairy-Thought-21.jpg/640px-Fairy-Thought-21.jpg",
+            "description": "Location: From the central chamber, raise the water to the highest level and head through the door to the west on the 3F. While using the Hookshot on the targets, Link can jump to the stationary platform on the right to find the Fairy Thought.\nMeaning: The thought hints that Link can play the Sun's Song in order to receive a Full Recovery.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              523.6,
+              3223.1
+            ],
+            "id": "FairyThought022",
+            "name": "Fairy Thought #22: Bottom of the Well",
+            "link": "Ocarina of Time Fairy Thought Locations#Bottom_of_the_Well",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1c/Fairy-Thought-22.jpg/640px-Fairy-Thought-22.jpg",
+            "description": "Location: Found in the large room at the west side of the Bottom of the Well. One of the caskets on the north side of the room can be burned to find the Fairy Thought.\nMeaning: The thought hints that Link can play the Song of Storms in order to receive a Full Recovery.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1759.5,
+              3635.0
+            ],
+            "id": "FairyThought023",
+            "name": "Fairy Thought #23: Shadow Temple",
+            "link": "Ocarina of Time Fairy Thought Locations#Shadow_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/33/Fairy-Thought-23.jpg/640px-Fairy-Thought-23.jpg",
+            "description": "Location: Found in the room with the giant spike platforms that slam down onto the ground. Link can push the large block to prevent them from smashing him. In the prison cell-like structure at the north side of the room, the Fairy Thought is on the wall.\nMeaning: The thought hints that Link can play the Song of Storms in order to receive a Full Recovery.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1162.1,
+              -3641.9
+            ],
+            "id": "FairyThought024",
+            "name": "Fairy Thought #24: Evil Desert Colossus",
+            "link": "Ocarina of Time Fairy Thought Locations#Evil_Desert_Colossus",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d6/Fairy-Thought-24.jpg/640px-Fairy-Thought-24.jpg",
+            "description": "Location: Found in the Evil Desert Colossus, while Link is traveling through the Spirit Temple. As either a child or adult, once Link reaches the Silver Gauntlets or Mirror Shield, in the chests that are outside, he can drop down slightly to the area in the center, where the Fairy Thought is located.\nMeaning: The thought hints that Link can play the Song of Storms in order to receive a Full Recovery."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fresh Soil",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "freshsoil.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": [
+          {
+            "coords": [
+              -74.0,
+              928.4
+            ],
+            "id": "FreshSoil001",
+            "name": "Fresh Soil #1: Zora River",
+            "link": "Ocarina of Time Fresh Soil Locations#Zora_River",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/54/OoT-Fresh-Soil-01-1.jpg/640px-OoT-Fresh-Soil-01-1.jpg",
+            "description": "Location: Found in the Zora River immediately next to the Bean Seller who sells Link the Magic Beans.\nReward: The bean plant provides easy access to the higher plateau at the south part of the river. This gives Link access to a couple of Secret Grottos as well as a Gold Skulltula. The plant travels further along the river before coming back. It stops right by one of the platforms that rise up in the middle of the river, which has a Piece of Heart. All of these locations and rewards are accessible without the bean plant, so it is not required."
+          },
+          {
+            "coords": [
+              417.1,
+              1383.8
+            ],
+            "id": "FreshSoil002",
+            "name": "Fresh Soil #2: Graveyard",
+            "link": "Ocarina of Time Fresh Soil Locations#Graveyard",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d3/OoT-Fresh-Soil-02-1.jpg/640px-OoT-Fresh-Soil-02-1.jpg",
+            "description": "Location: Found in the Graveyard. The Fresh Soil can be found up on the left side of the Graveyard by a tree and some gravestones.\nReward: The bean plant just rises up a few feet, allowing Link to reach a higher ledge where a Piece of Heart is located."
+          },
+          {
+            "coords": [
+              -1881.2,
+              1461.1
+            ],
+            "id": "FreshSoil003",
+            "name": "Fresh Soil #3: Kokiri Forest",
+            "link": "Ocarina of Time Fresh Soil Locations#Kokiri_Forest",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/43/OoT-Fresh-Soil-03-1.jpg/640px-OoT-Fresh-Soil-03-1.jpg",
+            "description": "Location: Found just beyond the Kokiri Shop.\nReward: The leaf takes you on a tour of Kokiri Forest but eventually stops just above where the leaf started. There is a Purple Rupee and some Green Rupees, worth 57 Rupees in total."
+          },
+          {
+            "coords": [
+              -1342.0,
+              1193.9
+            ],
+            "id": "FreshSoil004",
+            "name": "Fresh Soil #4: Lost Woods",
+            "link": "Ocarina of Time Fresh Soil Locations#Lost_Woods",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d1/OoT-Fresh-Soil-04-1.jpg/640px-OoT-Fresh-Soil-04-1.jpg",
+            "description": "Location: From the entrance of the Lost Woods, take a left and then another left.\nReward: The leaf takes you to a treasure chest that contains a Purple Rupee."
+          },
+          {
+            "coords": [
+              -1114.6,
+              1335.8
+            ],
+            "id": "FreshSoil005",
+            "name": "Fresh Soil #5: Lost Woods",
+            "link": "Ocarina of Time Fresh Soil Locations#Lost_Woods_2",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/19/OoT-Fresh-Soil-05-1.jpg/640px-OoT-Fresh-Soil-05-1.jpg",
+            "description": "Location: From the entrance of the Lost Woods, head right, left, right, left, and left again.\nReward: The leaf moves around for a bit but settles just above where the Fresh Soil is. There is a Gold Skulltula on the higher ledge."
+          },
+          {
+            "coords": [
+              1142.6,
+              883.7
+            ],
+            "id": "FreshSoil006",
+            "name": "Fresh Soil #6: Death Mountain Trail",
+            "link": "Ocarina of Time Fresh Soil Locations#Death_Mountain_Trail",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e6/OoT-Fresh-Soil-06-1.jpg/640px-OoT-Fresh-Soil-06-1.jpg",
+            "description": "Location: Found right at the entrance to Dodongo Cavern.\nReward: The bean plant raises Link up to a higher ledge where a Piece of Heart is located. Additionally, the bean plant carries Link near the entrance of Goron City."
+          },
+          {
+            "coords": [
+              -1349.9,
+              -858.4
+            ],
+            "id": "FreshSoil007",
+            "name": "Fresh Soil #7: Lake Hylia",
+            "link": "Ocarina of Time Fresh Soil Locations#Lake_Hylia",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/OoT-Fresh-Soil-07-1.jpg/640px-OoT-Fresh-Soil-07-1.jpg",
+            "description": "Location: Found next to the Lakeside Laboratory in Lake Hylia.\nReward: The bean plant first carries Link over to the Fishing Pond. After Link clears the Water Temple, the water level is high enough for Link to reach the Fishing Pond himself. The bean plant then takes a trip around Lake Hylia. It stops on the roof of the Lakeside Laboratory. From the rooftop, Link can climb up to find a Piece of Heart. It is not required in either instance, as Link can reach both the Fishing Pond and the roof of the Lakeside Laboratory by playing the Scarecrow Song and summoning Pierre."
+          },
+          {
+            "coords": [
+              -79.8,
+              -1659.4
+            ],
+            "id": "FreshSoil008",
+            "name": "Fresh Soil #8: Gerudo Valley",
+            "link": "Ocarina of Time Fresh Soil Locations#Gerudo_Valley",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2b/OoT-Fresh-Soil-08-1.jpg/640px-OoT-Fresh-Soil-08-1.jpg",
+            "description": "Location: Found way down below in Gerudo Valley on the west side of the river.\nReward: The bean plant carries Link back up to the top of Gerudo Valley before taking him to the waterfall, where there is a Piece of Heart. However, Link is able to simply walk behind the waterfall without the need of a bean plant."
+          },
+          {
+            "coords": [
+              2184.9,
+              937.6
+            ],
+            "id": "FreshSoil009",
+            "name": "Fresh Soil #9: Death Mountain Crater",
+            "link": "Ocarina of Time Fresh Soil Locations#Death_Mountain_Crater",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/da/OoT-Fresh-Soil-09-1.jpg/640px-OoT-Fresh-Soil-09-1.jpg",
+            "description": "Location: Found at the north end of the Death Mountain Crater. Link will first need to learn the Bolero of Fire as an adult.\nReward: The plant carries Link up to the two peaks within the crater, where a Piece of Heart can be found. The plant also moves to the south end of the crater, where there is another Piece of Heart. However, this second Piece of Heart is accessible by simply climbing down the wall, which Link could do as either a child or an adult."
+          },
+          {
+            "coords": [
+              1139.3,
+              -3636.6
+            ],
+            "id": "FreshSoil010",
+            "name": "Fresh Soil #10: Evil Desert Colossus",
+            "link": "Ocarina of Time Fresh Soil Locations#Evil_Desert_Colossus",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1f/OoT-Fresh-Soil-10-1.jpg/640px-OoT-Fresh-Soil-10-1.jpg",
+            "description": "Location: Found right at the entrance to the Spirit Temple.\nReward: The bean plant carries Link around the desert, first stopping at the higher plateau to the southeast, where there are some Rupees under the rocks. It then travels to the plateau at the northeast, where there is a Gold Skulltula at nighttime. It then comes back and stops right by the archway that is in front of the Spirit Temple, which has a Piece of Heart."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Scarecrow Locations",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "scarecrow.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": [
+          {
+            "coords": [
+              -736.2,
+              1338.6
+            ],
+            "id": "ScarecrowLocation001",
+            "name": "Scarecrow #1: Sacred Grove",
+            "link": "Ocarina of Time Scarecrow Song Locations#Sacred_Grove",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/5b/OoT-Scarecrow-01.jpg/640px-OoT-Scarecrow-01.jpg",
+            "description": "Location: When Link arrives at the Sacred Grove, he can play the Scarecrow Song and summon Pierre on the higher platform.\nPurpose: This allows Link to reach the higher ledge, where he can jump across, completely avoiding the maze of Moblins.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -3547.7,
+              3596.7
+            ],
+            "id": "ScarecrowLocation002",
+            "name": "Scarecrow #2: Forest Temple",
+            "link": "Ocarina of Time Scarecrow Song Locations#Forest_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/30/OoT-Scarecrow-02.jpg/640px-OoT-Scarecrow-02.jpg",
+            "description": "Location: Found late in the temple after Link has cleared two of the Ghost Sisters. When Link drops down the hole, arriving in a checkerboard room, he can take the alternative path to find himself back in the northeast courtyard. From here, look up and play the Scarecrow Song to summon Pierre.\nPurpose: Link can Hookshot up to the top of the area to find a Gold Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3133.8,
+              985.7
+            ],
+            "id": "ScarecrowLocation003",
+            "name": "Scarecrow #3: Dodongo Cavern",
+            "link": "Ocarina of Time Scarecrow Song Locations#Dodongo_Cavern",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/bc/OoT-Scarecrow-03.jpg/640px-OoT-Scarecrow-03.jpg",
+            "description": "Location: Return to Dodongo Cavern as an adult. From the dungeon's entrance, head through the corridor at the southeast part of the main room. Along the north wall, there is a higher ledge where Link can play the Scarecrow Song to summon Pierre.\nPurpose: Up in the cubby hole, there is a Gold Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              2204.2,
+              1076.4
+            ],
+            "id": "ScarecrowLocation004",
+            "name": "Scarecrow #4: Death Mountain Crater",
+            "link": "Ocarina of Time Scarecrow Song Locations#Death_Mountain_Crater",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/aa/OoT-Scarecrow-04.jpg/640px-OoT-Scarecrow-04.jpg",
+            "description": "Location: From the pedestal where Link warps after playing the Bolero of Fire, Hookshot to the target to the east. From there, Link can play the Scarecrow Song and summon Pierre.\nPurpose: This leads past a number of Red Bubbles to a second spot where Pierre can be summoned.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              2101.6,
+              1026.9
+            ],
+            "id": "ScarecrowLocation005",
+            "name": "Scarecrow #5: Death Mountain Crater",
+            "link": "Ocarina of Time Scarecrow Song Locations#Death_Mountain_Crater",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/95/OoT-Scarecrow-05.jpg/640px-OoT-Scarecrow-05.jpg",
+            "description": "Location: After using the first Scarecrow location in the crater and encountering a number of Red Bubbles, Link can play the Scarecrow Song again to summon Pierre.\nPurpose: This eventually leads to a collection of six Green Rupees and a Purple Rupee, totaling 56 Rupees.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3343.6,
+              3151.3
+            ],
+            "id": "ScarecrowLocation006",
+            "name": "Scarecrow #6: Fire Temple",
+            "link": "Ocarina of Time Scarecrow Song Locations#Fire_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1a/OoT-Scarecrow-06.jpg/640px-OoT-Scarecrow-06.jpg",
+            "description": "Location: Found on the 3F of the Fire Temple. When standing on the higher elevation at the northeast part of the room, Link can look up and play the Scarecrow Song to summon Pierre.\nPurpose: From there, Link can target an elevator that takes him up to some higher floors. This eventually leads to two Gold Skulltulas and three Red Rupees.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -430.2,
+              2703.4
+            ],
+            "id": "ScarecrowLocation007",
+            "name": "Scarecrow #7: Zora Fountain",
+            "link": "Ocarina of Time Scarecrow Song Locations#Zora_Fountain",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e1/OoT-Scarecrow-07.jpg/640px-OoT-Scarecrow-07.jpg",
+            "description": "Location: Pierre can be summoned on top of the platform that sits on two pillars, just ahead and to the right when entering Zora Fountain.\nPurpose: This leads to a treasure chest that contains a Red Rupee.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1928.7,
+              -1106.3
+            ],
+            "id": "ScarecrowLocation008",
+            "name": "Scarecrow #8: Lake Hylia (Island)",
+            "link": "Ocarina of Time Scarecrow Song Locations#Lake_Hylia_(Island)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/73/OoT-Scarecrow-08.jpg/640px-OoT-Scarecrow-08.jpg",
+            "description": "Location: After warping to Lake Hylia with the Serenade of Water, there is a small island just to the southwest. Before Lake Hylia is filled back up with water, Link can play the Scarecrow Song to summon Pierre.\nPurpose: The island has a Red Rupee on it and some grass that can be chopped down.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1629.0,
+              -559.4
+            ],
+            "id": "ScarecrowLocation009",
+            "name": "Scarecrow #9: Lake Hylia (Fishing Pond)",
+            "link": "Ocarina of Time Scarecrow Song Locations#Lake_Hylia_(Fishing_Pond)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/20/OoT-Scarecrow-09.jpg/640px-OoT-Scarecrow-09.jpg",
+            "description": "Location: Pierre can be summoned just in front of the Fishing Pond.\nPurpose: Before completing the Water Temple, Link cannot swim over to the Fishing Pond. He can only reach it by either using Pierre, or by planting a Magic Bean and riding the leaf.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -2101.7,
+              -3689.8
+            ],
+            "id": "ScarecrowLocation010",
+            "name": "Scarecrow #10: Water Temple",
+            "link": "Ocarina of Time Scarecrow Song Locations#Water_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d8/OoT-Scarecrow-10.jpg/640px-OoT-Scarecrow-10.jpg",
+            "description": "Location: After raising the water level to the highest level within the Water Temple, Link can play the Scarecrow Song and summon Pierre.\nPurpose: This allows Link to quickly reach Pierre if he needs to raise the water level again. It has minimal actual usage unless players get completely lost and forget to collect important keys.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1374.1,
+              -909.5
+            ],
+            "id": "ScarecrowLocation011",
+            "name": "Scarecrow #11: Lake Hylia (Lakeside Laboratory)",
+            "link": "Ocarina of Time Scarecrow Song Locations#Lake_Hylia_(Lakeside_Laboratory)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/6d/OoT-Scarecrow-11.jpg/640px-OoT-Scarecrow-11.jpg",
+            "description": "Location: When standing on the higher level just northwest of the Lakeside Laboratory, play the Scarecrow Song to summon Pierre.\nPurpose: Link can use the Longshot to get on top of the building, and then climb up the ladder to reach the Piece of Heart. Alternatively, if Link planted a Magic Bean as a child, he can ride the bean leaf to get on top of the building.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1460.9,
+              3717.9
+            ],
+            "id": "ScarecrowLocation012",
+            "name": "Scarecrow #12: Shadow Temple (Ferry Boat)",
+            "link": "Ocarina of Time Scarecrow Song Locations#Shadow_Temple_(Ferry_Boat)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/93/OoT-Scarecrow-12.jpg/640px-OoT-Scarecrow-12.jpg",
+            "description": "Location: Just before getting on the giant ferry boat, Link is able to play the Scarecrow Song and summon Pierre on the higher platform to the southwest of the boat.\nPurpose: This allows Link to get a Gold Skulltula.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1430.0,
+              3228.3
+            ],
+            "id": "ScarecrowLocation013",
+            "name": "Scarecrow #13: Shadow Temple (Fairy)",
+            "link": "Ocarina of Time Scarecrow Song Locations#Shadow_Temple_(Fairy)",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/af/OoT-Scarecrow-13.jpg/640px-OoT-Scarecrow-13.jpg",
+            "description": "Location: After riding the giant ferry boat and smashing the large pillar, creating a bridge over the gap, Link can stand on the other bridge, to the west. From here, look up at the higher ledge to the west and play the Scarecrow Song to summon Pierre.\nPurpose: There is a series of pots here, one of which has a Fairy that Link can capture in a Bottle.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              768.0,
+              -1822.7
+            ],
+            "id": "ScarecrowLocation014",
+            "name": "Scarecrow #14: Gerudo Fortress",
+            "link": "Ocarina of Time Scarecrow Song Locations#Gerudo_Fortress",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d6/OoT-Scarecrow-14.jpg/640px-OoT-Scarecrow-14.jpg",
+            "description": "Location: At the very top of Gerudo Fortress, there is a location where Link can play the Scarecrow Song to summon Pierre.\nPurpose: Link can Hookshot across and reach the chest here to find a Piece of Heart. Alternatively, he can climb the large ladder found by the door outside the prison cell and use the Longshot to target the treasure chest.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              3752.2,
+              -3327.2
+            ],
+            "id": "ScarecrowLocation015",
+            "name": "Scarecrow #15: Spirit Temple",
+            "link": "Ocarina of Time Scarecrow Song Locations#Spirit_Temple",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c4/OoT-Scarecrow-15.jpg/640px-OoT-Scarecrow-15.jpg",
+            "description": "Location: In the large central chamber of the Spirit Temple, Link can play the Scarecrow Song to summon Pierre on the corner platform.\nPurpose: Link can use the Longshot to reach Pierre, where a Gold Skulltula can be found.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -506.8,
+              -3691.1
+            ],
+            "id": "ScarecrowLocation016",
+            "name": "Scarecrow #16: Gerudo Proving Grounds",
+            "link": "Ocarina of Time Scarecrow Song Locations#Gerudo_Proving_Grounds",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/63/OoT-Scarecrow-16.jpg/640px-OoT-Scarecrow-16.jpg",
+            "description": "Location: In the circular room that has lava, shoot all of the eye targets on the lower floor to unlock the door on the higher level. Link is then able to play the Scarecrow Song and summon Pierre.\nPurpose: Link can Hookshot to Pierre and reach the opened door. Alternatively, Link would have to move clockwise around almost the entire dungeon to get back to this room on the higher ledge.",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -33,7 +33,7 @@ export class ZDMarker extends Marker {
     });
     this.id = json.id;
     this.name = json.name ?? layer.name;
-    this.tags = json.tags ?? [];
+    this.tags = [...(json.tags ?? [])]; // copy, since "Completed" gets added to it
     this.layer = layer;
     this.zoomAdjustedCoords = json.zoomAdjustedCoords;
     if (layer.showLabelForZoomLevel != undefined) {
@@ -47,7 +47,8 @@ export class ZDMarker extends Marker {
   public static fromJSON(
     json: Schema.Marker,
     layer: Layer,
-    wiki: WikiConnector
+    wiki: WikiConnector,
+    directory: string
   ): ZDMarker {
     const marker = new ZDMarker(json, json.coords, layer);
 
@@ -57,6 +58,12 @@ export class ZDMarker extends Marker {
         name: marker.name,
         link: json.link ?? layer.link,
         infoSource: layer.infoSource,
+        imageUrl: json.image
+          ? ZDMarker.getImageUrl(json.image, directory)
+          : undefined,
+        description: json.description,
+        // e.g. "Child Only"
+        restriction: json.tags?.find((t) => t.endsWith(" Only")),
         coords: json.elv
           ? [json.coords[1], json.coords[0], json.elv]
           : undefined,
@@ -93,6 +100,14 @@ export class ZDMarker extends Marker {
     }
 
     return marker;
+  }
+
+  private static getImageUrl(image: string, directory: string): string {
+    return /^(https?:)?\//.test(image)
+      ? image
+      : `${import.meta.env.BASE_URL}${directory}/images/${encodeURIComponent(
+          image
+        )}`;
   }
 
   public addToTileContainer(container: MarkerContainer): void {

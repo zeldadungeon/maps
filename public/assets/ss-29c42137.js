@@ -1,0 +1,1 @@
+import{Z as a}from"./ZDMap-9bcde02c.js";window.onload=()=>{const e=a.create({directory:"ss",gameTitle:"Skyward Sword",mapSizePixels:500,tileSizePixels:125,center:[0,0]});e.addMapLayer(),e.addControls()};
