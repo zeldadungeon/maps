@@ -1332,22 +1332,7 @@
     ]
   },
   {
-    "name": "Dungeon",
-    "source": "summary",
-    "layers": [
-      {
-        "minZoom": 1,
-        "icon": {
-          "url": "dungeon.png",
-          "width": 30,
-          "height": 21
-        },
-        "markers": []
-      }
-    ]
-  },
-  {
-    "name": "Piece of Heart",
+    "name": "Heart Pieces",
     "source": "summary",
     "layers": [
       {
@@ -3238,47 +3223,178 @@
     ]
   },
   {
-    "name": "Great Fairy Fountain",
+    "name": "Great Fairy Fountains",
     "source": "summary",
     "layers": [
       {
         "minZoom": 1,
         "icon": {
-          "url": "gf.png",
-          "width": 32,
-          "height": 32
+          "url": "greatfairyfountain.png",
+          "width": 28,
+          "height": 28
         },
-        "markers": []
+        "markers": [
+          {
+            "coords": [
+              1610.3,
+              1019.9
+            ],
+            "id": "GreatFairyFountain001",
+            "name": "Great Fairy Fountain #1: Death Mountain Trail",
+            "link": "Ocarina of Time Fairy Fountains#Death_Mountain_Trail",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/92/OoTNS2-Great-Fairy-Fountain-01.jpg/640px-OoTNS2-Great-Fairy-Fountain-01.jpg",
+            "description": "Location: Located at the very peak of the Death Mountain Trail, just outside the Death Mountain Crater. Link will first need to complete Dodongo Cavern and acquire the Bomb Bag. Use a Bomb to blow up the wall on the left side that is just behind Kaepora Gaebora.\nReward: Give an offering of 25 Rupees and the Great Fairy of Magic will give Link Din's Fire, which also grants Link a Magic Meter."
+          },
+          {
+            "coords": [
+              1021.0,
+              134.7
+            ],
+            "id": "GreatFairyFountain002",
+            "name": "Great Fairy Fountain #2: Hyrule Castle",
+            "link": "Ocarina of Time Fairy Fountains#Hyrule_Castle",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b7/OoTNS2-Great-Fairy-Fountain-02.jpg/640px-OoTNS2-Great-Fairy-Fountain-02.jpg",
+            "description": "Location: Located north of Hyrule Castle Town on the way to Hyrule Castle. Climb up the vines on the right side and then follow the path, jumping off beyond the large gate. There is a pathway on the right that has a large boulder that can be blown up with a Bomb. Blow it up and crawl through the hole.\nReward: Give an offering of 50 Rupees and the Great Fairy of Power will give Link the Gift of Improved Spin, which causes Link's spin attack to shoot out a wave of magic power.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -657.2,
+              2850.2
+            ],
+            "id": "GreatFairyFountain003",
+            "name": "Great Fairy Fountain #3: Zora Fountain",
+            "link": "Ocarina of Time Fairy Fountains#Zora_Fountain",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/OoTNS2-Great-Fairy-Fountain-03.jpg/640px-OoTNS2-Great-Fairy-Fountain-03.jpg",
+            "description": "Location: Located at the southeast corner of Zora Fountain, behind Lord Jabu-Jabu. Place a Bomb against the boulder to explode the wall, revealing the entrance.\nReward: Give an offering of 100 Rupees and the Great Fairy of Magic will give Link Farore's Wind, which allows Link to create a warp point in a dungeon and return to it later."
+          },
+          {
+            "coords": [
+              2039.3,
+              705.6
+            ],
+            "id": "GreatFairyFountain004",
+            "name": "Great Fairy Fountain #4: Death Mountain Crater",
+            "link": "Ocarina of Time Fairy Fountains#Death_Mountain_Crater",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/51/OoTNS2-Great-Fairy-Fountain-04.jpg/640px-OoTNS2-Great-Fairy-Fountain-04.jpg",
+            "description": "Location: After acquiring the Megaton Hammer from the Fire Temple, make your way to the west end of the Death Mountain Crater. Break up the series of large rocks with the Megaton Hammer and walk inside.\nReward: Give an offering of 200 Rupees and the Great Fairy of Wisdom will give Link the Gift of Doubled Magic, which doubles the capacity of his Magic Meter.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1324.4,
+              -3193.5
+            ],
+            "id": "GreatFairyFountain005",
+            "name": "Great Fairy Fountain #5: Evil Desert Colossus",
+            "link": "Ocarina of Time Fairy Fountains#Evil_Desert_Colossus",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/70/OoTNS2-Great-Fairy-Fountain-05.jpg/640px-OoTNS2-Great-Fairy-Fountain-05.jpg",
+            "description": "Location: Follow the wall on the north side of the Evil Desert Colossus to find a pair of palm trees with a cracked wall. Blast it open and head inside.\nReward: Give an offering of 300 Rupees and the Great Fairy of Magic will give Link Nayru's Love, which temporarily creates a barrier that prevents him from taking any damage."
+          },
+          {
+            "coords": [
+              966.8,
+              -710.9
+            ],
+            "id": "GreatFairyFountain006",
+            "name": "Great Fairy Fountain #6: Ganondorf's Castle",
+            "link": "Ocarina of Time Fairy Fountains#Ganondorf's_Castle",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/6c/OoTNS2-Great-Fairy-Fountain-06.jpg/640px-OoTNS2-Great-Fairy-Fountain-06.jpg",
+            "description": "Location: In the area just outside of Ganondorf's Castle, walk to the far end to find a massive pillar right up against the wall. After acquiring the Golden Gauntlets from within Ganondorf's Castle, Link will be able to remove it.\nReward: Give an offering of 500 Rupees and the Great Fairy of Courage will give Link the Gift of Halved Damage, which causes Link to take half the damage from all attacks.",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
       }
     ]
   },
   {
-    "name": "Treasure Chest",
+    "name": "Fairy Fountains",
     "source": "summary",
     "layers": [
       {
         "minZoom": 1,
         "icon": {
-          "url": "treasure.png",
-          "width": 20,
-          "height": 21
+          "url": "fairyfountain.png",
+          "width": 28,
+          "height": 28
         },
-        "markers": []
-      }
-    ]
-  },
-  {
-    "name": "Grotto",
-    "source": "summary",
-    "layers": [
-      {
-        "minZoom": 1,
-        "icon": {
-          "url": "cave.png",
-          "width": 32,
-          "height": 32
-        },
-        "markers": []
+        "markers": [
+          {
+            "coords": [
+              -628.4,
+              1358.7
+            ],
+            "id": "FairyFountain001",
+            "name": "Fairy Fountain #1: Sacred Grove",
+            "link": "Ocarina of Time Fairy Fountains#Sacred_Grove",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3b/OoTNS2-Fairy-Fountain-01.jpg/640px-OoTNS2-Fairy-Fountain-01.jpg",
+            "description": "Location: Once you reach the staircase that leads up to Saria and the Forest Temple, turn around to find a ladder. Climb up and there is a small area in the center of the maze that has a hole. Drop down inside to find the Fairy Fountain."
+          },
+          {
+            "coords": [
+              349.2,
+              1442.1
+            ],
+            "id": "FairyFountain002",
+            "name": "Fairy Fountain #2: Graveyard",
+            "link": "Ocarina of Time Fairy Fountains#Graveyard",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ee/OoTNS2-Fairy-Fountain-02.jpg/640px-OoTNS2-Fairy-Fountain-02.jpg",
+            "description": "Location: There is a grave in the first row that has some flowers in front of it. It is the second grave from the left. Pull it back and drop into the hole beneath the grave to find the Fairy Fountain."
+          },
+          {
+            "coords": [
+              -322.0,
+              -131.6
+            ],
+            "id": "FairyFountain003",
+            "name": "Fairy Fountain #3: Hyrule Field",
+            "link": "Ocarina of Time Fairy Fountains#Hyrule_Field",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d1/OoTNS2-Fairy-Fountain-03.jpg/640px-OoTNS2-Fairy-Fountain-03.jpg",
+            "description": "Location: There is a Secret Grotto located just northeast of Lon Lon Ranch. Drop down into the hole to find the Fairy Fountain."
+          },
+          {
+            "coords": [
+              -64.8,
+              1177.4
+            ],
+            "id": "FairyFountain004",
+            "name": "Fairy Fountain #4: Zora River",
+            "link": "Ocarina of Time Fairy Fountains#Zora_River",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/34/OoTNS2-Fairy-Fountain-04.jpg/640px-OoTNS2-Fairy-Fountain-04.jpg",
+            "description": "Location: Found along the south-central portion of Zora River, on the higher ledge. Look for a boulder surrounded by small rocks. Blow it up and drop down to find the Fairy Fountain. As a child, use a Cucco to glide over from the east end of the river. As an adult, ride the bean plant if Link planted a Magic Bean as a child."
+          },
+          {
+            "coords": [
+              892.0,
+              -3318.2
+            ],
+            "id": "FairyFountain005",
+            "name": "Fairy Fountain #5: Evil Desert Colossus",
+            "link": "Ocarina of Time Fairy Fountains#Evil_Desert_Colossus_2",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b3/OoTNS2-Fairy-Fountain-05.jpg/640px-OoTNS2-Fairy-Fountain-05.jpg",
+            "description": "Location: At the south end of the Evil Desert Colossus, there is a dried-up pond. Navi will fly over to a nearby rock and turn green. Stand on this rock and play the Song of Storms, causing water to fill the Oasis and making a bunch of fairies appear."
+          },
+          {
+            "coords": [
+              3441.5,
+              -800.1
+            ],
+            "id": "FairyFountain006",
+            "name": "Fairy Fountain #6: Ganondorf's Castle",
+            "link": "Ocarina of Time Fairy Fountains#Ganondorf's_Castle_2",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4c/OoTNS2-Fairy-Fountain-06.jpg/640px-OoTNS2-Fairy-Fountain-06.jpg",
+            "description": "Location: In the room around Ganon's Tower, under the entrance, behind a fake wall that can be seen through with the Lenses of Truth.",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
       }
     ]
   },
