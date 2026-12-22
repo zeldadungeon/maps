@@ -3283,77 +3283,128 @@
     ]
   },
   {
-    "name": "Shop",
+    "name": "Fresh Soil",
     "source": "summary",
     "layers": [
       {
         "minZoom": 1,
         "icon": {
-          "url": "shop.png",
-          "width": 32,
-          "height": 32
-        },
-        "markers": []
-      }
-    ]
-  },
-  {
-    "name": "House",
-    "source": "summary",
-    "layers": [
-      {
-        "minZoom": 1,
-        "icon": {
-          "url": "house.png",
-          "width": 32,
-          "height": 32
-        },
-        "markers": []
-      }
-    ]
-  },
-  {
-    "name": "Minigame",
-    "source": "summary",
-    "layers": [
-      {
-        "minZoom": 1,
-        "icon": {
-          "url": "minigame.png",
-          "width": 32,
-          "height": 32
-        },
-        "markers": []
-      }
-    ]
-  },
-  {
-    "name": "Gossip Stone",
-    "source": "summary",
-    "layers": [
-      {
-        "minZoom": 1,
-        "icon": {
-          "url": "gossip.png",
+          "url": "freshsoil.png",
           "width": 28,
           "height": 28
         },
-        "markers": []
-      }
-    ]
-  },
-  {
-    "name": "Soft Soil",
-    "source": "summary",
-    "layers": [
-      {
-        "minZoom": 1,
-        "icon": {
-          "url": "softsoil.png",
-          "width": 28,
-          "height": 28
-        },
-        "markers": []
+        "markers": [
+          {
+            "coords": [
+              -74.0,
+              928.4
+            ],
+            "id": "FreshSoil001",
+            "name": "Fresh Soil #1: Zora River",
+            "link": "Ocarina of Time Fresh Soil Locations#Zora_River",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/5/54/OoT-Fresh-Soil-01-1.jpg/640px-OoT-Fresh-Soil-01-1.jpg",
+            "description": "Location: Found in the Zora River immediately next to the Bean Seller who sells Link the Magic Beans.\nReward: The bean plant provides easy access to the higher plateau at the south part of the river. This gives Link access to a couple of Secret Grottos as well as a Gold Skulltula. The plant travels further along the river before coming back. It stops right by one of the platforms that rise up in the middle of the river, which has a Piece of Heart. All of these locations and rewards are accessible without the bean plant, so it is not required."
+          },
+          {
+            "coords": [
+              417.1,
+              1383.8
+            ],
+            "id": "FreshSoil002",
+            "name": "Fresh Soil #2: Graveyard",
+            "link": "Ocarina of Time Fresh Soil Locations#Graveyard",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d3/OoT-Fresh-Soil-02-1.jpg/640px-OoT-Fresh-Soil-02-1.jpg",
+            "description": "Location: Found in the Graveyard. The Fresh Soil can be found up on the left side of the Graveyard by a tree and some gravestones.\nReward: The bean plant just rises up a few feet, allowing Link to reach a higher ledge where a Piece of Heart is located."
+          },
+          {
+            "coords": [
+              -1881.2,
+              1461.1
+            ],
+            "id": "FreshSoil003",
+            "name": "Fresh Soil #3: Kokiri Forest",
+            "link": "Ocarina of Time Fresh Soil Locations#Kokiri_Forest",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/43/OoT-Fresh-Soil-03-1.jpg/640px-OoT-Fresh-Soil-03-1.jpg",
+            "description": "Location: Found just beyond the Kokiri Shop.\nReward: The leaf takes you on a tour of Kokiri Forest but eventually stops just above where the leaf started. There is a Purple Rupee and some Green Rupees, worth 57 Rupees in total."
+          },
+          {
+            "coords": [
+              -1342.0,
+              1193.9
+            ],
+            "id": "FreshSoil004",
+            "name": "Fresh Soil #4: Lost Woods",
+            "link": "Ocarina of Time Fresh Soil Locations#Lost_Woods",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d1/OoT-Fresh-Soil-04-1.jpg/640px-OoT-Fresh-Soil-04-1.jpg",
+            "description": "Location: From the entrance of the Lost Woods, take a left and then another left.\nReward: The leaf takes you to a treasure chest that contains a Purple Rupee."
+          },
+          {
+            "coords": [
+              -1114.6,
+              1335.8
+            ],
+            "id": "FreshSoil005",
+            "name": "Fresh Soil #5: Lost Woods",
+            "link": "Ocarina of Time Fresh Soil Locations#Lost_Woods_2",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/19/OoT-Fresh-Soil-05-1.jpg/640px-OoT-Fresh-Soil-05-1.jpg",
+            "description": "Location: From the entrance of the Lost Woods, head right, left, right, left, and left again.\nReward: The leaf moves around for a bit but settles just above where the Fresh Soil is. There is a Gold Skulltula on the higher ledge."
+          },
+          {
+            "coords": [
+              1142.6,
+              883.7
+            ],
+            "id": "FreshSoil006",
+            "name": "Fresh Soil #6: Death Mountain Trail",
+            "link": "Ocarina of Time Fresh Soil Locations#Death_Mountain_Trail",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e6/OoT-Fresh-Soil-06-1.jpg/640px-OoT-Fresh-Soil-06-1.jpg",
+            "description": "Location: Found right at the entrance to Dodongo Cavern.\nReward: The bean plant raises Link up to a higher ledge where a Piece of Heart is located. Additionally, the bean plant carries Link near the entrance of Goron City."
+          },
+          {
+            "coords": [
+              -1226.6,
+              -809.6
+            ],
+            "id": "FreshSoil007",
+            "name": "Fresh Soil #7: Lake Hylia",
+            "link": "Ocarina of Time Fresh Soil Locations#Lake_Hylia",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/07/OoT-Fresh-Soil-07-1.jpg/640px-OoT-Fresh-Soil-07-1.jpg",
+            "description": "Location: Found next to the Lakeside Laboratory in Lake Hylia.\nReward: The bean plant first carries Link over to the Fishing Pond. After Link clears the Water Temple, the water level is high enough for Link to reach the Fishing Pond himself. The bean plant then takes a trip around Lake Hylia. It stops on the roof of the Lakeside Laboratory. From the rooftop, Link can climb up to find a Piece of Heart. It is not required in either instance, as Link can reach both the Fishing Pond and the roof of the Lakeside Laboratory by playing the Scarecrow Song and summoning Pierre."
+          },
+          {
+            "coords": [
+              -79.8,
+              -1659.4
+            ],
+            "id": "FreshSoil008",
+            "name": "Fresh Soil #8: Gerudo Valley",
+            "link": "Ocarina of Time Fresh Soil Locations#Gerudo_Valley",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2b/OoT-Fresh-Soil-08-1.jpg/640px-OoT-Fresh-Soil-08-1.jpg",
+            "description": "Location: Found way down below in Gerudo Valley on the west side of the river.\nReward: The bean plant carries Link back up to the top of Gerudo Valley before taking him to the waterfall, where there is a Piece of Heart. However, Link is able to simply walk behind the waterfall without the need of a bean plant."
+          },
+          {
+            "coords": [
+              2184.9,
+              937.6
+            ],
+            "id": "FreshSoil009",
+            "name": "Fresh Soil #9: Death Mountain Crater",
+            "link": "Ocarina of Time Fresh Soil Locations#Death_Mountain_Crater",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/da/OoT-Fresh-Soil-09-1.jpg/640px-OoT-Fresh-Soil-09-1.jpg",
+            "description": "Location: Found at the north end of the Death Mountain Crater. Link will first need to learn the Bolero of Fire as an adult.\nReward: The plant carries Link up to the two peaks within the crater, where a Piece of Heart can be found. The plant also moves to the south end of the crater, where there is another Piece of Heart. However, this second Piece of Heart is accessible by simply climbing down the wall, which Link could do as either a child or an adult."
+          },
+          {
+            "coords": [
+              1139.3,
+              -3636.6
+            ],
+            "id": "FreshSoil010",
+            "name": "Fresh Soil #10: Evil Desert Colossus",
+            "link": "Ocarina of Time Fresh Soil Locations#Evil_Desert_Colossus",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/1f/OoT-Fresh-Soil-10-1.jpg/640px-OoT-Fresh-Soil-10-1.jpg",
+            "description": "Location: Found right at the entrance to the Spirit Temple.\nReward: The bean plant carries Link around the desert, first stopping at the higher plateau to the southeast, where there are some Rupees under the rocks. It then travels to the plateau at the northeast, where there is a Gold Skulltula at nighttime. It then comes back and stops right by the archway that is in front of the Spirit Temple, which has a Piece of Heart."
+          }
+        ]
       }
     ]
   }
