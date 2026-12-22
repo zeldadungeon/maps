@@ -1353,11 +1353,486 @@
       {
         "minZoom": 1,
         "icon": {
-          "url": "poh.png",
-          "width": 32,
-          "height": 32
+          "url": "pieceofheart.png",
+          "width": 28,
+          "height": 28
         },
-        "markers": []
+        "markers": [
+          {
+            "coords": [
+              462.7,
+              961.6
+            ],
+            "id": "PieceofHeart001",
+            "name": "Heart Piece #1: Man on a Roof",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_01:_Kakariko_Village_-_Man_on_a_Roof",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ec/OoTNS2-Heart-Piece-01-2.jpg/640px-OoTNS2-Heart-Piece-01-2.jpg",
+            "description": "Location: Kakariko Village\n1. Grab a Cucco and jump from the Windmill over the gate.\n2. Grab another Cucco and glide over to the purple roof.\n3. Speak to the man to get the Piece of Heart."
+          },
+          {
+            "coords": [
+              288.5,
+              1500.5
+            ],
+            "id": "PieceofHeart002",
+            "name": "Heart Piece #2: Under the Gravestone",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_02:_Graveyard_-_Under_the_Gravestone",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0c/OoTNS2-Heart-Piece-02-2.jpg/640px-OoTNS2-Heart-Piece-02-2.jpg",
+            "description": "Location: Graveyard\n1. Pull the gravestone in the back-right part of the graveyard.\n2. Drop down the hole.\n3. Open the chest to get the Piece of Heart."
+          },
+          {
+            "coords": [
+              360.3,
+              1420.2
+            ],
+            "id": "PieceofHeart003",
+            "name": "Heart Piece #3: Grave-Digging Tour",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_03:_Graveyard_-_Grave-Digging_Tour",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b8/OoTNS2-Heart-Piece-03-2.jpg/640px-OoTNS2-Heart-Piece-03-2.jpg",
+            "description": "Location: Graveyard\n1. At nighttime, speak with Dampé to play the Heart-Pounding Grave-Digging Tour.\n2. Pay 10 Rupees to get Dampé to dig a hole.\n3. Dig up a Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -645.7,
+              -618.7
+            ],
+            "id": "PieceofHeart004",
+            "name": "Heart Piece #4: Storage Shed",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_04:_Lon_Lon_Ranch_-_Storage_Shed",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/89/OoTNS2-Heart-Piece-04-2.jpg/640px-OoTNS2-Heart-Piece-04-2.jpg",
+            "description": "Location: Lon Lon Ranch\n1. Push the blocks in the storage shed.\n2. Crawl through the small hole.\n3. Collect the Piece of Heart."
+          },
+          {
+            "coords": [
+              -220.3,
+              -1660.5
+            ],
+            "id": "PieceofHeart005",
+            "name": "Heart Piece #5: Fly with a Cucco",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_05:_Gerudo_Valley_-_Fly_with_a_Cucco",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/88/OoTNS2-Heart-Piece-05-2.jpg/640px-OoTNS2-Heart-Piece-05-2.jpg",
+            "description": "Location: Gerudo Valley\n1. Grab a Cucco.\n2. Glide over to the chest."
+          },
+          {
+            "coords": [
+              313.3,
+              -1611.3
+            ],
+            "id": "PieceofHeart006",
+            "name": "Heart Piece #6: Behind the Waterfall",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_06:_Gerudo_Valley_-_Behind_the_Waterfall",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/0d/OoTNS2-Heart-Piece-06-2.jpg/640px-OoTNS2-Heart-Piece-06-2.jpg",
+            "description": "Location: Gerudo Valley\n1. Run towards the waterfall.\n2. Climb up the steps behind the waterfall.\n3. Collect the Piece of Heart."
+          },
+          {
+            "coords": [
+              -1632.1,
+              -468.0
+            ],
+            "id": "PieceofHeart007",
+            "name": "Heart Piece #7: Fishing Pond",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_07:_Lake_Hylia_-_Fishing_Pond",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/75/OoTNS2-Heart-Piece-07-2.jpg/640px-OoTNS2-Heart-Piece-07-2.jpg",
+            "description": "Location: Lake Hylia Fishing Pond\n1. Toss the lure into the pond.\n2. Once a Hyrule Bass bites, pull in the direction it is swimming.\n3. Catch a fish that is at least 50cm long.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1315.0,
+              1414.3
+            ],
+            "id": "PieceofHeart008",
+            "name": "Heart Piece #8: Play Simon",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_08:_Lost_Woods_-_Play_Simon",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/91/OoTNS2-Heart-Piece-08-2.jpg/640px-OoTNS2-Heart-Piece-08-2.jpg",
+            "description": "Location: Lost Woods\n1. Enter the Lost Woods and take a right to find two Skull Kids.\n2. Stand on the stump and pull out the Fairy Ocarina.\n3. Repeat the notes they play to get the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1275.2,
+              1208.0
+            ],
+            "id": "PieceofHeart009",
+            "name": "Heart Piece #9: Saria's Song",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_09:_Lost_Woods_-_Saria's_Song",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a3/OoTNS2-Heart-Piece-09-2.jpg/640px-OoTNS2-Heart-Piece-09-2.jpg",
+            "description": "Location: Lost Woods\n1. Enter the Lost Woods and take a left to find a Skull Kid.\n2. Pull out the Fairy Ocarina.\n3. Play Saria's Song to earn the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              445.8,
+              -94.6
+            ],
+            "id": "PieceofHeart010",
+            "name": "Heart Piece #10: Little Richard",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_10:_Hyrule_Castle_Town_-_Little_Richard",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/b/b0/OoTNS2-Heart-Piece-10-2.jpg/640px-OoTNS2-Heart-Piece-10-2.jpg",
+            "description": "Location: Hyrule Castle Town (Night)\n1. Speak with Mamamu Yan to find that Richard has gone missing.\n2. Richard is usually near the back alley at the northwest part of town.\n3. Bring Richard back to Mamamu Yan to get the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1732.6,
+              494.3
+            ],
+            "id": "PieceofHeart011",
+            "name": "Heart Piece #11: Goron Vase",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_11:_Goron_City_-_Goron_Vase",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/02/OoTNS2-Heart-Piece-11-2.jpg/640px-OoTNS2-Heart-Piece-11-2.jpg",
+            "description": "Location: Goron City\n1. Light the torches with a lit Deku Stick.\n2. The Goron Vase will begin to spin.\n3. Toss a Bomb Flower into the spinning vase.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              1992.6,
+              788.0
+            ],
+            "id": "PieceofHeart012",
+            "name": "Heart Piece #12: Business Scrub",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_12:_Death_Mountain_Crater_-_Business_Scrub",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c6/OoTNS2-Heart-Piece-12-2.jpg/640px-OoTNS2-Heart-Piece-12-2.jpg",
+            "description": "Location: Death Mountain Crater\n1. Drop down below.\n2. Defeat the Business Scrub.\n3. Purchase the Piece of Heart for 100 Rupees.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              2006.1,
+              914.7
+            ],
+            "id": "PieceofHeart013",
+            "name": "Heart Piece #13: Climb Down",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_13:_Death_Mountain_Crater_-_Climb_Down",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3e/OoTNS2-Heart-Piece-13-2.jpg/640px-OoTNS2-Heart-Piece-13-2.jpg",
+            "description": "Location: Death Mountain Crater\n1. Walk to the center of the crater.\n2. Climb or fall down the grating.\n3. Collect the Piece of Heart."
+          },
+          {
+            "coords": [
+              199.7,
+              938.2
+            ],
+            "id": "PieceofHeart014",
+            "name": "Heart Piece #14: Owl Ride",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_14:_Kakariko_Village_-_Owl_Ride",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e5/OoTNS2-Heart-Piece-14-2.jpg/640px-OoTNS2-Heart-Piece-14-2.jpg",
+            "description": "Location: Kakariko Village\n1. Speak with Kaepora Gaebora at the top of the Death Mountain Trail.\n2. Ride Kaepora Gaebora back down to Kakariko Village.\n3. Jump down to the south to get the Piece of Heart."
+          },
+          {
+            "coords": [
+              507.7,
+              -179.4
+            ],
+            "id": "PieceofHeart015",
+            "name": "Heart Piece #15: Bombchu Bowling",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_15:_Hyrule_Castle_Town_-_Bombchu_Bowling",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/e8/OoTNS2-Heart-Piece-15-2.jpg/640px-OoTNS2-Heart-Piece-15-2.jpg",
+            "description": "Location: Hyrule Castle Town\n1. Play at the Bombchu Bowling Alley after completing Dodongo Cavern.\n2. Win once to get 10 Bombchus.\n3. Win again to get an upgraded Bomb Bag.\n4. Win a third time to get a Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              124.6,
+              1566.9
+            ],
+            "id": "PieceofHeart016",
+            "name": "Heart Piece #16: Cucco Ride",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_16:_Zora_River_-_Cucco_Ride",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/21/OoTNS2-Heart-Piece-16-2.jpg/640px-OoTNS2-Heart-Piece-16-2.jpg",
+            "description": "Location: Zora River\n1. Grab the Cucco behind the gate near the Bean Seller.\n2. Carry the Cucco to the end of Zora River.\n3. Glide over to the Piece of Heart."
+          },
+          {
+            "coords": [
+              14.3,
+              1152.7
+            ],
+            "id": "PieceofHeart017",
+            "name": "Heart Piece #17: Two Cuccos",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_17:_Zora_River_-_Two_Cuccos",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/0/04/OoTNS2-Heart-Piece-17-2.jpg/640px-OoTNS2-Heart-Piece-17-2.jpg",
+            "description": "Location: Zora River\n1. Use the Cucco to reach the ledge at the south part of the river.\n2. Drop into the Secret Grotto and get a second Cucco.\n3. Glide to the pillar in the center of Zora River."
+          },
+          {
+            "coords": [
+              -210.4,
+              1963.3
+            ],
+            "id": "PieceofHeart018",
+            "name": "Heart Piece #18: Light Torches",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_18:_Zora_Domain_-_Light_Torches",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/64/OoTNS2-Heart-Piece-18-2.jpg/640px-OoTNS2-Heart-Piece-18-2.jpg",
+            "description": "Location: Zora Domain\n1. Light a Deku Stick on fire.\n2. Light the various torches.\n3. Get the Piece of Heart behind the waterfall.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              420.9,
+              1075.8
+            ],
+            "id": "PieceofHeart019",
+            "name": "Heart Piece #19: Windmill",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_19:_Kakariko_Village_-_Windmill",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/82/OoTNS2-Heart-Piece-19-2.jpg/640px-OoTNS2-Heart-Piece-19-2.jpg",
+            "description": "Location: Windmill Hut\n1. Aim at the target after getting the Hookshot.\n2. You'll appear within the Windmill.\n3. Carefully jump over to the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              414.2,
+              1412.5
+            ],
+            "id": "PieceofHeart020",
+            "name": "Heart Piece #20: Dampé's Tomb",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_20:_Graveyard_-_Dampé's_Tomb",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/f0/OoTNS2-Heart-Piece-20-2.jpg/640px-OoTNS2-Heart-Piece-20-2.jpg",
+            "description": "Location: Graveyard\n1. Enter the Tomb of Gravekeeper Dampé once again.\n2. Race him through the maze.\n3. Complete it within 1 minute.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              322.0,
+              992.2
+            ],
+            "id": "PieceofHeart021",
+            "name": "Heart Piece #21: Gold Skulltulas",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_21:_Kakariko_Village_-_Gold_Skulltulas",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/7/79/OoTNS2-Heart-Piece-21-2.jpg/640px-OoTNS2-Heart-Piece-21-2.jpg",
+            "description": "Location: Kakariko Village (House of Skulltula)\n1. Collect 50 Skulltulas and return to the House of Skulltula.\n2. Speak with the Cursed Rich Man.\n3. You'll get a Piece of Heart for restoring his final son."
+          },
+          {
+            "coords": [
+              401.4,
+              1368.6
+            ],
+            "id": "PieceofHeart022",
+            "name": "Heart Piece #22: Magic Bean Leaf",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_22:_Graveyard_-_Magic_Bean_Leaf",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a9/OoTNS2-Heart-Piece-22-2.jpg/640px-OoTNS2-Heart-Piece-22-2.jpg",
+            "description": "Location: Graveyard\n1. Plant a Magic Bean in the Fresh Soil as a child.\n2. Return and use the leaf to ride up.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1154.0,
+              911.5
+            ],
+            "id": "PieceofHeart023",
+            "name": "Heart Piece #23: Magic Bean Leaf",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_23:_Death_Mountain_Trail_-_Magic_Bean_Leaf",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/19/OoTNS2-Heart-Piece-23-2.jpg/640px-OoTNS2-Heart-Piece-23-2.jpg",
+            "description": "Location: Death Mountain Trail\n1. Plant a Magic Bean just outside Dodongo Cavern.\n2. Ride the leaf up to the higher ledge.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              147.7,
+              26.6
+            ],
+            "id": "PieceofHeart024",
+            "name": "Heart Piece #24: Fairy Thought Business Scrub",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_24:_Hyrule_Field_-_Fairy_Thought_Business_Scrub",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/4/4a/OoTNS2-Heart-Piece-24-2.jpg/640px-OoTNS2-Heart-Piece-24-2.jpg",
+            "description": "Location: Hyrule Field\n1. Read the Fairy Thought as an adult.\n2. Return as a child and blow up the grotto entrance.\n3. Purchase the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -216.0,
+              -813.2
+            ],
+            "id": "PieceofHeart025",
+            "name": "Heart Piece #25: Fairy Thought Treasure Chest",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_25:_Hyrule_Field_-_Fairy_Thought_Treasure_Chest",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/a/a2/OoTNS2-Heart-Piece-25-2.jpg/640px-OoTNS2-Heart-Piece-25-2.jpg",
+            "description": "Location: Hyrule Field\n1. Read the Fairy Thought as an adult.\n2. Return to the area as a child.\n3. Open the chest for the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              110.1,
+              1202.9
+            ],
+            "id": "PieceofHeart026",
+            "name": "Heart Piece #26: Frog Song of Storms",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_26:_Zora_River_-_Frog_Song_of_Storms",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/c/c4/OoTNS2-Heart-Piece-26-2.jpg/640px-OoTNS2-Heart-Piece-26-2.jpg",
+            "description": "Location: Zora River\n1. Walk over to the frog in Zora River.\n2. Play the Song of Storms.\n3. The frogs will give Link a Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              105.1,
+              1196.0
+            ],
+            "id": "PieceofHeart027",
+            "name": "Heart Piece #27: Frog Ocarina Songs",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_27:_Zora_River_-_Frog_Ocarina_Songs",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3b/OoTNS2-Heart-Piece-27-2.jpg/640px-OoTNS2-Heart-Piece-27-2.jpg",
+            "description": "Location: Zora River\n1. Play the songs to get the frogs to grow.\n2. Then play the correct note based on which frog the insect is above.\n3. Do it fast enough to win the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              -1267.3,
+              -874.4
+            ],
+            "id": "PieceofHeart028",
+            "name": "Heart Piece #28: Magic Bean Leaf",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_28:_Lake_Hylia_-_Magic_Bean_Leaf",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/8/8d/OoTNS2-Heart-Piece-28-2.jpg/640px-OoTNS2-Heart-Piece-28-2.jpg",
+            "description": "Location: Lake Hylia\n1. Ride the Magic Bean Leaf.\n2. Climb up to the top of the building.\n3. Grab the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -1230.4,
+              -854.4
+            ],
+            "id": "PieceofHeart029",
+            "name": "Heart Piece #29: Gold Scale Dive",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_29:_Lake_Hylia_-_Gold_Scale_Dive",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/2/2a/OoTNS2-Heart-Piece-29-2.jpg/640px-OoTNS2-Heart-Piece-29-2.jpg",
+            "description": "Location: Lake Hylia\n1. Enter the Lakeside Laboratory.\n2. Dive to the bottom of the water.\n3. Speak with the Lake Scientist.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              2151.8,
+              813.1
+            ],
+            "id": "PieceofHeart030",
+            "name": "Heart Piece #30: Magic Bean Leaf",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_30:_Death_Mountain_Crater_-_Magic_Bean_Leaf",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/14/OoTNS2-Heart-Piece-30-2.jpg/640px-OoTNS2-Heart-Piece-30-2.jpg",
+            "description": "Location: Death Mountain Crater\n1. Plant a Magic Bean in the Fresh Soil.\n2. Ride the Magic Bean Leaf.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -281.9,
+              2961.8
+            ],
+            "id": "PieceofHeart031",
+            "name": "Heart Piece #31: Ice Blocks",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_31:_Zora_Fountain_-_Ice_Blocks",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/1/14/OoTNS2-Heart-Piece-31-2.jpg/640px-OoTNS2-Heart-Piece-31-2.jpg",
+            "description": "Location: Zora Fountain\n1. There is a series of ice blocks to the east.\n2. Jump across the ice blocks.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -317.2,
+              2836.2
+            ],
+            "id": "PieceofHeart032",
+            "name": "Heart Piece #32: Bottom of the Lake",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_32:_Zora_Fountain_-_Bottom_of_the_Lake",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/ed/OoTNS2-Heart-Piece-32-2.jpg/640px-OoTNS2-Heart-Piece-32-2.jpg",
+            "description": "Location: Zora Fountain\n1. Put on the Iron Boots.\n2. Sink to the bottom of the lake.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              491.3,
+              -298.8
+            ],
+            "id": "PieceofHeart033",
+            "name": "Heart Piece #33: Treasure-Chest Shop",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_33:_Hyrule_Castle_Town_-_Treasure-Chest_Shop",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/f/fd/OoTNS2-Heart-Piece-33-2.jpg/640px-OoTNS2-Heart-Piece-33-2.jpg",
+            "description": "Location: Hyrule Castle Town\n1. Enter the Treasure-Chest Shop.\n2. Use the Lenses of Truth to see what is in the chests.\n3. Collect the Piece of Heart.",
+            "tags": [
+              "Child Only"
+            ]
+          },
+          {
+            "coords": [
+              794.5,
+              -1875.7
+            ],
+            "id": "PieceofHeart034",
+            "name": "Heart Piece #34: Treasure Chest",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_34:_Gerudo_Fortress_-_Treasure_Chest",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/3/3f/OoTNS2-Heart-Piece-34-2.jpg/640px-OoTNS2-Heart-Piece-34-2.jpg",
+            "description": "Location: Gerudo Fortress\n1. Jump from the jail cell.\n2. Climb up the tall ladder.\n3. Hookshot over to the treasure chest.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              461.1,
+              -1770.9
+            ],
+            "id": "PieceofHeart035",
+            "name": "Heart Piece #35: Horseback Riding",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_35:_Gerudo_Fortress_-_Horseback_Riding",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d4/OoTNS2-Heart-Piece-35-2.jpg/640px-OoTNS2-Heart-Piece-35-2.jpg",
+            "description": "Location: Gerudo Fortress\n1. Shoot the pots for 100 points.\n2. A bullseye gets you 100 points.\n3. Score at least 750 points to get the Piece of Heart.",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              1159.6,
+              -3554.1
+            ],
+            "id": "PieceofHeart036",
+            "name": "Heart Piece #36: Magic Bean Leaf",
+            "link": "Ocarina of Time Heart Pieces#Heart_Piece_36:_Evil_Desert_Colossus_-_Magic_Bean_Leaf",
+            "image": "https://www.zeldadungeon.net/wiki/images/thumb/6/6b/OoTNS2-Heart-Piece-36-2.jpg/640px-OoTNS2-Heart-Piece-36-2.jpg",
+            "description": "Location: Evil Desert Colossus\n1. Plant a Magic Bean.\n2. Ride the bean plant.\n3. The Piece of Heart is just in front of the Spirit Temple.",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -2210,7 +2685,7 @@
             "name": "Gold Skulltula #61",
             "link": "Ocarina of Time Gold Skulltulas#Fire_Temple_(Gold_Skulltulas_59-63)",
             "image": "https://www.zeldadungeon.net/wiki/images/thumb/9/99/Gold-Skulltula-OOTNS2-061-Screen.jpg/640px-Gold-Skulltula-OOTNS2-061-Screen.jpg",
-            "description": "Location: Fire Temple (4F)\nIn the room with the rolling boulders on the 3F, head to the north side of the room on the higher ledges. Play the Scarecrow Song and hookshot to Pierre. Then hookshot to the target next to Pierre and ride it up. Go through the door and climb the grating here. The Skulltula can be found on the wall here.",
+            "description": "Location: Fire Temple (4F)\nIn the room with the rolling boulders on the 3F, head to the north side of the room on the higher ledges. Play the Scarecrow Song and Hookshot to Pierre. Then Hookshot to the target next to Pierre and ride it up. Go through the door and climb the grating here. The Skulltula can be found on the wall here.",
             "tags": [
               "Adult Only"
             ]
@@ -2602,7 +3077,7 @@
             "name": "Gold Skulltula #89",
             "link": "Ocarina of Time Gold Skulltulas#Gerudo_Fortress_(Gold_Skulltulas_89-90)",
             "image": "https://www.zeldadungeon.net/wiki/images/thumb/d/d9/Gold-Skulltula-OOTNS2-089-Screen.jpg/640px-Gold-Skulltula-OOTNS2-089-Screen.jpg",
-            "description": "Location: Gerudo Fortress (Night)\nFrom the jail cell, jump and land on the higher ledge. Enter the first door and wrap around to the left. Climb the large ladder here and hookshot over to the treasure chest. Walk forward and the Skulltula can be found at the wall to the south during the nighttime.",
+            "description": "Location: Gerudo Fortress (Night)\nFrom the jail cell, jump and land on the higher ledge. Enter the first door and wrap around to the left. Climb the large ladder here and Hookshot over to the treasure chest. Walk forward and the Skulltula can be found at the wall to the south during the nighttime.",
             "tags": [
               "Adult Only"
             ]
@@ -2669,7 +3144,7 @@
             "name": "Gold Skulltula #94",
             "link": "Ocarina of Time Gold Skulltulas#Evil_Desert_Colossus_(Gold_Skulltulas_92-94)",
             "image": "https://www.zeldadungeon.net/wiki/images/thumb/e/eb/Gold-Skulltula-OOTNS2-094-Screen.jpg/640px-Gold-Skulltula-OOTNS2-094-Screen.jpg",
-            "description": "Location: Evil Desert Colossus (Night)\nAs an adult, ride the Magic Bean plant and it will take you to the higher platform at the northeast part of the desert. At nighttime, there is a Skulltula found here.",
+            "description": "Location: Evil Desert Colossus (Night)\nAs an adult, ride the bean plant and it will take you to the higher platform at the northeast part of the desert. At nighttime, there is a Skulltula found here.",
             "tags": [
               "Adult Only"
             ]
