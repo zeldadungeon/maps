@@ -4109,5 +4109,151 @@
         ]
       }
     ]
+  },
+  {
+    "name": "Big Poes",
+    "source": "summary",
+    "layers": [
+      {
+        "minZoom": 1,
+        "icon": {
+          "url": "bigpoe.png",
+          "width": 28,
+          "height": 28
+        },
+        "markers": [
+          {
+            "coords": [
+              41.7,
+              -274.2
+            ],
+            "id": "BigPoe001",
+            "name": "Big Poe #1",
+            "link": "Big Poe#Ocarina_of_Time",
+            "description": " ",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -108.4,
+              -110.4
+            ],
+            "id": "BigPoe002",
+            "name": "Big Poe #2",
+            "link": "Big Poe#Ocarina_of_Time",
+            "description": " ",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -255.1,
+              -297.1
+            ],
+            "id": "BigPoe003",
+            "name": "Big Poe #3",
+            "link": "Big Poe#Ocarina_of_Time",
+            "description": " ",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -315.5,
+              -486.2
+            ],
+            "id": "BigPoe004",
+            "name": "Big Poe #4",
+            "link": "Big Poe#Ocarina_of_Time",
+            "description": " ",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -356.2,
+              -820.5
+            ],
+            "id": "BigPoe005",
+            "name": "Big Poe #5",
+            "link": "Big Poe#Ocarina_of_Time",
+            "description": " ",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -503.0,
+              -724.3
+            ],
+            "id": "BigPoe006",
+            "name": "Big Poe #6",
+            "link": "Big Poe#Ocarina_of_Time",
+            "description": " ",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -524.2,
+              -46.0
+            ],
+            "id": "BigPoe007",
+            "name": "Big Poe #7",
+            "link": "Big Poe#Ocarina_of_Time",
+            "description": " ",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -728.0,
+              236.1
+            ],
+            "id": "BigPoe008",
+            "name": "Big Poe #8",
+            "link": "Big Poe#Ocarina_of_Time",
+            "description": " ",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -785.1,
+              -498.5
+            ],
+            "id": "BigPoe009",
+            "name": "Big Poe #9",
+            "link": "Big Poe#Ocarina_of_Time",
+            "description": " ",
+            "tags": [
+              "Adult Only"
+            ]
+          },
+          {
+            "coords": [
+              -995.4,
+              -136.5
+            ],
+            "id": "BigPoe010",
+            "name": "Big Poe #10",
+            "link": "Big Poe#Ocarina_of_Time",
+            "description": " ",
+            "tags": [
+              "Adult Only"
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
